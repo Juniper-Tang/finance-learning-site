@@ -1,0 +1,91 @@
+<svg width="100%" viewBox="0 0 1280 720" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Reference Shelf 资料架系统 v2</title>
+  <desc>资料架系统图：不同来源类型分别解决什么问题、什么时候读、不能拿来做什么。</desc>
+
+  <g font-family="var(--font-sans, sans-serif)" fill="var(--p, currentColor)" stroke-linecap="round" stroke-linejoin="round">
+    <text x="640" y="38" text-anchor="middle" font-size="20" font-weight="500">第十章 资料架</text>
+    <text x="640" y="58" text-anchor="middle" font-size="13" fill="var(--t, currentColor)" letter-spacing="1">SOURCE QUALITY DEPENDS ON THE QUESTION, NOT ON THE NUMBER OF LINKS</text>
+    <line x1="56" y1="82" x2="1224" y2="82" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.22"/>
+
+    <g transform="translate(64 112)">
+      <text x="0" y="0" font-size="10" fill="var(--t, currentColor)" letter-spacing="3">A SHELF, NOT A LINK WALL</text>
+
+      <g transform="translate(0 38)">
+        <line x1="0" y1="0" x2="1198" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.45"/>
+        <text x="24" y="28" font-size="10" fill="var(--t, currentColor)" letter-spacing="2">SHELF</text>
+        <text x="242" y="28" font-size="10" fill="var(--t, currentColor)" letter-spacing="2">SOLVES</text>
+        <text x="582" y="28" font-size="10" fill="var(--t, currentColor)" letter-spacing="2">READ WHEN</text>
+        <text x="904" y="28" font-size="10" fill="var(--t, currentColor)" letter-spacing="2">CANNOT PROVE</text>
+
+        <g transform="translate(0 52)">
+          <rect x="0" y="0" width="1198" height="54" fill="var(--p, currentColor)" opacity="0.035"/>
+          <text x="24" y="33" font-size="14" font-weight="500">Learn</text>
+          <text x="242" y="33" font-size="11" fill="var(--s, currentColor)">官方投教 / 基础概念 / 风险语言</text>
+          <text x="582" y="33" font-size="11" fill="var(--s, currentColor)">第一次遇到概念</text>
+          <text x="904" y="33" font-size="11" fill="var(--t, currentColor)">不能证明某产品适合你</text>
+        </g>
+
+        <g transform="translate(0 106)">
+          <rect x="0" y="0" width="1198" height="54" fill="var(--p, currentColor)" opacity="0.022"/>
+          <text x="24" y="33" font-size="14" font-weight="500">Verify Rules</text>
+          <text x="242" y="33" font-size="11" fill="var(--s, currentColor)">监管 / 交易所 / 行业协会规则</text>
+          <text x="582" y="33" font-size="11" fill="var(--s, currentColor)">要确认边界和禁止事项</text>
+          <text x="904" y="33" font-size="11" fill="var(--t, currentColor)">不能替代个人法律税务意见</text>
+        </g>
+
+        <g transform="translate(0 160)">
+          <rect x="0" y="0" width="1198" height="54" fill="var(--p, currentColor)" opacity="0.035"/>
+          <text x="24" y="33" font-size="14" font-weight="500">Verify Product</text>
+          <text x="242" y="33" font-size="11" fill="var(--s, currentColor)">招募说明书 / 基金合同 / KID</text>
+          <text x="582" y="33" font-size="11" fill="var(--s, currentColor)">要知道产品到底做什么</text>
+          <text x="904" y="33" font-size="11" fill="var(--t, currentColor)">不能证明未来收益</text>
+        </g>
+
+        <g transform="translate(0 214)">
+          <rect x="0" y="0" width="1198" height="54" fill="var(--p, currentColor)" opacity="0.022"/>
+          <text x="24" y="33" font-size="14" font-weight="500">Verify Company</text>
+          <text x="242" y="33" font-size="11" fill="var(--s, currentColor)">年报 / 10-K / 10-Q / 公告</text>
+          <text x="582" y="33" font-size="11" fill="var(--s, currentColor)">要核验经营、报表和治理</text>
+          <text x="904" y="33" font-size="11" fill="var(--t, currentColor)">不能推出目标价</text>
+        </g>
+
+        <g transform="translate(0 268)">
+          <rect x="0" y="0" width="1198" height="54" fill="var(--p, currentColor)" opacity="0.035"/>
+          <text x="24" y="33" font-size="14" font-weight="500">Verify Data</text>
+          <text x="242" y="33" font-size="11" fill="var(--s, currentColor)">官方数据 / 数据商 / 接口文档</text>
+          <text x="582" y="33" font-size="11" fill="var(--s, currentColor)">要分析历史事实或口径</text>
+          <text x="904" y="33" font-size="11" fill="var(--t, currentColor)">不能保证模型有效</text>
+        </g>
+
+        <g transform="translate(0 322)">
+          <rect x="0" y="0" width="1198" height="54" fill="var(--p, currentColor)" opacity="0.022"/>
+          <text x="24" y="33" font-size="14" font-weight="500">Train Judgment</text>
+          <text x="242" y="33" font-size="11" fill="var(--s, currentColor)">书籍 / 社区 / 社媒样本</text>
+          <text x="582" y="33" font-size="11" fill="var(--s, currentColor)">要练习拆解叙事和偏见</text>
+          <text x="904" y="33" font-size="11" fill="var(--t, currentColor)">不能进入事实层</text>
+        </g>
+
+        <g transform="translate(0 376)">
+          <rect x="0" y="0" width="1198" height="54" fill="var(--p, currentColor)" opacity="0.035"/>
+          <text x="24" y="33" font-size="14" font-weight="500">Learn Tools</text>
+          <text x="242" y="33" font-size="11" fill="var(--s, currentColor)">开源库 / 文档 / 示例代码</text>
+          <text x="582" y="33" font-size="11" fill="var(--s, currentColor)">要学习数据处理和回测流程</text>
+          <text x="904" y="33" font-size="11" fill="var(--t, currentColor)">不能证明策略会赚钱</text>
+        </g>
+
+        <g opacity="0.25" stroke="var(--p, currentColor)" stroke-width="0.35">
+          <line x1="210" y1="0" x2="210" y2="430"/>
+          <line x1="550" y1="0" x2="550" y2="430"/>
+          <line x1="872" y1="0" x2="872" y2="430"/>
+        </g>
+      </g>
+
+    </g>
+
+    <g transform="translate(70 638)">
+      <line x1="0" y1="0" x2="1140" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.18"/>
+      <text x="570" y="28" text-anchor="middle" font-size="13" font-weight="500">资料架的任务是把问题送到正确来源，而不是堆更多链接</text>
+      <text x="570" y="48" text-anchor="middle" font-size="9.5" fill="var(--t, currentColor)" letter-spacing="1">Each shelf has a use case and a boundary.</text>
+    </g>
+  </g>
+</svg>

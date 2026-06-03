@@ -1,0 +1,118 @@
+{
+  "chapterId": "ch03_funds_etfs_index_products",
+  "version": "v1",
+  "notes": "第三章小节级图表 spec。用于解释基金、ETF、指数产品的结构、价格机制、申赎和费用摩擦，不构成任何基金或 ETF 推荐。",
+  "diagrams": [
+    {
+      "id": "fund-contract-network",
+      "insertAfterHeading": "1. 基金先是“集合投资合同”，不是收益承诺",
+      "type": "network",
+      "label": "小节图解",
+      "title": "基金是一套约定",
+      "question": "基金为什么不是收益承诺？",
+      "caption": "基金把投资者资金、管理人、托管人、底层资产和披露文件放进同一套约定里。",
+      "center": "基金结构",
+      "nodes": [
+        { "title": "投资者资金", "detail": "汇集进入产品" },
+        { "title": "管理人", "detail": "按文件投资" },
+        { "title": "托管人", "detail": "保管基金财产" },
+        { "title": "底层资产", "detail": "股票、债券、现金等" },
+        { "title": "披露文件", "detail": "目标、费用、风险和规则" },
+        { "title": "风险共担", "detail": "净值随资产变化" }
+      ],
+      "callout": "专业管理和独立托管是结构安排，不是保本或收益保证。",
+      "mermaidSource": "flowchart TB\n  fund[基金结构] --> investors[投资者资金]\n  fund --> manager[管理人]\n  fund --> custodian[托管人]\n  fund --> assets[底层资产]\n  fund --> docs[披露文件]\n  fund --> risk[风险共担]"
+    },
+    {
+      "id": "fund-trading-structure-compare",
+      "insertAfterHeading": "2. 开放式基金、封闭式基金、ETF 的成交方式不同",
+      "type": "compare",
+      "label": "小节图解",
+      "title": "三种结构，三种成交体验",
+      "question": "为什么同叫基金，成交价格机制不同？",
+      "caption": "先区分份额是否申赎、是否在交易所交易，再看价格锚和流动性。",
+      "columns": [
+        {
+          "title": "开放式基金",
+          "subtitle": "按 NAV",
+          "items": ["申购赎回", "份额可变", "价格围绕估值点"]
+        },
+        {
+          "title": "ETF",
+          "subtitle": "两层市场",
+          "items": ["二级市场报价", "AP 创建赎回", "可能有折溢价"]
+        },
+        {
+          "title": "封闭式基金",
+          "subtitle": "份额固定",
+          "items": ["交易所买卖", "供需定价", "折价或溢价可能持续"]
+        }
+      ],
+      "footer": "成交机制不同，不代表哪一种天然更适合。",
+      "mermaidSource": "flowchart LR\n  open[开放式基金\\n按NAV申赎] --- etf[ETF\\n二级交易+AP申赎] --- closed[封闭式基金\\n份额固定交易]"
+    },
+    {
+      "id": "nav-inav-market-price-compare",
+      "insertAfterHeading": "3. NAV、iNAV 和市场价格不是同一个东西",
+      "type": "compare",
+      "label": "小节图解",
+      "title": "三个价格，三种含义",
+      "question": "为什么看到 ETF 报价时还要理解 NAV 和 iNAV？",
+      "caption": "NAV 是账面锚，iNAV 是盘中参考，市场价格才是二级市场面对的报价。",
+      "columns": [
+        {
+          "title": "NAV",
+          "subtitle": "账面净值",
+          "items": ["按估值规则计算", "通常是时间点数据", "开放式基金常围绕它申赎"]
+        },
+        {
+          "title": "iNAV",
+          "subtitle": "盘中参考",
+          "items": ["估算或参考值", "帮助观察偏离", "不是保证成交价"]
+        },
+        {
+          "title": "市场价格",
+          "subtitle": "真实报价",
+          "items": ["由买卖双方形成", "受流动性和情绪影响", "可能高于或低于 NAV"]
+        }
+      ],
+      "footer": "价格词相似，但不能混用。",
+      "mermaidSource": "flowchart LR\n  nav[NAV\\n账面净值] --> inav[iNAV\\n盘中参考]\n  inav --> price[市场价格\\n真实报价]"
+    },
+    {
+      "id": "etf-ap-creation-redemption-flow",
+      "insertAfterHeading": "4. AP/申赎机制为什么重要",
+      "type": "flow",
+      "label": "小节图解",
+      "title": "ETF 机器里的齿轮",
+      "question": "AP/申赎机制怎样连接基金资产和二级市场？",
+      "caption": "AP 创建和赎回有助于缩小价格偏离，但在压力市场或复杂底层资产下并非无条件保证。",
+      "steps": [
+        { "title": "ETF 资产", "detail": "一篮子证券或现金" },
+        { "title": "AP", "detail": "按合约创建或赎回" },
+        { "title": "创建单位", "detail": "大额份额进出" },
+        { "title": "二级市场", "detail": "普通投资者按报价买卖" },
+        { "title": "价格偏离", "detail": "可能形成折溢价" },
+        { "title": "机制约束", "detail": "流动性、时区和市场压力会影响效果" }
+      ],
+      "mermaidSource": "flowchart LR\n  basket[ETF资产篮子] --> ap[AP]\n  ap --> unit[创建/赎回单位]\n  unit --> market[二级市场]\n  market --> gap[折溢价]\n  gap --> limits[机制约束]"
+    },
+    {
+      "id": "fund-cost-layers-flow",
+      "insertAfterHeading": "7. 费用不是只有购买时看到的那一笔",
+      "type": "flow",
+      "label": "小节图解",
+      "title": "费用从三条缝里漏出",
+      "question": "为什么免佣金不等于无成本？",
+      "caption": "基金成本既可能在买卖时出现，也可能在基金资产内扣，还可能藏在交易摩擦里。",
+      "steps": [
+        { "title": "买卖费用", "detail": "申购、赎回、销售费或佣金" },
+        { "title": "资产内扣", "detail": "管理、托管和运营费用" },
+        { "title": "市场摩擦", "detail": "价差、冲击和折溢价" },
+        { "title": "长期体验", "detail": "最终由投资者承担" },
+        { "title": "回到文件", "detail": "查费率表、交易信息和报告" }
+      ],
+      "mermaidSource": "flowchart LR\n  trade[买卖费用] --> internal[资产内扣]\n  internal --> friction[市场摩擦]\n  friction --> experience[长期体验]\n  experience --> docs[回到文件]"
+    }
+  ]
+}

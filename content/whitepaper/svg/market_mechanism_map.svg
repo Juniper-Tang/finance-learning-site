@@ -1,0 +1,104 @@
+<svg width="100%" viewBox="0 0 1280 720" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>市场机制角色图</title>
+  <desc>发行、交易、市场微观结构、交易后和规则披露五层关系图。</desc>
+  <defs>
+    <marker id="arrow-market" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
+      <path d="M2 1 L8 5 L2 9" fill="none" stroke="var(--p, currentColor)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <g font-family="var(--font-sans, sans-serif)" fill="var(--p, currentColor)" stroke-linecap="round" stroke-linejoin="round">
+    <text x="640" y="38" text-anchor="middle" font-size="20" font-weight="500">第一章 市场机制</text>
+    <text x="640" y="58" text-anchor="middle" font-size="13" fill="var(--t, currentColor)" letter-spacing="1">ISSUANCE · ORDER · EXECUTION · CLEARING · DISCLOSURE</text>
+
+    <line x1="58" y1="84" x2="1222" y2="84" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.2"/>
+    <text x="60" y="70" font-size="9.5" fill="var(--t, currentColor)" letter-spacing="3">A TRADE IS A PATH THROUGH INSTITUTIONS</text>
+    <text x="1220" y="70" text-anchor="end" font-size="9.5" fill="var(--t, currentColor)" letter-spacing="1">CH.01</text>
+
+    <g transform="translate(88 126)">
+      <text x="0" y="0" font-size="13" font-weight="500">读图方式</text>
+      <text x="0" y="22" font-size="10" fill="var(--t, currentColor)" letter-spacing="1.4">ORDER IS ONLY THE FIRST EVENT</text>
+      <line x1="0" y1="42" x2="190" y2="42" stroke="var(--p, currentColor)" stroke-width="0.35" opacity="0.28"/>
+      <circle cx="3" cy="68" r="2.5" fill="var(--p, currentColor)" opacity="0.75"/>
+      <text x="18" y="72" font-size="11" fill="var(--s, currentColor)">订单：投资者意图进入系统</text>
+      <circle cx="3" cy="98" r="2.5" fill="var(--p, currentColor)" opacity="0.55"/>
+      <text x="18" y="102" font-size="11" fill="var(--s, currentColor)">成交：市场给出执行结果</text>
+      <circle cx="3" cy="128" r="2.5" fill="var(--p, currentColor)" opacity="0.38"/>
+      <text x="18" y="132" font-size="11" fill="var(--s, currentColor)">结算：资金和证券最终交割</text>
+    </g>
+
+    <g transform="translate(1000 128)">
+      <text x="0" y="0" font-size="13" font-weight="500">核验入口</text>
+      <text x="0" y="22" font-size="10" fill="var(--t, currentColor)" letter-spacing="1.4">WHERE TO VERIFY</text>
+      <line x1="0" y1="42" x2="185" y2="42" stroke="var(--p, currentColor)" stroke-width="0.35" opacity="0.28"/>
+      <text x="0" y="72" font-size="11" fill="var(--s, currentColor)">交易所规则</text>
+      <text x="0" y="102" font-size="11" fill="var(--s, currentColor)">券商执行政策</text>
+      <text x="0" y="132" font-size="11" fill="var(--s, currentColor)">清算结算机构说明</text>
+      <text x="0" y="162" font-size="11" fill="var(--s, currentColor)">发行人 / 基金披露文件</text>
+    </g>
+
+    <g transform="translate(105 70)">
+      <g opacity="0.96">
+        <polygon points="0,390 190,390 230,325 40,325" fill="var(--p, currentColor)" opacity="0.032" stroke="var(--p, currentColor)" stroke-width="0.5"/>
+        <text x="72" y="352" text-anchor="middle" font-size="17" font-weight="500">发行层</text>
+        <text x="72" y="371" text-anchor="middle" font-size="10" fill="var(--t, currentColor)" letter-spacing="1.5">PRIMARY</text>
+        <circle cx="62" cy="407" r="3" fill="var(--s, currentColor)"/>
+        <text x="82" y="411" font-size="11" fill="var(--s, currentColor)">发行人 / 承销 / 募集文件</text>
+      </g>
+
+      <g transform="translate(190 -70)">
+        <polygon points="0,390 215,390 255,325 40,325" fill="var(--p, currentColor)" opacity="0.026" stroke="var(--p, currentColor)" stroke-width="0.5"/>
+        <text x="88" y="350" text-anchor="middle" font-size="17" font-weight="500">交易层</text>
+        <text x="88" y="369" text-anchor="middle" font-size="10" fill="var(--t, currentColor)" letter-spacing="1.5">BROKER · EXCHANGE</text>
+        <circle cx="62" cy="407" r="3" fill="var(--p, currentColor)"/>
+        <text x="82" y="411" font-size="11" fill="var(--s, currentColor)">投资者下单 → 券商路由</text>
+      </g>
+
+      <g transform="translate(405 -130)">
+        <polygon points="0,390 250,390 290,325 40,325" fill="var(--p, currentColor)" opacity="0.022" stroke="var(--p, currentColor)" stroke-width="0.5"/>
+        <text x="112" y="350" text-anchor="middle" font-size="17" font-weight="500">市场微观结构</text>
+        <text x="112" y="369" text-anchor="middle" font-size="10" fill="var(--t, currentColor)" letter-spacing="1.5">ORDER BOOK · SPREAD · LIQUIDITY</text>
+        <circle cx="75" cy="407" r="2.5" fill="var(--s, currentColor)"/>
+        <circle cx="110" cy="394" r="3" fill="var(--p, currentColor)"/>
+        <circle cx="150" cy="407" r="2.5" fill="var(--s, currentColor)"/>
+        <line x1="75" y1="407" x2="110" y2="394" stroke="var(--p, currentColor)" stroke-width="0.4" opacity="0.28"/>
+        <line x1="110" y1="394" x2="150" y2="407" stroke="var(--p, currentColor)" stroke-width="0.4" opacity="0.28"/>
+      </g>
+
+      <g transform="translate(660 -60)">
+        <polygon points="0,390 220,390 260,325 40,325" fill="var(--p, currentColor)" opacity="0.026" stroke="var(--p, currentColor)" stroke-width="0.5"/>
+        <text x="92" y="350" text-anchor="middle" font-size="17" font-weight="500">交易后层</text>
+        <text x="92" y="369" text-anchor="middle" font-size="10" fill="var(--t, currentColor)" letter-spacing="1.5">CLEARING · SETTLEMENT</text>
+        <circle cx="62" cy="407" r="3" fill="var(--p, currentColor)"/>
+        <text x="82" y="411" font-size="11" fill="var(--s, currentColor)">清算 / 结算 / 托管</text>
+      </g>
+
+      <g transform="translate(890 20)">
+        <polygon points="0,390 200,390 240,325 40,325" fill="var(--p, currentColor)" opacity="0.032" stroke="var(--p, currentColor)" stroke-width="0.5"/>
+        <text x="82" y="350" text-anchor="middle" font-size="17" font-weight="500">规则与披露</text>
+        <text x="82" y="369" text-anchor="middle" font-size="10" fill="var(--t, currentColor)" letter-spacing="1.5">DISCLOSURE · REGULATION</text>
+        <circle cx="62" cy="407" r="3" fill="var(--s, currentColor)"/>
+        <text x="82" y="411" font-size="11" fill="var(--s, currentColor)">公告 / 规则 / 风险揭示</text>
+      </g>
+
+      <path d="M160,345 C228,306 286,296 354,272" fill="none" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.55" marker-end="url(#arrow-market)"/>
+      <path d="M420,270 C486,233 552,220 623,206" fill="none" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.55" marker-end="url(#arrow-market)"/>
+      <path d="M705,216 C768,236 810,270 865,326" fill="none" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.55" marker-end="url(#arrow-market)"/>
+      <path d="M960,368 C995,406 1034,426 1082,430" fill="none" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.55" marker-end="url(#arrow-market)"/>
+
+      <path d="M106,300 C310,135 780,100 1045,305" fill="none" stroke="var(--p, currentColor)" stroke-width="0.3" stroke-dasharray="2 7" opacity="0.16"/>
+      <path d="M118,432 C380,536 760,520 1065,436" fill="none" stroke="var(--p, currentColor)" stroke-width="0.3" stroke-dasharray="2 7" opacity="0.14"/>
+    </g>
+
+    <g transform="translate(92 560)">
+      <line x1="0" y1="0" x2="1096" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.18"/>
+      <text x="0" y="26" font-size="13" font-weight="500">关键区分</text>
+      <text x="92" y="26" font-size="12" fill="var(--s, currentColor)">下单 ≠ 成交</text>
+      <text x="230" y="26" font-size="12" fill="var(--s, currentColor)">成交 ≠ 结算</text>
+      <text x="368" y="26" font-size="12" fill="var(--s, currentColor)">零佣金 ≠ 无成本</text>
+      <text x="538" y="26" font-size="12" fill="var(--s, currentColor)">热闹 ≠ 流动性</text>
+      <text x="692" y="26" font-size="12" fill="var(--s, currentColor)">价格 ≠ 完整信息</text>
+      <text x="0" y="50" font-size="10" fill="var(--t, currentColor)" letter-spacing="1">The page teaches market plumbing, not how to trade a specific product.</text>
+    </g>
+  </g>
+</svg>

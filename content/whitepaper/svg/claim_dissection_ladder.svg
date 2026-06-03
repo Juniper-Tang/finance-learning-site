@@ -1,0 +1,99 @@
+<svg width="100%" viewBox="0 0 1280 720" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>社媒观点拆解证据阶梯</title>
+  <desc>从社媒叙事到证据阶梯、利益冲突、缺失风险、核验路径和结论层级。</desc>
+  <defs>
+    <marker id="arrow-claim" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
+      <path d="M2 1 L8 5 L2 9" fill="none" stroke="var(--p, currentColor)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <g font-family="var(--font-sans, sans-serif)" fill="var(--p, currentColor)" stroke-linecap="round" stroke-linejoin="round">
+    <text x="640" y="38" text-anchor="middle" font-size="20" font-weight="500">第八章 社媒观点拆解</text>
+    <text x="640" y="58" text-anchor="middle" font-size="13" fill="var(--t, currentColor)" letter-spacing="1">FROM HYPE TO EVIDENCE · CLAIMS DO NOT JUMP TO ACTION</text>
+
+    <line x1="56" y1="82" x2="1224" y2="82" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.2"/>
+    <text x="56" y="68" font-size="9.5" fill="var(--t, currentColor)" letter-spacing="3">SOCIAL CONTENT IS TRAINING MATERIAL, NOT PROOF</text>
+    <text x="1224" y="68" text-anchor="end" font-size="9.5" fill="var(--t, currentColor)" letter-spacing="1">CH.08</text>
+
+    <g transform="translate(92 118)">
+      <text x="86" y="32" text-anchor="middle" font-size="17" font-weight="500">社媒叙事包</text>
+      <text x="86" y="51" text-anchor="middle" font-size="10" fill="var(--t, currentColor)" letter-spacing="1.5">HYPE PACKAGE</text>
+      <path d="M28,122 C44,78 82,72 116,94 C154,118 140,164 102,178 C62,192 12,168 28,122 Z" fill="var(--p, currentColor)" opacity="0.035" stroke="var(--p, currentColor)" stroke-width="0.7"/>
+      <text x="86" y="122" text-anchor="middle" font-size="13" fill="var(--s, currentColor)">截图 · 群聊</text>
+      <text x="86" y="145" text-anchor="middle" font-size="13" fill="var(--s, currentColor)">热词 · 强语气</text>
+
+      <path d="M174,138 C240,138 300,138 360,138" fill="none" stroke="var(--p, currentColor)" stroke-width="0.6" opacity="0.45" marker-end="url(#arrow-claim)"/>
+    </g>
+
+    <g transform="translate(405 105)">
+      <text x="165" y="28" text-anchor="middle" font-size="17" font-weight="500">证据阶梯</text>
+      <text x="165" y="47" text-anchor="middle" font-size="10" fill="var(--t, currentColor)" letter-spacing="1.5">EVIDENCE LADDER</text>
+
+      <polygon points="30,410 300,410 282,350 48,350" fill="var(--p, currentColor)" opacity="0.055" stroke="var(--p, currentColor)" stroke-width="0.5"/>
+      <polygon points="48,350 282,350 260,292 70,292" fill="var(--p, currentColor)" opacity="0.046" stroke="var(--p, currentColor)" stroke-width="0.5"/>
+      <polygon points="70,292 260,292 238,234 92,234" fill="var(--p, currentColor)" opacity="0.037" stroke="var(--p, currentColor)" stroke-width="0.5"/>
+      <polygon points="92,234 238,234 216,176 114,176" fill="var(--p, currentColor)" opacity="0.029" stroke="var(--p, currentColor)" stroke-width="0.5"/>
+      <polygon points="114,176 216,176 194,118 136,118" fill="var(--p, currentColor)" opacity="0.022" stroke="var(--p, currentColor)" stroke-width="0.5"/>
+      <polygon points="136,118 194,118 180,76 150,76" fill="var(--p, currentColor)" opacity="0.016" stroke="var(--p, currentColor)" stroke-width="0.5"/>
+
+      <text x="165" y="391" text-anchor="middle" font-size="12" fill="var(--s, currentColor)">社媒短内容 / 截图 / AI 生成</text>
+      <text x="165" y="333" text-anchor="middle" font-size="12" fill="var(--s, currentColor)">社区讨论 / 机构观点 / 商业媒体</text>
+      <text x="165" y="275" text-anchor="middle" font-size="12" fill="var(--s, currentColor)">行业协会 / 统计报告</text>
+      <text x="165" y="217" text-anchor="middle" font-size="12" fill="var(--s, currentColor)">交易所 / 官方数据 / 登记结算</text>
+      <text x="165" y="159" text-anchor="middle" font-size="12" fill="var(--s, currentColor)">披露文件 / 产品文件 / 公司公告</text>
+      <text x="165" y="104" text-anchor="middle" font-size="12" fill="var(--p, currentColor)" font-weight="500">官方规则 / 监管投教</text>
+
+      <line x1="-38" y1="410" x2="-38" y2="78" stroke="var(--p, currentColor)" stroke-width="1.2" opacity="0.55"/>
+      <path d="M-38,78 L-44,96 L-32,96 Z" fill="var(--p, currentColor)" opacity="0.55"/>
+      <text x="-64" y="250" text-anchor="middle" font-size="10" fill="var(--t, currentColor)" letter-spacing="3" transform="rotate(-90 -64 250)">约束强度上升</text>
+    </g>
+
+    <g transform="translate(800 112)">
+      <text x="170" y="24" text-anchor="middle" font-size="17" font-weight="500">拆解流程</text>
+      <text x="170" y="43" text-anchor="middle" font-size="10" fill="var(--t, currentColor)" letter-spacing="1.5">DISSECTION FLOW</text>
+
+      <g transform="translate(0 76)">
+        <line x1="40" y1="0" x2="40" y2="340" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.22"/>
+        <circle cx="40" cy="0" r="4" fill="var(--p, currentColor)"/>
+        <text x="64" y="5" font-size="13" font-weight="500">1. claim taxonomy</text>
+        <text x="64" y="24" font-size="10" fill="var(--t, currentColor)">规则 / 事实 / 数据 / 预测 / 营销 / 情绪</text>
+
+        <circle cx="40" cy="70" r="4" fill="var(--p, currentColor)" opacity="0.82"/>
+        <text x="64" y="75" font-size="13" font-weight="500">2. evidence ladder</text>
+        <text x="64" y="94" font-size="10" fill="var(--t, currentColor)">去更高层来源找支持</text>
+
+        <circle cx="40" cy="140" r="4" fill="var(--p, currentColor)" opacity="0.64"/>
+        <text x="64" y="145" font-size="13" font-weight="500">3. conflict of interest</text>
+        <text x="64" y="164" font-size="10" fill="var(--t, currentColor)">谁从你相信这句话中获益</text>
+
+        <circle cx="40" cy="210" r="4" fill="var(--p, currentColor)" opacity="0.46"/>
+        <text x="64" y="215" font-size="13" font-weight="500">4. missing risk</text>
+        <text x="64" y="234" font-size="10" fill="var(--t, currentColor)">费用 / 杠杆 / 流动性 / 失败案例</text>
+
+        <circle cx="40" cy="280" r="4" fill="var(--p, currentColor)" opacity="0.32"/>
+        <text x="64" y="285" font-size="13" font-weight="500">5. verification path</text>
+        <text x="64" y="304" font-size="10" fill="var(--t, currentColor)">监管 / 披露 / 产品文件 / 数据口径</text>
+      </g>
+
+      <path d="M-98,238 C-40,222 -10,190 32,154" fill="none" stroke="var(--p, currentColor)" stroke-width="0.4" stroke-dasharray="3 5" opacity="0.3" marker-end="url(#arrow-claim)"/>
+    </g>
+
+    <g transform="translate(165 576)">
+      <line x1="-105" y1="-18" x2="1055" y2="-18" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.18"/>
+      <text x="0" y="14" font-size="13" font-weight="500">结论只允许四种</text>
+      <circle cx="156" cy="10" r="3" fill="var(--p, currentColor)" opacity="0.25"/>
+      <text x="174" y="14" font-size="12" fill="var(--s, currentColor)">丢弃</text>
+      <circle cx="256" cy="10" r="3" fill="var(--p, currentColor)" opacity="0.4"/>
+      <text x="274" y="14" font-size="12" fill="var(--s, currentColor)">留作训练</text>
+      <circle cx="388" cy="10" r="3" fill="var(--p, currentColor)" opacity="0.62"/>
+      <text x="406" y="14" font-size="12" fill="var(--s, currentColor)">待核验</text>
+      <circle cx="500" cy="10" r="3" fill="var(--p, currentColor)" opacity="0.82"/>
+      <text x="518" y="14" font-size="12" fill="var(--s, currentColor)">可进入研究</text>
+      <path d="M650,8 C712,8 786,8 850,8" fill="none" stroke="var(--p, currentColor)" stroke-width="0.45" opacity="0.25"/>
+      <text x="870" y="14" font-size="12" fill="var(--t, currentColor)">不能直接变成行动</text>
+    </g>
+
+    <text x="640" y="674" text-anchor="middle" font-size="10" fill="var(--t, currentColor)" letter-spacing="1">A strong narrative only earns the right to be checked. It does not earn the right to be acted on.</text>
+  </g>
+</svg>
+

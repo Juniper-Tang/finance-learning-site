@@ -1,0 +1,115 @@
+{
+  "chapterId": "ch07_data_and_tools",
+  "version": "v1",
+  "notes": "第七章小节级图表 spec。用于解释数据、字段和工具边界，不提供策略参数、买卖信号或实盘流程。",
+  "diagrams": [
+    {
+      "id": "source-constraint-axis",
+      "insertAfterHeading": "1. 数据来源要按约束强度分层",
+      "type": "axis",
+      "label": "小节图解",
+      "title": "数据来源先看约束强度",
+      "question": "为什么工具接口不是事实源本身？",
+      "caption": "来源越接近披露、监管和交易所，事实约束通常越强；越接近社区，越只能当线索。",
+      "axes": {
+        "xLeft": "易上手",
+        "xRight": "更正式",
+        "yTop": "约束强",
+        "yBottom": "约束弱"
+      },
+      "points": [
+        { "label": "监管披露", "x": 82, "y": 18, "tone": "focus" },
+        { "label": "交易所", "x": 72, "y": 24, "tone": "focus" },
+        { "label": "基金文件", "x": 62, "y": 34, "tone": "focus" },
+        { "label": "宏观统计", "x": 58, "y": 42, "tone": "muted" },
+        { "label": "商业库", "x": 42, "y": 52, "tone": "muted" },
+        { "label": "开源接口", "x": 28, "y": 66, "tone": "muted" },
+        { "label": "社区样本", "x": 18, "y": 82, "tone": "muted" }
+      ],
+      "callout": "接口是通道，原始来源和字段字典才是核查入口。",
+      "mermaidSource": "quadrantChart\n  x-axis 易上手 --> 更正式\n  y-axis 约束弱 --> 约束强\n  监管披露: [0.82, 0.82]\n  交易所: [0.72, 0.76]\n  基金文件: [0.62, 0.66]\n  宏观统计: [0.58, 0.58]\n  商业库: [0.42, 0.48]\n  开源接口: [0.28, 0.34]\n  社区样本: [0.18, 0.18]"
+    },
+    {
+      "id": "price-field-grid",
+      "insertAfterHeading": "2. 字段名称相同，含义可能不同",
+      "type": "icon-grid",
+      "label": "小节图解",
+      "title": "价格不是一个字段",
+      "question": "同样叫价格，可能有哪些不同口径？",
+      "caption": "字段名越熟悉，越要回到数据字典看定义。",
+      "items": [
+        { "title": "交易价", "detail": "市场成交" },
+        { "title": "收盘价", "detail": "规则定义" },
+        { "title": "结算价", "detail": "结算使用" },
+        { "title": "净值", "detail": "基金估算" },
+        { "title": "复权价", "detail": "公司行动调整" },
+        { "title": "估值价", "detail": "模型或方法" }
+      ],
+      "callout": "口径不清，后面的图表和回测都会被污染。",
+      "mermaidSource": "flowchart TB\n  price[价格字段]\n  price --- trade[交易价]\n  price --- close[收盘价]\n  price --- settle[结算价]\n  price --- nav[净值]\n  price --- adjusted[复权价]\n  price --- value[估值价]"
+    },
+    {
+      "id": "macro-revision-timeline",
+      "insertAfterHeading": "4. FRED 用于宏观时间序列，但宏观数据会修订",
+      "type": "timeline",
+      "label": "小节图解",
+      "title": "宏观数据有版本",
+      "question": "为什么不能只看今天下载到的历史序列？",
+      "caption": "宏观数据常有发布、修订和版本差异，回看历史决策时要记录可见时间。",
+      "steps": [
+        { "title": "系列 ID", "detail": "先确认变量" },
+        { "title": "初次发布", "detail": "当时可见" },
+        { "title": "后续修订", "detail": "历史数变化" },
+        { "title": "记录 vintage", "detail": "保留版本" },
+        { "title": "限定用途", "detail": "环境变量，不是信号" }
+      ],
+      "mermaidSource": "timeline\n  title 宏观数据版本路径\n  系列ID : 确认变量\n  初次发布 : 当时可见\n  后续修订 : 历史数变化\n  记录版本 : 避免前视\n  限定用途 : 只作环境变量"
+    },
+    {
+      "id": "tool-boundary-compare",
+      "insertAfterHeading": "7. 开源工具只证明“能做什么”，不证明“会赚钱”",
+      "type": "compare",
+      "label": "小节图解",
+      "title": "工具能力不是收益证据",
+      "question": "开源工具在学习中应该放在哪里？",
+      "caption": "工具适合学习数据、规则和研究流程；不能替代披露、风险和人工复核。",
+      "columns": [
+        {
+          "title": "可以学习",
+          "subtitle": "方法",
+          "items": ["数据获取", "字段处理", "规则表达", "研究流程"]
+        },
+        {
+          "title": "需要核查",
+          "subtitle": "边界",
+          "items": ["数据来源", "成本假设", "许可限制", "版本变化"]
+        },
+        {
+          "title": "不能证明",
+          "subtitle": "结论",
+          "items": ["未来盈利", "适合个人", "可直接实盘", "参数有效"]
+        }
+      ],
+      "footer": "能跑通流程，不等于能承担真实资金风险。",
+      "mermaidSource": "flowchart LR\n  tool[开源工具] --> learn[可以学习]\n  tool --> check[需要核查]\n  tool --> no[不能证明]"
+    },
+    {
+      "id": "backtest-research-flow",
+      "insertAfterHeading": "8. 回测是研究工具，不是赚钱证明",
+      "type": "flow",
+      "label": "小节图解",
+      "title": "回测要经过偏差闸门",
+      "question": "一条回测曲线为什么不能直接变成结论？",
+      "caption": "回测只能进入研究记录；数据、模型、执行和样本外都要过闸。",
+      "steps": [
+        { "title": "数据输入", "detail": "来源 / 字段 / 缺失" },
+        { "title": "规则表达", "detail": "参数 / 假设 / 成本" },
+        { "title": "偏差检查", "detail": "幸存者 / 前视 / 过拟合" },
+        { "title": "执行现实", "detail": "滑点 / 流动性 / 税费" },
+        { "title": "样本外", "detail": "压力和失败场景" },
+        { "title": "研究记录", "detail": "只写能说明什么" }
+      ],
+      "mermaidSource": "flowchart LR\n  data[数据输入] --> rule[规则表达]\n  rule --> bias[偏差检查]\n  bias --> execution[执行现实]\n  execution --> outsample[样本外]\n  outsample --> log[研究记录]"
+    }
+  ]
+}

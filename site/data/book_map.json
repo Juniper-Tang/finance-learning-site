@@ -1,0 +1,49 @@
+{
+  "levels": [
+    {
+      "id": "L0",
+      "title": "金钱观和行为启蒙",
+      "books": [
+        {"title": "小狗钱钱", "read_for": "目标、储蓄、现金流", "output": "金钱目标清单"},
+        {"title": "The Psychology of Money", "read_for": "行为金融和长期主义", "output": "投资行为风险清单"},
+        {"title": "Your Money or Your Life", "read_for": "钱、时间和消费选择", "output": "支出-时间换算表"}
+      ]
+    },
+    {
+      "id": "L1",
+      "title": "指数、分散、长期",
+      "books": [
+        {"title": "The Little Book of Common Sense Investing", "read_for": "低成本指数投资", "output": "费用影响笔记"},
+        {"title": "The Bogleheads' Guide to Investing", "read_for": "长期投资流程", "output": "个人投资原则草案"},
+        {"title": "A Random Walk Down Wall Street", "read_for": "随机性和有效市场", "output": "不急着选股的理由"}
+      ]
+    },
+    {
+      "id": "L2",
+      "title": "资产配置和系统",
+      "books": [
+        {"title": "The Four Pillars of Investing", "read_for": "理论、历史、心理和行业", "output": "全局框架图"},
+        {"title": "All About Asset Allocation", "read_for": "资产组合和再平衡", "output": "模拟配置图"},
+        {"title": "The Investor's Manifesto", "read_for": "长期纪律", "output": "个人守则"}
+      ]
+    },
+    {
+      "id": "L3",
+      "title": "主动研究扩展",
+      "books": [
+        {"title": "The Intelligent Investor", "read_for": "安全边际和防御型投资者", "output": "主动投资警戒线"},
+        {"title": "One Up on Wall Street", "read_for": "从生活观察公司", "output": "商业模式笔记"},
+        {"title": "Common Stocks and Uncommon Profits", "read_for": "企业质量和管理层", "output": "公司研究问题清单"}
+      ]
+    },
+    {
+      "id": "L4",
+      "title": "风险和失败案例",
+      "books": [
+        {"title": "Fooled by Randomness", "read_for": "运气和能力的混淆", "output": "运气误判清单"},
+        {"title": "The Black Swan", "read_for": "极端事件", "output": "压力测试问题"},
+        {"title": "When Genius Failed", "read_for": "杠杆和模型自信", "output": "工具风险笔记"}
+      ]
+    }
+  ]
+}

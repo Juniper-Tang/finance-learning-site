@@ -1,0 +1,106 @@
+<svg width="100%" viewBox="0 0 1280 720" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>社媒观点拆解证据闸门 v2</title>
+  <desc>从社媒 claim 到证据核验和输出层级的闸门流程。</desc>
+  <defs>
+    <marker id="claim2-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
+      <path d="M2 1 L8 5 L2 9" fill="none" stroke="var(--p, currentColor)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <g font-family="var(--font-sans, sans-serif)" fill="var(--p, currentColor)" stroke-linecap="round" stroke-linejoin="round">
+    <text x="640" y="38" text-anchor="middle" font-size="20" font-weight="500">第八章 社媒观点拆解</text>
+    <text x="640" y="58" text-anchor="middle" font-size="13" fill="var(--t, currentColor)" letter-spacing="1">A CLAIM MUST PASS GATES BEFORE IT CAN ENTER RESEARCH</text>
+    <line x1="56" y1="82" x2="1224" y2="82" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.22"/>
+
+    <g transform="translate(70 128)">
+      <text x="0" y="0" font-size="10" fill="var(--t, currentColor)" letter-spacing="3">INPUT</text>
+      <rect x="0" y="34" width="225" height="318" fill="var(--p, currentColor)" opacity="0.024"/>
+      <line x1="0" y1="34" x2="225" y2="34" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.44"/>
+      <text x="24" y="76" font-size="17" font-weight="500">社媒叙事包</text>
+      <text x="24" y="100" font-size="10" fill="var(--t, currentColor)" letter-spacing="1.3">HYPE PACKAGE</text>
+      <text x="24" y="150" font-size="12">强语气</text>
+      <text x="112" y="150" font-size="12">收益截图</text>
+      <text x="24" y="190" font-size="12">KOL 目标价</text>
+      <text x="112" y="190" font-size="12">群聊截图</text>
+      <text x="24" y="230" font-size="12">AI / crypto</text>
+      <text x="112" y="230" font-size="12">主题 ETF</text>
+      <line x1="24" y1="270" x2="180" y2="270" stroke="var(--p, currentColor)" stroke-width="0.35" opacity="0.24"/>
+      <text x="24" y="300" font-size="10" fill="var(--t, currentColor)">它只能提出问题</text>
+      <text x="24" y="322" font-size="10" fill="var(--t, currentColor)">不能直接给行动</text>
+    </g>
+
+    <g transform="translate(345 128)">
+      <text x="0" y="0" font-size="10" fill="var(--t, currentColor)" letter-spacing="3">GATE 1</text>
+      <rect x="0" y="34" width="230" height="318" fill="var(--p, currentColor)" opacity="0.018"/>
+      <line x1="0" y1="34" x2="230" y2="34" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.44"/>
+      <text x="24" y="76" font-size="17" font-weight="500">先分类 claim</text>
+      <text x="24" y="100" font-size="10" fill="var(--t, currentColor)" letter-spacing="1.3">TYPE BEFORE VERIFYING</text>
+      <circle cx="28" cy="145" r="3" fill="var(--p, currentColor)" opacity="0.78"/>
+      <text x="46" y="149" font-size="12">规则 claim</text>
+      <circle cx="28" cy="185" r="3" fill="var(--p, currentColor)" opacity="0.68"/>
+      <text x="46" y="189" font-size="12">事实 / 数据 claim</text>
+      <circle cx="28" cy="225" r="3" fill="var(--p, currentColor)" opacity="0.52"/>
+      <text x="46" y="229" font-size="12">预测 / 观点 claim</text>
+      <circle cx="28" cy="265" r="3" fill="var(--p, currentColor)" opacity="0.36"/>
+      <text x="46" y="269" font-size="12">营销 / 情绪 claim</text>
+      <text x="24" y="316" font-size="10" fill="var(--t, currentColor)">类型错，核验方向就错</text>
+    </g>
+
+    <g transform="translate(630 105)">
+      <text x="0" y="23" font-size="10" fill="var(--t, currentColor)" letter-spacing="3">GATE 2</text>
+      <text x="0" y="65" font-size="17" font-weight="500">证据阶梯</text>
+      <text x="0" y="88" font-size="10" fill="var(--t, currentColor)" letter-spacing="1.3">HIGHER CONSTRAINT, STRONGER EVIDENCE</text>
+
+      <polygon points="0,395 260,395 244,338 16,338" fill="var(--p, currentColor)" opacity="0.054" stroke="var(--p, currentColor)" stroke-width="0.5"/>
+      <polygon points="16,338 244,338 224,281 36,281" fill="var(--p, currentColor)" opacity="0.043" stroke="var(--p, currentColor)" stroke-width="0.5"/>
+      <polygon points="36,281 224,281 204,224 56,224" fill="var(--p, currentColor)" opacity="0.033" stroke="var(--p, currentColor)" stroke-width="0.5"/>
+      <polygon points="56,224 204,224 184,167 76,167" fill="var(--p, currentColor)" opacity="0.025" stroke="var(--p, currentColor)" stroke-width="0.5"/>
+      <polygon points="76,167 184,167 164,110 96,110" fill="var(--p, currentColor)" opacity="0.018" stroke="var(--p, currentColor)" stroke-width="0.5"/>
+
+      <text x="130" y="373" text-anchor="middle" font-size="11" fill="var(--s, currentColor)">社媒 / 截图 / AI 生成</text>
+      <text x="130" y="316" text-anchor="middle" font-size="11" fill="var(--s, currentColor)">社区 / 商业媒体</text>
+      <text x="130" y="259" text-anchor="middle" font-size="11" fill="var(--s, currentColor)">行业协会 / 统计</text>
+      <text x="130" y="202" text-anchor="middle" font-size="11" fill="var(--s, currentColor)">交易所 / 官方数据</text>
+      <text x="130" y="145" text-anchor="middle" font-size="11" font-weight="500">监管 / 披露文件</text>
+    </g>
+
+    <g transform="translate(950 128)">
+      <text x="0" y="0" font-size="10" fill="var(--t, currentColor)" letter-spacing="3">OUTPUT</text>
+      <rect x="0" y="34" width="230" height="318" fill="var(--p, currentColor)" opacity="0.024"/>
+      <line x1="0" y1="34" x2="230" y2="34" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.44"/>
+      <text x="24" y="76" font-size="17" font-weight="500">只允许四种结果</text>
+      <text x="24" y="100" font-size="10" fill="var(--t, currentColor)" letter-spacing="1.3">NO DIRECT ACTION</text>
+      <circle cx="28" cy="150" r="3" fill="var(--p, currentColor)" opacity="0.28"/>
+      <text x="46" y="154" font-size="12">丢弃</text>
+      <circle cx="28" cy="195" r="3" fill="var(--p, currentColor)" opacity="0.42"/>
+      <text x="46" y="199" font-size="12">留作训练</text>
+      <circle cx="28" cy="240" r="3" fill="var(--p, currentColor)" opacity="0.62"/>
+      <text x="46" y="244" font-size="12">待核验</text>
+      <circle cx="28" cy="285" r="3" fill="var(--p, currentColor)" opacity="0.82"/>
+      <text x="46" y="289" font-size="12">可进入研究</text>
+      <text x="24" y="324" font-size="10" fill="var(--t, currentColor)">没有“立刻买入”输出</text>
+    </g>
+
+    <path d="M295,288 C318,288 324,288 345,288" fill="none" stroke="var(--p, currentColor)" stroke-width="0.6" opacity="0.5" marker-end="url(#claim2-arrow)"/>
+    <path d="M575,288 C600,288 606,288 630,288" fill="none" stroke="var(--p, currentColor)" stroke-width="0.6" opacity="0.5" marker-end="url(#claim2-arrow)"/>
+    <path d="M890,288 C918,288 924,288 950,288" fill="none" stroke="var(--p, currentColor)" stroke-width="0.6" opacity="0.5" marker-end="url(#claim2-arrow)"/>
+
+    <g transform="translate(70 552)">
+      <line x1="0" y1="0" x2="1140" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.18"/>
+      <text x="0" y="32" font-size="13" font-weight="500">额外检查</text>
+      <text x="120" y="32" font-size="12" fill="var(--s, currentColor)">利益冲突</text>
+      <text x="245" y="32" font-size="12" fill="var(--s, currentColor)">缺失风险</text>
+      <text x="370" y="32" font-size="12" fill="var(--s, currentColor)">适用地区</text>
+      <text x="495" y="32" font-size="12" fill="var(--s, currentColor)">费用口径</text>
+      <text x="620" y="32" font-size="12" fill="var(--s, currentColor)">失败条件</text>
+      <text x="760" y="32" font-size="12" fill="var(--t, currentColor)">任何一个缺失，都只能停在待核验</text>
+    </g>
+
+    <g transform="translate(70 638)">
+      <line x1="0" y1="0" x2="1140" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.18"/>
+      <text x="570" y="28" text-anchor="middle" font-size="13" font-weight="500">社媒内容最多让一个问题进入核验流程，不能让一个行动直接发生</text>
+      <text x="570" y="48" text-anchor="middle" font-size="9.5" fill="var(--t, currentColor)" letter-spacing="1">A claim earns the right to be checked, not the right to be acted on.</text>
+    </g>
+  </g>
+</svg>
+

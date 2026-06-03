@@ -1,0 +1,98 @@
+{
+  "chapterId": "ch09_region_rules",
+  "version": "v1",
+  "notes": "第九章小节级图表 spec。用于解释地区规则边界，不提供开户、税务或跨境投资建议。",
+  "diagrams": [
+    {
+      "id": "jurisdiction-boundary-network",
+      "insertAfterHeading": "1. 地区不是网页语言，而是规则边界",
+      "type": "network",
+      "label": "小节图解",
+      "title": "规则边界不是语言边界",
+      "question": "判断一个材料适不适用，先看哪些边界？",
+      "caption": "同一种产品名，可能落在不同规则包里。",
+      "center": "规则边界",
+      "nodes": [
+        { "title": "税务居民", "detail": "个人身份" },
+        { "title": "开户主体", "detail": "谁监管" },
+        { "title": "产品注册", "detail": "哪里发行" },
+        { "title": "交易场所", "detail": "哪里成交" },
+        { "title": "结算系统", "detail": "哪里交收" },
+        { "title": "销售规则", "detail": "谁能卖" }
+      ],
+      "callout": "网页语言只能帮助阅读，不能决定规则适用。"
+    },
+    {
+      "id": "availability-fit-flow",
+      "insertAfterHeading": "2. 产品可得性不等于适合，也不等于税务简单",
+      "type": "flow",
+      "label": "小节图解",
+      "title": "看得到，要拆成几件事",
+      "question": "为什么产品页面可见不等于适合？",
+      "caption": "把可见、可买、适合、税务分开。",
+      "steps": [
+        { "title": "页面可见", "detail": "能看到信息" },
+        { "title": "账户可买", "detail": "权限和渠道" },
+        { "title": "销售范围", "detail": "面向谁销售" },
+        { "title": "披露文件", "detail": "费用和风险" },
+        { "title": "税务问题", "detail": "另查入口" },
+        { "title": "未确认项", "detail": "单独标记" }
+      ]
+    },
+    {
+      "id": "settlement-infrastructure-timeline",
+      "insertAfterHeading": "3. 结算是市场基础设施，不是页面刷新速度",
+      "type": "timeline",
+      "label": "小节图解",
+      "title": "成交页面不是终点",
+      "question": "成交之后还有哪些基础设施步骤？",
+      "caption": "页面更新快，不代表资金和证券已经最终交收。",
+      "steps": [
+        { "title": "成交", "detail": "价格与数量匹配" },
+        { "title": "确认", "detail": "交易记录形成" },
+        { "title": "清算", "detail": "计算应收应付" },
+        { "title": "交收", "detail": "资金证券交割" },
+        { "title": "可用/对账", "detail": "账户记录核对" }
+      ]
+    },
+    {
+      "id": "suitability-disclosure-compare",
+      "insertAfterHeading": "4. 适当性和披露文件是保护机制，但不能替代理解",
+      "type": "compare",
+      "label": "小节图解",
+      "title": "保护机制不是替你理解",
+      "question": "适当性和披露文件分别保护什么？",
+      "caption": "一个是销售门槛，一个是阅读入口。",
+      "columns": [
+        {
+          "title": "适当性",
+          "subtitle": "销售门槛",
+          "items": ["经验与风险承受", "产品复杂度", "不能替你判断"]
+        },
+        {
+          "title": "披露文件",
+          "subtitle": "阅读入口",
+          "items": ["目标、费用、风险", "流动性与限制", "不证明适合个人"]
+        }
+      ],
+      "footer": "平台允许购买，不等于读者已经理解。"
+    },
+    {
+      "id": "tax-entry-flow",
+      "insertAfterHeading": "5. 税务只做入口，不在白皮书中下结论",
+      "type": "flow",
+      "label": "小节图解",
+      "title": "税务问题只引到入口",
+      "question": "为什么本章不直接给税务结论？",
+      "caption": "税务要看身份、产品、收入类型和地区。",
+      "steps": [
+        { "title": "税务居民", "detail": "先确认身份" },
+        { "title": "产品类型", "detail": "股票/基金等" },
+        { "title": "收入类型", "detail": "分红/利得等" },
+        { "title": "多地规则", "detail": "可能叠加" },
+        { "title": "官方入口", "detail": "税务机关/专业人士" },
+        { "title": "不下结论", "detail": "保留未确认" }
+      ]
+    }
+  ]
+}

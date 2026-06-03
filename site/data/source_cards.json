@@ -1,0 +1,276 @@
+{
+  "sources": [
+    {
+      "id": "SRC-CFPB-001",
+      "name": "CFPB Emergency Fund",
+      "type": "官方",
+      "url": "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/",
+      "use": "应急金、现金流、先保护再投资",
+      "rating": "A / 1-2 / C4"
+    },
+    {
+      "id": "SRC-CONSUMER-001",
+      "name": "consumer.gov Budget",
+      "type": "官方",
+      "url": "https://consumer.gov/your-money/making-budget",
+      "use": "预算和储蓄习惯",
+      "rating": "A / 2 / C4"
+    },
+    {
+      "id": "SRC-INVESTOR-001",
+      "name": "Investor.gov Asset Allocation",
+      "type": "官方",
+      "url": "https://www.investor.gov/introduction-investing/getting-started/asset-allocation",
+      "use": "时间期限、风险承受、资产配置、分散化",
+      "rating": "A / 1-2 / C5"
+    },
+    {
+      "id": "SRC-FINRA-001",
+      "name": "FINRA Risk",
+      "type": "官方/自律组织",
+      "url": "https://www.finra.org/investors/investing/investing-basics/risk",
+      "use": "投资风险不可消除，需用资产配置和分散化管理",
+      "rating": "A / 1-2 / C5"
+    },
+    {
+      "id": "SRC-FINRA-002",
+      "name": "FINRA Mutual Funds",
+      "type": "官方/自律组织",
+      "url": "https://www.finra.org/investors/investing/investment-products/mutual-funds",
+      "use": "基金运作、费用、招募说明书、风险",
+      "rating": "A / 1-2 / C5"
+    },
+    {
+      "id": "SRC-SEC-001",
+      "name": "SEC Asset Allocation Guide",
+      "type": "官方",
+      "url": "https://www.sec.gov/about/reports-publications/investorpubsassetallocationhtm",
+      "use": "股票、债券、现金、目标期限和资产配置",
+      "rating": "A / 1-2 / C5"
+    },
+    {
+      "id": "SRC-AMAC-001",
+      "name": "中国证券投资基金业协会基金基础知识",
+      "type": "行业协会",
+      "url": "https://investor.amac.org.cn/investread/tzbdjczs/202006/t20200603_9658.html",
+      "use": "公募基金特点、组合投资、分散风险、托管",
+      "rating": "A / 1-2 / C4-C5"
+    },
+    {
+      "id": "SRC-AMAC-002",
+      "name": "公募基金投资者教育工作指引",
+      "type": "行业协会",
+      "url": "https://www.amac.org.cn/xwfb/xhyw/202309/P020231126420844976869.pdf",
+      "use": "投教目标：认知、技能、理念",
+      "rating": "A / 1-2 / C4-C5"
+    },
+    {
+      "id": "SRC-SSE-001",
+      "name": "上海证券交易所股票投资",
+      "type": "交易所",
+      "url": "https://one.sse.com.cn/onething/gptz/",
+      "use": "A 股交易基础、风险揭示、交易时间、费用",
+      "rating": "A / 1-2 / C5"
+    },
+    {
+      "id": "SRC-SZSE-001",
+      "name": "深圳证券交易所投资者教育中心",
+      "type": "交易所",
+      "url": "https://investor.szse.cn/aboutus/eductionCentre/index.html",
+      "use": "证券知识、规则、理性投资、风险认知",
+      "rating": "A / 1-2 / C5"
+    },
+    {
+      "id": "SRC-INVESTORCN-001",
+      "name": "中国投资者网知识普及",
+      "type": "投教入口",
+      "url": "https://www.investor.org.cn/learning_center/",
+      "use": "基础知识、风险警示、适当性知识入口",
+      "rating": "A / 2 / C4-C5"
+    },
+    {
+      "id": "SRC-NFRA-001",
+      "name": "金融机构产品适当性管理办法",
+      "type": "监管/政策",
+      "url": "https://www.gov.cn/zhengce/202507/content_7031783.htm",
+      "use": "产品适当性、风险承受能力、禁止误导性销售",
+      "rating": "A / 1 / C5"
+    },
+    {
+      "id": "SRC-BOC-001",
+      "name": "金融知识普及月材料",
+      "type": "机构投教",
+      "url": "https://www.boc.cn/aboutboc/BCP/202209/t20220901_21716178.html",
+      "use": "金融风险防范、保本高收益识别",
+      "rating": "B / 2 / C3-C4"
+    },
+    {
+      "id": "SRC-ICI-001",
+      "name": "ICI 2026 Investment Company Fact Book",
+      "type": "行业数据",
+      "url": "https://www.ici.org/system/files/2026-04/2026-factbook.pdf",
+      "use": "ETF、基金行业规模和结构",
+      "rating": "A / 1-2 / C4"
+    },
+    {
+      "id": "SRC-MSTAR-001",
+      "name": "Morningstar US Fund Flows",
+      "type": "机构数据",
+      "url": "https://www.morningstar.com/funds/investors-shift-into-risk-on-mode-key-takeaways-us-fund-flows-april",
+      "use": "美国基金流向、风险偏好观察",
+      "rating": "B+ / 2 / C3"
+    },
+    {
+      "id": "SRC-VANGUARD-AI-001",
+      "name": "Vanguard AI exuberance outlook",
+      "type": "机构观点",
+      "url": "https://investor.vanguard.com/investor-resources-education/article/ai-exuberance-economic-upside-stock-market-downside",
+      "use": "AI 主题的收益和风险框架",
+      "rating": "B+ / 2 / C3"
+    },
+    {
+      "id": "SRC-BOGLE-001",
+      "name": "Bogleheads About Us",
+      "type": "社区",
+      "url": "https://www.bogleheads.org/AboutUs.htm",
+      "use": "长期、低成本、分散化社区哲学",
+      "rating": "B / 2-3 / C2"
+    },
+    {
+      "id": "SRC-REDDIT-BH-001",
+      "name": "r/Bogleheads beginner thread",
+      "type": "社区",
+      "url": "https://www.reddit.com/r/Bogleheads/comments/1l6j6tj/new_to_rbogleheads_read_this_first/",
+      "use": "新手社区问题和共识观察",
+      "rating": "C / 3 / C1"
+    },
+    {
+      "id": "SRC-REDDIT-PF-001",
+      "name": "r/personalfinance investing help",
+      "type": "社区",
+      "url": "https://www.reddit.com/r/personalfinance/comments/119iv0e/need_help_investing/",
+      "use": "个人财务优先级和投资前置问题",
+      "rating": "C / 3 / C1"
+    },
+    {
+      "id": "SRC-REDDIT-INV-001",
+      "name": "r/investing book discussion",
+      "type": "社区",
+      "url": "https://www.reddit.com/r/investing/comments/1l4tpj9/investment_books_that_are_worth_the_investment/",
+      "use": "社区书单线索",
+      "rating": "C / 3 / C1"
+    },
+    {
+      "id": "SRC-X-API-001",
+      "name": "X Trends API docs",
+      "type": "平台文档",
+      "url": "https://docs.x.com/x-api/trends/introduction",
+      "use": "趋势数据方法和限制",
+      "rating": "B / 2 / C2"
+    },
+    {
+      "id": "SRC-X-GRAYSCALE-001",
+      "name": "Grayscale X risk disclosure example",
+      "type": "社媒样本",
+      "url": "https://x.com/Grayscale/status/2025239368022286687",
+      "use": "社媒金融产品宣传中的风险提示样本",
+      "rating": "C / 3 / C1"
+    },
+    {
+      "id": "SRC-X-GLOBALMKT-001",
+      "name": "Global Markets Investor X sample",
+      "type": "社媒样本",
+      "url": "https://x.com/GlobalMktObserv/status/2042380036947198063",
+      "use": "市场情绪和叙事样本",
+      "rating": "C / 3-4 / C1"
+    },
+    {
+      "id": "SRC-BOOK-BOGLE-001",
+      "name": "The Little Book of Common Sense Investing",
+      "type": "书籍",
+      "url": "https://openlibrary.org/books/OL29344135M/Little_Book_of_Common_Sense_Investing",
+      "use": "指数投资、低成本、长期持有",
+      "rating": "B / 2-3 / C2"
+    },
+    {
+      "id": "SRC-BOOK-BOGLEHEADS-001",
+      "name": "Bogleheads guide references",
+      "type": "书籍/社区",
+      "url": "https://www.bogleheads.org/AboutUs.htm",
+      "use": "Bogleheads 书籍和社区投资哲学",
+      "rating": "B / 2-3 / C2"
+    },
+    {
+      "id": "SRC-BOOK-MALKIEL-001",
+      "name": "A Random Walk Down Wall Street",
+      "type": "书籍",
+      "url": "https://openlibrary.org/books/OL7455219M",
+      "use": "市场随机性、有效市场、长期配置",
+      "rating": "B / 2-3 / C2"
+    },
+    {
+      "id": "SRC-BOOK-HOUSEL-001",
+      "name": "The Psychology of Money",
+      "type": "书籍",
+      "url": "https://en.wikipedia.org/wiki/The_Psychology_of_Money",
+      "use": "金钱心理和行为金融启蒙",
+      "rating": "B- / 3 / C1-C2"
+    },
+    {
+      "id": "SRC-LEARNING-CMU-001",
+      "name": "CMU Retrieval Practice",
+      "type": "学习科学",
+      "url": "https://www.cmu.edu/teaching/resources/instructionalstrategies/activelearningstrategies/retrievalpractice/index.html",
+      "use": "测验作为回忆练习和应用练习的依据",
+      "rating": "A / 1-2 / C4"
+    },
+    {
+      "id": "SRC-AKSHARE-001",
+      "name": "AKShare GitHub",
+      "type": "开源工具",
+      "url": "https://github.com/akfamily/akshare",
+      "use": "金融数据接口库，数据风险提示",
+      "rating": "B / 2 / C3-C4"
+    },
+    {
+      "id": "SRC-VECTORBT-001",
+      "name": "VectorBT Docs",
+      "type": "开源工具",
+      "url": "https://vectorbt.dev/",
+      "use": "回测和量化分析工具，教育用途免责声明",
+      "rating": "B / 2 / C3"
+    },
+    {
+      "id": "SRC-BACKTRADER-001",
+      "name": "Backtrader Docs",
+      "type": "开源工具",
+      "url": "https://www.backtrader.com/",
+      "use": "回测框架和策略学习",
+      "rating": "B / 2 / C3"
+    },
+    {
+      "id": "SRC-ZIPLINE-001",
+      "name": "Zipline Reloaded GitHub",
+      "type": "开源工具",
+      "url": "https://github.com/stefan-jansen/zipline-reloaded",
+      "use": "事件驱动回测框架",
+      "rating": "B / 2 / C3"
+    },
+    {
+      "id": "SRC-QLIB-001",
+      "name": "Microsoft Qlib Docs",
+      "type": "开源工具",
+      "url": "https://github.com/microsoft/qlib/blob/main/docs/index.rst",
+      "use": "AI 量化研究平台",
+      "rating": "B / 2 / C3-C4"
+    },
+    {
+      "id": "SRC-VNPY-001",
+      "name": "vn.py GitHub",
+      "type": "开源工具",
+      "url": "https://github.com/vnpy/vnpy",
+      "use": "国内开源量化交易平台框架",
+      "rating": "B / 2 / C3"
+    }
+  ]
+}

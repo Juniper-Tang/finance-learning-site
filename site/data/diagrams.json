@@ -1,0 +1,281 @@
+{
+  "diagrams": [
+    {
+      "id": "overview_learning_map",
+      "title": "总学习地图",
+      "type": "flowchart",
+      "code": [
+        "flowchart LR",
+        "  M00[\"M00 财务安全\"] --> M10[\"M10 风险画像\"]",
+        "  M10 --> M20[\"M20 资产配置\"]",
+        "  M20 --> M30[\"M30 基金 ETF\"]",
+        "  M20 --> M40[\"M40 股票基础\"]",
+        "  M30 --> M50[\"M50 风险红旗\"]",
+        "  M40 --> M50",
+        "  M50 --> M60[\"M60 工具实验\"]",
+        "  M50 --> M70[\"M70 趋势雷达\"]",
+        "  M50 --> M80[\"M80 书籍学派\"]",
+        "  M60 --> M90[\"M90 实践闭环\"]",
+        "  M70 --> M90",
+        "  M80 --> M90",
+        "  M90 --> M95[\"M95 市场边界\"]",
+        "  classDef base fill:#dcfce7,stroke:#0f766e,color:#0f172a",
+        "  classDef product fill:#dbeafe,stroke:#2563eb,color:#0f172a",
+        "  classDef risk fill:#fee2e2,stroke:#dc2626,color:#0f172a",
+        "  classDef tool fill:#f0f9ff,stroke:#0284c7,color:#0f172a",
+        "  classDef social fill:#fef3c7,stroke:#f59e0b,color:#0f172a",
+        "  classDef book fill:#ede9fe,stroke:#7c3aed,color:#0f172a",
+        "  classDef practice fill:#e0f2fe,stroke:#0284c7,color:#0f172a",
+        "  classDef boundary fill:#f1f5f9,stroke:#475569,color:#0f172a",
+        "  class M00,M10,M20 base",
+        "  class M30,M40 product",
+        "  class M50 risk",
+        "  class M60 tool",
+        "  class M70 social",
+        "  class M80 book",
+        "  class M90 practice",
+        "  class M95 boundary"
+      ]
+    },
+    {
+      "id": "M00_money_safety_decision",
+      "title": "投资前资金决策树",
+      "type": "flowchart",
+      "code": [
+        "flowchart TD",
+        "  A[\"这笔钱能投资吗\"] --> B{\"会影响生活吗\"}",
+        "  B -->|会| C[\"先留现金\"]",
+        "  B -->|不会| D{\"有应急金吗\"}",
+        "  D -->|没有| E[\"先建安全垫\"]",
+        "  D -->|有| F{\"期限够长吗\"}",
+        "  F -->|短于1年| G[\"别进高波动\"]",
+        "  F -->|较长| H[\"学习资金池\"]",
+        "  H --> I[\"小额模拟\"]",
+        "  H --> J[\"继续学习\"]",
+        "  classDef stop fill:#fee2e2,stroke:#dc2626,color:#111827",
+        "  classDef go fill:#dcfce7,stroke:#0f766e,color:#111827",
+        "  class C,E,G stop",
+        "  class H,I,J go"
+      ]
+    },
+    {
+      "id": "M10_risk_meter",
+      "title": "风险画像仪表盘",
+      "type": "flowchart",
+      "code": [
+        "flowchart LR",
+        "  R[\"风险画像\"] --> A[\"财务承受\"]",
+        "  R --> B[\"时间期限\"]",
+        "  R --> C[\"心理反应\"]",
+        "  R --> D[\"知识水平\"]",
+        "  R --> E[\"退出计划\"]",
+        "  A --> A1[\"亏损金额\"]",
+        "  B --> B1[\"用钱时间\"]",
+        "  C --> C1[\"恐慌阈值\"]",
+        "  D --> D1[\"理解产品\"]",
+        "  E --> E1[\"何时暂停\"]"
+      ]
+    },
+    {
+      "id": "M20_allocation_roles",
+      "title": "资产角色图",
+      "type": "flowchart",
+      "code": [
+        "flowchart TD",
+        "  P[\"资产配置\"] --> C[\"现金\"]",
+        "  P --> B[\"债券\"]",
+        "  P --> S[\"股票\"]",
+        "  P --> F[\"基金 ETF\"]",
+        "  C --> C1[\"安全垫\"]",
+        "  B --> B1[\"稳定器\"]",
+        "  S --> S1[\"增长引擎\"]",
+        "  F --> F1[\"组合工具\"]",
+        "  F1 --> R[\"仍有风险\"]"
+      ]
+    },
+    {
+      "id": "M30_fund_breakdown",
+      "title": "基金/ETF 拆解图",
+      "type": "flowchart",
+      "code": [
+        "flowchart TB",
+        "  F[\"基金或 ETF\"] --> A[\"底层资产\"]",
+        "  F --> B[\"费用\"]",
+        "  F --> C[\"持仓\"]",
+        "  F --> D[\"交易方式\"]",
+        "  F --> E[\"风险\"]",
+        "  A --> A1[\"股票 债券 现金\"]",
+        "  B --> B1[\"管理费 托管费\"]",
+        "  C --> C1[\"集中或分散\"]",
+        "  D --> D1[\"申赎或交易\"]",
+        "  E --> E1[\"波动 流动性\"]"
+      ]
+    },
+    {
+      "id": "M40_stock_company",
+      "title": "股票和企业关系",
+      "type": "flowchart",
+      "code": [
+        "flowchart LR",
+        "  A[\"上市公司\"] --> B[\"业务收入\"]",
+        "  A --> C[\"成本竞争\"]",
+        "  A --> D[\"未来预期\"]",
+        "  D --> P[\"市场报价\"]",
+        "  P --> R[\"股价波动\"]",
+        "  B --> V[\"企业价值\"]",
+        "  C --> V",
+        "  V --> Q[\"不等于好价格\"]"
+      ]
+    },
+    {
+      "id": "M50_red_flags_quadrant",
+      "title": "风险红旗象限",
+      "type": "quadrantChart",
+      "code": [
+        "quadrantChart",
+        "  title 风险红旗优先级",
+        "  x-axis 低紧急 --> 高紧急",
+        "  y-axis 低危险 --> 高危险",
+        "  quadrant-1 立刻停止",
+        "  quadrant-2 谨慎核查",
+        "  quadrant-3 记录观察",
+        "  quadrant-4 延后处理",
+        "  保本高收益: [0.86, 0.92]",
+        "  带单群: [0.78, 0.88]",
+        "  收益截图: [0.66, 0.74]",
+        "  热门讨论: [0.42, 0.38]",
+        "  术语不懂: [0.35, 0.62]"
+      ]
+    },
+    {
+      "id": "M60_tool_lab",
+      "title": "工具实验室边界",
+      "type": "flowchart",
+      "code": [
+        "flowchart TD",
+        "  T[\"工具实验室\"] --> D[\"数据接口\"]",
+        "  T --> B[\"回测\"]",
+        "  T --> S[\"模拟记录\"]",
+        "  D --> D1[\"数据会有误差\"]",
+        "  B --> B1[\"可能过拟合\"]",
+        "  S --> S1[\"不等同实盘\"]",
+        "  B1 --> X[\"不能承诺收益\"]",
+        "  S1 --> X"
+      ]
+    },
+    {
+      "id": "M70_social_dissection",
+      "title": "社媒观点拆解流程",
+      "type": "flowchart",
+      "code": [
+        "flowchart TD",
+        "  P[\"看到热门观点\"] --> Q{\"它在说什么\"}",
+        "  Q --> A[\"规则事实\"]",
+        "  Q --> B[\"数据观察\"]",
+        "  Q --> C[\"个人观点\"]",
+        "  Q --> D[\"情绪叙事\"]",
+        "  Q --> E[\"营销导流\"]",
+        "  A --> V[\"查官方\"]",
+        "  B --> V2[\"查数据\"]",
+        "  C --> V3[\"找反方\"]",
+        "  D --> V4[\"暂停判断\"]",
+        "  E --> V5[\"标红旗\"]",
+        "  V --> S[\"记录证据\"]",
+        "  V2 --> S",
+        "  V3 --> S",
+        "  V4 --> S",
+        "  V5 --> S"
+      ]
+    },
+    {
+      "id": "M80_book_map",
+      "title": "书籍和投资学派",
+      "type": "mindmap",
+      "code": [
+        "mindmap",
+        "  root((投资书籍地图))",
+        "    金钱观",
+        "      小狗钱钱",
+        "      Psychology of Money",
+        "      Your Money or Your Life",
+        "    指数投资",
+        "      Common Sense Investing",
+        "      Bogleheads Guide",
+        "      Simple Path to Wealth",
+        "    资产配置",
+        "      Four Pillars",
+        "      Asset Allocation",
+        "      Investor Manifesto",
+        "    主动研究",
+        "      Intelligent Investor",
+        "      One Up on Wall Street",
+        "      Common Stocks",
+        "    风险案例",
+        "      Fooled by Randomness",
+        "      Black Swan",
+        "      When Genius Failed"
+      ]
+    },
+    {
+      "id": "M90_practice_loop",
+      "title": "实践闭环",
+      "type": "flowchart",
+      "code": [
+        "flowchart LR",
+        "  A[\"看图\"] --> B[\"复述\"]",
+        "  B --> C[\"自测\"]",
+        "  C --> D[\"错题\"]",
+        "  D --> E[\"回到模块\"]",
+        "  E --> F[\"写守则\"]",
+        "  F --> A"
+      ]
+    },
+    {
+      "id": "M95_market_boundary",
+      "title": "市场和账户边界",
+      "type": "flowchart",
+      "code": [
+        "flowchart TD",
+        "  A[\"想了解的市场\"] --> B{\"能实际投资吗\"}",
+        "  B -->|能| C[\"看账户规则\"]",
+        "  B -->|不能| D[\"只做学习\"]",
+        "  C --> E[\"币种\"]",
+        "  C --> F[\"税务\"]",
+        "  C --> G[\"适当性\"]",
+        "  E --> H[\"再做计划\"]",
+        "  F --> H",
+        "  G --> H"
+      ]
+    },
+    {
+      "id": "route_30_days",
+      "title": "30 天路线",
+      "type": "timeline",
+      "code": [
+        "timeline",
+        "  title 30 天投资学习路线",
+        "  第 1 周 : 财务安全 : 风险画像 : 复盘小狗钱钱",
+        "  第 2 周 : 资产配置 : 基金 ETF : 费用和持仓",
+        "  第 3 周 : 股票基础 : 风险红旗 : 基础测验",
+        "  第 4 周 : 社媒拆解 : 书籍地图 : 个人守则"
+      ]
+    },
+    {
+      "id": "source_ladder",
+      "title": "来源可信度阶梯",
+      "type": "flowchart",
+      "code": [
+        "flowchart BT",
+        "  X[\"X Reddit 热帖\"] --> C[\"社区线索\"]",
+        "  C --> I[\"机构观点\"]",
+        "  I --> D[\"数据报告\"]",
+        "  D --> O[\"官方规则\"]",
+        "  O --> P[\"产品文件\"]",
+        "  classDef weak fill:#fef3c7,stroke:#f59e0b,color:#111827",
+        "  classDef strong fill:#dcfce7,stroke:#0f766e,color:#111827",
+        "  class X,C weak",
+        "  class O,P strong"
+      ]
+    }
+  ]
+}

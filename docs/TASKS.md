@@ -1,0 +1,105 @@
+# TASKS
+
+## Done
+
+- [x] 读取当前项目和父级工作间规则。
+- [x] 使用 `ai-learning-audit` 定义调研边界。
+- [x] 使用 `workspace-organizer` 建立项目文件夹结构。
+- [x] 检索并筛选投资者教育、监管、基金、股票、技术工具资料。
+- [x] 输出来源质量矩阵。
+- [x] 输出交叉验证报告。
+- [x] 输出开源技术工具审查。
+- [x] 输出第一版学习路线。
+- [x] 输出第一版测验题库。
+- [x] 输出后续 HTML 命名和结构规范。
+- [x] 更新跨项目 AI 学习库。
+- [x] 补充全球社区、Reddit、Bogleheads、X/Twitter 和主流趋势调研。
+- [x] 补充书籍路线和投资学派地图。
+- [x] 输出 V1 扩展学习路线。
+- [x] 调研硬知识类网站的轻游戏化、视觉叙事和知识图谱模式。
+- [x] 输出 V1 视觉图谱蓝图和 Mermaid 模板。
+- [x] 归档用户拖入的视觉与内容密度参考到 `references/design_benchmarks/`。
+- [x] 输出 V2 视觉与内容密度建站指南。
+- [x] 使用 sub-agent 并行生成 V2 高密度内容、Reference Shelf 和整体页面编排方案。
+- [x] 输出 V2 并行工作总控和第一轮实施计划。
+- [x] 生成 `site/data/module_chapters.json` 和 `site/data/reference_shelf.json`。
+- [x] 补齐 V2 引用的 `source_cards.json` 来源卡。
+- [x] 完成 V2 首轮网站实现：首页、M00/M30/M50 高密度样板、Reference Shelf。
+- [x] 通过桌面和移动端基础验证。
+- [x] 根据用户反馈暂停继续修改 `site/`。
+- [x] 联网读取用户提供的内容结构参考页。
+- [x] 使用 sub-agent 分析参考页的信息架构迁移规则。
+- [x] 生成新版白皮书知识结构确认稿 `content/whitepaper/WHITEPAPER_KNOWLEDGE_STRUCTURE_V1.md`。
+- [x] 合并 sub-agent 目录建议，生成优先确认稿 `content/whitepaper/WHITEPAPER_MASTER_TOC_V1.md`。
+- [x] 生成本轮白皮书知识重构报告 `output/reports/2026-05-31_whitepaper_knowledge_restructure_report.md`。
+
+## Next
+
+- [x] 生成第一版本地 HTML 网站。
+- [x] 将学习路线和测验题转换为 `site/data/*.json`。
+- [x] 将趋势雷达、书籍地图和投资学派转换为 `site/data/*.json`。
+- [x] 将 Mermaid 模板转换为首页图谱和模块图谱。
+- [x] 做知识地图交互：总览、阶段展开、模块详情。
+- [x] 加入基础测验交互和错题反馈。
+- [x] 做移动端布局检查。
+- [x] 基于 V2 指南重建首页视觉：从彩色卡片地图改为黑白灰图谱手册。
+- [x] 将 `module_chapters.json` 和 `reference_shelf.json` 接入站点渲染。
+- [x] 将 M00、M30、M50 扩展为高密度样板模块。
+- [x] 增加 Reference Shelf：官方投教、监管规则、书籍、社区训练、工具文档入口。
+- [x] 用户确认新版白皮书知识架构方向。
+- [x] 将主目录命名改为“导读、第一章、第二章……”的人类可读方式。
+- [x] 派出 sub-agent 分头扩写导读、第一章至第十章正文。
+- [x] 收拢并审查 `content/whitepaper/chapters/` 的章节正文。
+- [x] 新增章节 QA 报告 `content/whitepaper/CHAPTER_QA_REPORT_V1.md`。
+- [x] 建立外部证据闸门 `content/whitepaper/CONTENT_EVIDENCE_GATE_V1.md`。
+- [x] 使用旁路 sub-agent 只读审查章节是否可进入 SVG 阶段。
+- [x] 为第一批 SVG 建立 `content/whitepaper/visual_briefs/`。
+- [x] 生成第一批 SVG 样张到 `content/whitepaper/svg/`。
+- [x] 验证 SVG XML、视觉规范扫描和 Quick Look 预览。
+- [x] 根据用户反馈新增图表信息架构规则。
+- [x] 生成 v2 SVG 样张并验证。
+- [x] 为第一批样张建立 `visual_brief`，先确认图的知识任务。
+- [x] 根据第一批 visual brief 生成单章 SVG 样张。
+- [x] 根据用户反馈修订第一批 SVG 视觉方向，生成 v2。
+- [x] 使用 sub-agent 生成 SVG 可读性审计和剩余章节 SVG 计划。
+- [x] 扩展剩余章节 visual brief 和 SVG。
+- [x] 验证 11 张 v2 SVG 的 XML、视觉规范扫描和 Quick Look 预览。
+- [x] 重建网站为白皮书目录式阅读器：首页只放目录和跳转入口，正文进入章节视图。
+- [x] 将 11 章白皮书正文和 11 张 v2 SVG 接入 `site/`。
+- [x] 验证桌面和移动端目录页、章节页、Reference Shelf 和横向溢出。
+- [x] 根据用户反馈修正首页信息架构：右侧导航图改为学习目的一级目录，章节作为二级入口。
+- [x] 从读者主阅读流隐藏 `本章知识对象`、`本章不回答什么` 和 `needs_review` 等维护区块。
+- [x] 派出旁路可读性 / 知识图谱 / 交互纠察 Agent，生成审查报告 `output/reports/2026-05-31_reader_ia_ux_audit.md`。
+- [x] 生成本轮信息架构修正报告 `output/reports/2026-05-31_reader_ia_correction_report.md`。
+- [x] 在白皮书目录页新增“概念词典”目录项和内嵌词典区块，不新增顶部独立入口。
+- [x] 生成 6 个领域、42 个高频概念词条，支持展开查看解释、比喻、记忆点和对应章节。
+- [x] 从主目录中移除“概念词典”入口行，只保留下方词典区，避免目录重复。
+- [x] 将首页上半部分改为单一主目录：一级目的作为父级容器，章节作为其下子项，不再左右并列两套目录。
+- [x] 从章节正文隐藏 `概念地图说明` 维护段，避免暴露 SVG 文件命名、图件地址和维护层字段。
+- [x] 将概念词典改为单列展开列表，避免双列卡片因展开高度互相影响。
+- [x] 提升首页主目录视觉权重：一级目的和章节行改为大字号、整行、纵向书籍目录式排布。
+- [x] 记录 V1 beta 阶段性进度到 `docs/HANDOFF.md` 和 `docs/PROJECT_STATUS.md`。
+- [x] 将本轮白皮书网站信息架构学习写入跨项目 `AI_LEARNING_KB`。
+- [x] 新增小节级图表系统规则 `content/whitepaper/visual_briefs/SECTION_DIAGRAM_SYSTEM_V1.md`。
+- [x] 为第一章建立 6 个小节图表 spec，并接入章节页渲染。
+- [x] 检查第一章小节图表桌面和移动端展示、横向溢出和维护字段泄露。
+- [x] 将小节级图表 spec 流程写入跨项目 `AI_LEARNING_KB`。
+- [x] 根据用户反馈将小节图从“小表格感”调整为更轻量的点线图、流程草图、几何图标风格。
+- [x] 使用 sub-agent 分组生成第二章至第十章小节图表 spec。
+- [x] 重建 `site/data/whitepaper.json`，接入第一章至第十章共 51 张小节图表。
+- [x] 检查第一章至第十章桌面和移动端图表数量、横向溢出和维护字段泄露。
+- [x] 根据用户反馈修正 flow 图型：删除密集说明和底部箭头，将第二章加密资产图压缩为 4 个点线节点。
+- [ ] 二轮统一章节正文术语、来源标签和 `needs_review`。
+- [ ] 将源 Markdown 中的内部 token 人类化，避免后续构建或其他页面再次暴露维护字段。
+- [ ] 做章节主图自解释性审计：优先修图的标题、标签、层级、留白和阅读方向；仅在必要时加极短 caption 或图例。
+- [ ] 将来源卡结构化映射到每章。
+- [ ] 补充真实基金/ETF 文件阅读样本和章节练习。
+- [ ] 二轮精修小节图表文字，把仍偏文字说明的图继续压缩成点线、循环、图标和空间关系表达。
+
+## Later
+
+- [ ] 加入“资料卡片库”。
+- [ ] 加入“模拟投资记录模板”。
+- [ ] 加入“技术工具学习路径”，但不接实盘交易。
+- [ ] 如果内容变多，考虑把 Markdown 转为静态站点生成流程。
+- [ ] 将 Mermaid / Lucide CDN 依赖本地化，或改为自绘 SVG 体系。

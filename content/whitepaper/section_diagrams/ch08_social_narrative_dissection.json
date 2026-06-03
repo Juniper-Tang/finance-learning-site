@@ -1,0 +1,103 @@
+{
+  "chapterId": "ch08_social_narrative_dissection",
+  "version": "v1",
+  "notes": "第八章小节级图表 spec。用于拆解社媒叙事，不作为投资建议或事实背书。",
+  "diagrams": [
+    {
+      "id": "claim-type-map",
+      "insertAfterHeading": "1. Claim taxonomy：先判断它到底在说哪类话",
+      "type": "icon-grid",
+      "label": "小节图解",
+      "title": "先给话术贴标签",
+      "question": "一条社媒观点先拆成哪些 claim？",
+      "caption": "先分型，再核验。",
+      "items": [
+        { "title": "规则", "detail": "查规则" },
+        { "title": "事实", "detail": "查原文" },
+        { "title": "数据", "detail": "查口径" },
+        { "title": "预测", "detail": "查假设" },
+        { "title": "价值判断", "detail": "拆前提" },
+        { "title": "个人经验", "detail": "不外推" },
+        { "title": "营销", "detail": "查收益" },
+        { "title": "情绪", "detail": "识别压力" }
+      ],
+      "callout": "类型分错，核验路径就会跑偏。"
+    },
+    {
+      "id": "evidence-ladder-axis",
+      "insertAfterHeading": "2. 证据阶梯：热度不等于证据",
+      "type": "axis",
+      "label": "小节图解",
+      "title": "热度在低处，证据往高处找",
+      "question": "为什么很多人转发仍然不能当证据？",
+      "caption": "热度只能提示问题，不能替代来源约束。",
+      "axes": {
+        "xLeft": "约束弱",
+        "xRight": "约束强",
+        "yTop": "可核验",
+        "yBottom": "只作线索"
+      },
+      "points": [
+        { "label": "社媒截图", "x": 18, "y": 82, "tone": "muted" },
+        { "label": "社区讨论", "x": 30, "y": 72, "tone": "muted" },
+        { "label": "商业媒体", "x": 46, "y": 60, "tone": "muted" },
+        { "label": "行业统计", "x": 62, "y": 46, "tone": "focus" },
+        { "label": "官方数据", "x": 74, "y": 34, "tone": "focus" },
+        { "label": "披露/规则", "x": 84, "y": 22, "tone": "focus" }
+      ],
+      "callout": "位置越高，不代表能给出行动结论，只代表更适合核验对应问题。"
+    },
+    {
+      "id": "conflict-benefit-network",
+      "insertAfterHeading": "3. 利益冲突：谁从你相信这句话中获益",
+      "type": "network",
+      "label": "小节图解",
+      "title": "先画出谁会受益",
+      "question": "相信这句话会把价值流向哪里？",
+      "caption": "利益冲突不等于必错，但会改变读法。",
+      "center": "相信这句话",
+      "nodes": [
+        { "title": "课程/社群", "detail": "收费路径" },
+        { "title": "分佣/广告", "detail": "转化收益" },
+        { "title": "持仓/库存", "detail": "价格敏感" },
+        { "title": "产品销售", "detail": "销售动机" },
+        { "title": "收益截图", "detail": "口径选择" },
+        { "title": "带单入口", "detail": "行动催促" }
+      ],
+      "callout": "结论越强、转化越近，越需要高等级证据。"
+    },
+    {
+      "id": "fomo-pressure-flow",
+      "insertAfterHeading": "4. FOMO 与社会证明：它在让你相信什么",
+      "type": "flow",
+      "label": "小节图解",
+      "title": "把焦虑句改回证据题",
+      "question": "FOMO 是怎样绕开核验的？",
+      "caption": "它常把研究问题改写成身份压力。",
+      "steps": [
+        { "title": "热门叙事", "detail": "很多人在说" },
+        { "title": "身份压力", "detail": "怕自己落后" },
+        { "title": "行动催促", "detail": "马上决定" },
+        { "title": "跳过证据", "detail": "不读原文" },
+        { "title": "回到核验", "detail": "拆回问题" }
+      ]
+    },
+    {
+      "id": "social-claim-gate",
+      "insertAfterHeading": "判断流程",
+      "type": "flow",
+      "label": "小节图解",
+      "title": "社媒观点先过闸门",
+      "question": "一条观点怎样从热闹回到可核验？",
+      "caption": "只保留被来源支持的部分。",
+      "steps": [
+        { "title": "保存原句", "detail": "不替作者补话" },
+        { "title": "Claim 分型", "detail": "规则/事实/数据" },
+        { "title": "高阶来源", "detail": "找原文入口" },
+        { "title": "利益冲突", "detail": "查收益路径" },
+        { "title": "缺失风险", "detail": "补读限制" },
+        { "title": "层级归档", "detail": "丢弃/训练/待核验" }
+      ]
+    }
+  ]
+}

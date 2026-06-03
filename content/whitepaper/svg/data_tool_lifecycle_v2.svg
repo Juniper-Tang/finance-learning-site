@@ -1,0 +1,106 @@
+<svg width="100%" viewBox="0 0 1280 720" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>数据与工具生命周期 v2</title>
+  <desc>数据生命周期流程图：来源约束、字段字典、清洗处理、分析回测和解释闸门。</desc>
+  <defs>
+    <marker id="data2-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
+      <path d="M2 1 L8 5 L2 9" fill="none" stroke="var(--p, currentColor)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <g font-family="var(--font-sans, sans-serif)" fill="var(--p, currentColor)" stroke-linecap="round" stroke-linejoin="round">
+    <text x="640" y="38" text-anchor="middle" font-size="20" font-weight="500">第七章 数据与工具</text>
+    <text x="640" y="58" text-anchor="middle" font-size="13" fill="var(--t, currentColor)" letter-spacing="1">TOOLS CAN COMPUTE; THEY DO NOT PROVE THAT A STRATEGY WILL PROFIT</text>
+    <line x1="56" y1="82" x2="1224" y2="82" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.22"/>
+
+    <g transform="translate(66 116)">
+      <text x="0" y="0" font-size="10" fill="var(--t, currentColor)" letter-spacing="3">DATA LIFECYCLE</text>
+
+      <g transform="translate(0 42)">
+        <rect x="0" y="0" width="202" height="165" fill="var(--p, currentColor)" opacity="0.04"/>
+        <line x1="0" y1="0" x2="202" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.55"/>
+        <text x="22" y="36" font-size="15" font-weight="500">来源约束</text>
+        <text x="22" y="66" font-size="11" fill="var(--s, currentColor)">官方披露</text>
+        <text x="22" y="88" font-size="11" fill="var(--s, currentColor)">交易所 / 数据商</text>
+        <text x="22" y="110" font-size="11" fill="var(--s, currentColor)">开源接口</text>
+        <text x="22" y="134" font-size="9.5" fill="var(--t, currentColor)">constraint strength first</text>
+
+        <path d="M210,82 C236,82 244,82 266,82" fill="none" stroke="var(--p, currentColor)" stroke-width="0.55" opacity="0.55" marker-end="url(#data2-arrow)"/>
+
+        <rect x="276" y="0" width="202" height="165" fill="var(--p, currentColor)" opacity="0.025"/>
+        <line x1="276" y1="0" x2="478" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.55"/>
+        <text x="298" y="36" font-size="15" font-weight="500">字段字典</text>
+        <text x="298" y="66" font-size="11" fill="var(--s, currentColor)">字段名</text>
+        <text x="298" y="88" font-size="11" fill="var(--s, currentColor)">口径</text>
+        <text x="298" y="110" font-size="11" fill="var(--s, currentColor)">时区 / 复权</text>
+        <text x="298" y="134" font-size="9.5" fill="var(--t, currentColor)">same name can differ</text>
+
+        <path d="M486,82 C512,82 520,82 542,82" fill="none" stroke="var(--p, currentColor)" stroke-width="0.55" opacity="0.55" marker-end="url(#data2-arrow)"/>
+
+        <rect x="552" y="0" width="202" height="165" fill="var(--p, currentColor)" opacity="0.025"/>
+        <line x1="552" y1="0" x2="754" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.55"/>
+        <text x="574" y="36" font-size="15" font-weight="500">清洗处理</text>
+        <text x="574" y="66" font-size="11" fill="var(--s, currentColor)">缺失值</text>
+        <text x="574" y="88" font-size="11" fill="var(--s, currentColor)">幸存者偏差</text>
+        <text x="574" y="110" font-size="11" fill="var(--s, currentColor)">交易日历</text>
+        <text x="574" y="134" font-size="9.5" fill="var(--t, currentColor)">cleaning is analysis</text>
+
+        <path d="M762,82 C788,82 796,82 818,82" fill="none" stroke="var(--p, currentColor)" stroke-width="0.55" opacity="0.55" marker-end="url(#data2-arrow)"/>
+
+        <rect x="828" y="0" width="202" height="165" fill="var(--p, currentColor)" opacity="0.025"/>
+        <line x1="828" y1="0" x2="1030" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.55"/>
+        <text x="850" y="36" font-size="15" font-weight="500">分析 / 回测</text>
+        <text x="850" y="66" font-size="11" fill="var(--s, currentColor)">样本内 / 样本外</text>
+        <text x="850" y="88" font-size="11" fill="var(--s, currentColor)">交易成本</text>
+        <text x="850" y="110" font-size="11" fill="var(--s, currentColor)">参数敏感性</text>
+        <text x="850" y="134" font-size="9.5" fill="var(--t, currentColor)">not a profit proof</text>
+
+        <path d="M1038,82 C1064,82 1072,82 1094,82" fill="none" stroke="var(--p, currentColor)" stroke-width="0.55" opacity="0.55" marker-end="url(#data2-arrow)"/>
+
+        <rect x="1104" y="0" width="90" height="165" fill="var(--p, currentColor)" opacity="0.04"/>
+        <line x1="1104" y1="0" x2="1194" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.55"/>
+        <text x="1124" y="36" font-size="15" font-weight="500">解释</text>
+        <text x="1124" y="66" font-size="11" fill="var(--s, currentColor)">闸门</text>
+        <text x="1124" y="96" font-size="9.5" fill="var(--t, currentColor)">before</text>
+        <text x="1124" y="116" font-size="9.5" fill="var(--t, currentColor)">claim</text>
+      </g>
+
+      <g transform="translate(0 272)">
+        <text x="0" y="0" font-size="10" fill="var(--t, currentColor)" letter-spacing="3">FAILURE MODES BEFORE INTERPRETATION</text>
+        <rect x="0" y="30" width="1194" height="158" fill="var(--p, currentColor)" opacity="0.018"/>
+        <line x1="0" y1="30" x2="1194" y2="30" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.35"/>
+
+        <text x="34" y="72" font-size="14" font-weight="500">数据失败</text>
+        <text x="34" y="103" font-size="11" fill="var(--s, currentColor)">口径错、缺失值、复权错、样本偏</text>
+
+        <line x1="238" y1="54" x2="238" y2="166" stroke="var(--p, currentColor)" stroke-width="0.35" opacity="0.26"/>
+        <text x="278" y="72" font-size="14" font-weight="500">模型失败</text>
+        <text x="278" y="103" font-size="11" fill="var(--s, currentColor)">过拟合、参数漂移、假设过强</text>
+
+        <line x1="482" y1="54" x2="482" y2="166" stroke="var(--p, currentColor)" stroke-width="0.35" opacity="0.26"/>
+        <text x="522" y="72" font-size="14" font-weight="500">执行失败</text>
+        <text x="522" y="103" font-size="11" fill="var(--s, currentColor)">滑点、容量、流动性、延迟</text>
+
+        <line x1="726" y1="54" x2="726" y2="166" stroke="var(--p, currentColor)" stroke-width="0.35" opacity="0.26"/>
+        <text x="766" y="72" font-size="14" font-weight="500">统计失败</text>
+        <text x="766" y="103" font-size="11" fill="var(--s, currentColor)">显著性弱、选择性展示、样本太短</text>
+
+        <line x1="970" y1="54" x2="970" y2="166" stroke="var(--p, currentColor)" stroke-width="0.35" opacity="0.26"/>
+        <text x="1010" y="72" font-size="14" font-weight="500">行为失败</text>
+        <text x="1010" y="103" font-size="11" fill="var(--s, currentColor)">看懂回测，不等于能执行</text>
+      </g>
+
+      <g transform="translate(0 492)">
+        <line x1="0" y1="0" x2="1194" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.18"/>
+        <text x="0" y="35" font-size="13" font-weight="500">工具层位置</text>
+        <text x="118" y="35" font-size="11" fill="var(--s, currentColor)">数据获取、清洗、可视化、回测和研究记录</text>
+        <text x="520" y="35" font-size="11" fill="var(--t, currentColor)">不能转译成自动下单或收益承诺</text>
+      </g>
+    </g>
+
+    <g transform="translate(70 638)">
+      <line x1="0" y1="0" x2="1140" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.18"/>
+      <text x="570" y="28" text-anchor="middle" font-size="13" font-weight="500">开源工具证明“能算”，不证明“会赚”；解释之前先过数据、模型、执行和统计闸门</text>
+      <text x="570" y="48" text-anchor="middle" font-size="9.5" fill="var(--t, currentColor)" letter-spacing="1">No return curve, strategy parameter or live trading workflow is shown.</text>
+    </g>
+  </g>
+</svg>

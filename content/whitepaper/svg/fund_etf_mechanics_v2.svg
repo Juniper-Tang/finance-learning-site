@@ -1,0 +1,100 @@
+<svg width="100%" viewBox="0 0 1280 720" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>基金与 ETF 产品机器 v2</title>
+  <desc>分层系统图：文件约束、产品结构、价格层、交易机制和摩擦层。</desc>
+  <defs>
+    <marker id="fund2-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
+      <path d="M2 1 L8 5 L2 9" fill="none" stroke="var(--p, currentColor)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <g font-family="var(--font-sans, sans-serif)" fill="var(--p, currentColor)" stroke-linecap="round" stroke-linejoin="round">
+    <text x="640" y="38" text-anchor="middle" font-size="20" font-weight="500">第三章 基金 / ETF / 指数产品</text>
+    <text x="640" y="58" text-anchor="middle" font-size="13" fill="var(--t, currentColor)" letter-spacing="1">A FUND IS A PRODUCT MACHINE WITH DOCUMENTS, PRICES AND FRICTIONS</text>
+    <line x1="56" y1="82" x2="1224" y2="82" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.22"/>
+
+    <g transform="translate(78 105)">
+      <text x="0" y="0" font-size="10" fill="var(--t, currentColor)" letter-spacing="3">READING ORDER</text>
+
+      <g transform="translate(0 34)">
+        <rect x="0" y="0" width="1125" height="64" fill="var(--p, currentColor)" opacity="0.018"/>
+        <line x1="0" y1="0" x2="1125" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.44"/>
+        <text x="20" y="30" font-size="15" font-weight="500">文件约束层</text>
+        <text x="135" y="30" font-size="12" fill="var(--s, currentColor)">招募说明书</text>
+        <text x="255" y="30" font-size="12" fill="var(--s, currentColor)">基金合同</text>
+        <text x="365" y="30" font-size="12" fill="var(--s, currentColor)">产品概要</text>
+        <text x="475" y="30" font-size="12" fill="var(--s, currentColor)">年报 / 半年报</text>
+        <text x="610" y="30" font-size="12" fill="var(--s, currentColor)">持仓披露</text>
+        <text x="740" y="30" font-size="12" fill="var(--t, currentColor)">先读正式文件，再读销售页</text>
+        <text x="20" y="56" font-size="9.5" fill="var(--t, currentColor)" letter-spacing="1">Documents define what the product is allowed to do.</text>
+      </g>
+
+      <g transform="translate(0 130)">
+        <rect x="0" y="0" width="1125" height="125" fill="var(--p, currentColor)" opacity="0.026"/>
+        <line x1="0" y1="0" x2="1125" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.44"/>
+        <text x="20" y="34" font-size="15" font-weight="500">产品结构层</text>
+        <text x="20" y="58" font-size="10" fill="var(--t, currentColor)" letter-spacing="1.2">WHAT IS INSIDE</text>
+
+        <circle cx="215" cy="74" r="26" fill="none" stroke="var(--p, currentColor)" stroke-width="0.7"/>
+        <text x="215" y="79" text-anchor="middle" font-size="12">投资者资金</text>
+        <path d="M244,74 C286,74 300,74 335,74" fill="none" stroke="var(--p, currentColor)" stroke-width="0.6" opacity="0.5" marker-end="url(#fund2-arrow)"/>
+
+        <rect x="350" y="39" width="155" height="70" fill="var(--p, currentColor)" opacity="0.035"/>
+        <line x1="350" y1="39" x2="505" y2="39" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.5"/>
+        <text x="428" y="70" text-anchor="middle" font-size="14" font-weight="500">基金结构</text>
+        <text x="428" y="91" text-anchor="middle" font-size="10" fill="var(--t, currentColor)">vehicle</text>
+        <path d="M505,74 C548,74 562,74 595,74" fill="none" stroke="var(--p, currentColor)" stroke-width="0.6" opacity="0.5" marker-end="url(#fund2-arrow)"/>
+
+        <g transform="translate(620 44)">
+          <circle cx="0" cy="30" r="18" fill="none" stroke="var(--p, currentColor)" stroke-width="0.7"/>
+          <circle cx="52" cy="30" r="18" fill="none" stroke="var(--p, currentColor)" stroke-width="0.7" opacity="0.58"/>
+          <circle cx="104" cy="30" r="18" fill="none" stroke="var(--p, currentColor)" stroke-width="0.7" opacity="0.36"/>
+          <text x="52" y="86" text-anchor="middle" font-size="11" fill="var(--s, currentColor)">股票 / 债券 / 现金 / 其他资产</text>
+        </g>
+
+        <text x="910" y="62" font-size="13" font-weight="500">核心问题</text>
+        <text x="910" y="88" font-size="12" fill="var(--s, currentColor)">它到底装了什么？</text>
+        <text x="910" y="112" font-size="10" fill="var(--t, currentColor)">名称不能替代持仓</text>
+      </g>
+
+      <g transform="translate(0 292)">
+        <rect x="0" y="0" width="1125" height="105" fill="var(--p, currentColor)" opacity="0.018"/>
+        <line x1="0" y1="0" x2="1125" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.44"/>
+        <text x="20" y="34" font-size="15" font-weight="500">价格与交易层</text>
+        <text x="20" y="58" font-size="9.5" fill="var(--t, currentColor)" letter-spacing="1.2">PRICE / TRADING</text>
+
+        <text x="220" y="42" font-size="13" font-weight="500">NAV 净值</text>
+        <text x="220" y="67" font-size="11" fill="var(--s, currentColor)">账面净值锚</text>
+        <line x1="300" y1="56" x2="376" y2="56" stroke="var(--p, currentColor)" stroke-width="0.35" opacity="0.3"/>
+        <text x="400" y="42" font-size="13" font-weight="500">iNAV</text>
+        <text x="400" y="67" font-size="11" fill="var(--s, currentColor)">盘中参考净值</text>
+        <line x1="485" y1="56" x2="562" y2="56" stroke="var(--p, currentColor)" stroke-width="0.35" opacity="0.3"/>
+        <text x="586" y="42" font-size="13" font-weight="500">市场价格</text>
+        <text x="586" y="67" font-size="11" fill="var(--s, currentColor)">真实买卖报价</text>
+
+        <line x1="748" y1="16" x2="748" y2="100" stroke="var(--p, currentColor)" stroke-width="0.35" opacity="0.22"/>
+        <text x="790" y="42" font-size="13" font-weight="500">ETF 特殊机制</text>
+        <text x="790" y="67" font-size="11" fill="var(--s, currentColor)">授权参与者 AP</text>
+        <text x="790" y="92" font-size="10" fill="var(--t, currentColor)">创建 / 赎回不同于普通交易</text>
+      </g>
+
+      <g transform="translate(0 430)">
+        <rect x="0" y="0" width="1125" height="62" fill="var(--p, currentColor)" opacity="0.026"/>
+        <line x1="0" y1="0" x2="1125" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.44"/>
+        <text x="20" y="33" font-size="15" font-weight="500">摩擦层</text>
+        <text x="135" y="33" font-size="12" fill="var(--s, currentColor)">管理费</text>
+        <text x="230" y="33" font-size="12" fill="var(--s, currentColor)">托管费</text>
+        <text x="325" y="33" font-size="12" fill="var(--s, currentColor)">买卖价差</text>
+        <text x="440" y="33" font-size="12" fill="var(--s, currentColor)">折溢价</text>
+        <text x="535" y="33" font-size="12" fill="var(--s, currentColor)">跟踪误差</text>
+        <text x="650" y="33" font-size="12" fill="var(--s, currentColor)">税务与换汇</text>
+        <text x="820" y="33" font-size="10" fill="var(--t, currentColor)">费用会进入投资者实际体验</text>
+      </g>
+    </g>
+
+    <g transform="translate(70 638)">
+      <line x1="0" y1="0" x2="1140" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.18"/>
+      <text x="570" y="28" text-anchor="middle" font-size="13" font-weight="500">读基金，先拆结构：文件约束、底层资产、价格口径、交易机制、费用摩擦</text>
+      <text x="570" y="48" text-anchor="middle" font-size="9.5" fill="var(--t, currentColor)" letter-spacing="1">The diagram is a reading order. It is not a product recommendation.</text>
+    </g>
+  </g>
+</svg>

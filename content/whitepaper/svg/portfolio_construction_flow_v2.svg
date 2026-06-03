@@ -1,0 +1,101 @@
+<svg width="100%" viewBox="0 0 1280 720" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>投资组合构建流程 v2</title>
+  <desc>组合构建流程图：从目标限制到资产配置、暴露检查、执行维护和复盘。</desc>
+  <defs>
+    <marker id="portfolio2-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
+      <path d="M2 1 L8 5 L2 9" fill="none" stroke="var(--p, currentColor)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <g font-family="var(--font-sans, sans-serif)" fill="var(--p, currentColor)" stroke-linecap="round" stroke-linejoin="round">
+    <text x="640" y="38" text-anchor="middle" font-size="20" font-weight="500">第五章 投资组合与策略框架</text>
+    <text x="640" y="58" text-anchor="middle" font-size="13" fill="var(--t, currentColor)" letter-spacing="1">A PORTFOLIO IS A RISK EXPOSURE SYSTEM, NOT A PRODUCT LIST</text>
+    <line x1="56" y1="82" x2="1224" y2="82" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.22"/>
+
+    <g transform="translate(66 116)">
+      <text x="0" y="0" font-size="10" fill="var(--t, currentColor)" letter-spacing="3">MAIN CONSTRUCTION FLOW</text>
+
+      <g transform="translate(0 42)">
+        <rect x="0" y="0" width="190" height="132" fill="var(--p, currentColor)" opacity="0.035"/>
+        <line x1="0" y1="0" x2="190" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.55"/>
+        <text x="24" y="36" font-size="15" font-weight="500">目标与限制</text>
+        <text x="24" y="64" font-size="11" fill="var(--s, currentColor)">期限 / 流动性</text>
+        <text x="24" y="86" font-size="11" fill="var(--s, currentColor)">风险承受方式</text>
+        <text x="24" y="108" font-size="9.5" fill="var(--t, currentColor)">constraints first</text>
+
+        <path d="M198,66 C224,66 232,66 254,66" fill="none" stroke="var(--p, currentColor)" stroke-width="0.55" opacity="0.55" marker-end="url(#portfolio2-arrow)"/>
+
+        <rect x="264" y="0" width="190" height="132" fill="var(--p, currentColor)" opacity="0.025"/>
+        <line x1="264" y1="0" x2="454" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.55"/>
+        <text x="288" y="36" font-size="15" font-weight="500">资产配置</text>
+        <text x="288" y="64" font-size="11" fill="var(--s, currentColor)">决定暴露大类</text>
+        <text x="288" y="86" font-size="11" fill="var(--s, currentColor)">不是先挑产品</text>
+        <text x="288" y="108" font-size="9.5" fill="var(--t, currentColor)">allocation logic</text>
+
+        <path d="M462,66 C488,66 496,66 518,66" fill="none" stroke="var(--p, currentColor)" stroke-width="0.55" opacity="0.55" marker-end="url(#portfolio2-arrow)"/>
+
+        <rect x="528" y="0" width="190" height="132" fill="var(--p, currentColor)" opacity="0.04"/>
+        <line x1="528" y1="0" x2="718" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.55"/>
+        <text x="552" y="36" font-size="15" font-weight="500">暴露检查</text>
+        <text x="552" y="64" font-size="11" fill="var(--s, currentColor)">底层是否重复</text>
+        <text x="552" y="86" font-size="11" fill="var(--s, currentColor)">风险是否集中</text>
+        <text x="552" y="108" font-size="9.5" fill="var(--t, currentColor)">look through wrappers</text>
+
+        <path d="M726,66 C752,66 760,66 782,66" fill="none" stroke="var(--p, currentColor)" stroke-width="0.55" opacity="0.55" marker-end="url(#portfolio2-arrow)"/>
+
+        <rect x="792" y="0" width="190" height="132" fill="var(--p, currentColor)" opacity="0.025"/>
+        <line x1="792" y1="0" x2="982" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.55"/>
+        <text x="816" y="36" font-size="15" font-weight="500">执行维护</text>
+        <text x="816" y="64" font-size="11" fill="var(--s, currentColor)">费用 / 税务 / 流动性</text>
+        <text x="816" y="86" font-size="11" fill="var(--s, currentColor)">再平衡边界</text>
+        <text x="816" y="108" font-size="9.5" fill="var(--t, currentColor)">maintenance</text>
+
+        <path d="M990,66 C1016,66 1024,66 1046,66" fill="none" stroke="var(--p, currentColor)" stroke-width="0.55" opacity="0.55" marker-end="url(#portfolio2-arrow)"/>
+
+        <rect x="1056" y="0" width="138" height="132" fill="var(--p, currentColor)" opacity="0.035"/>
+        <line x1="1056" y1="0" x2="1194" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.55"/>
+        <text x="1080" y="36" font-size="15" font-weight="500">复盘</text>
+        <text x="1080" y="64" font-size="11" fill="var(--s, currentColor)">偏离来源</text>
+        <text x="1080" y="86" font-size="11" fill="var(--s, currentColor)">规则是否还在</text>
+        <text x="1080" y="108" font-size="9.5" fill="var(--t, currentColor)">review</text>
+      </g>
+
+      <g transform="translate(0 228)">
+        <text x="0" y="0" font-size="10" fill="var(--t, currentColor)" letter-spacing="3">EXPOSURE CHECK IS THE CENTER</text>
+        <rect x="0" y="28" width="1194" height="168" fill="var(--p, currentColor)" opacity="0.018"/>
+        <line x1="0" y1="28" x2="1194" y2="28" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.35"/>
+        <text x="26" y="70" font-size="15" font-weight="500">同名产品不同暴露</text>
+        <text x="26" y="101" font-size="11" fill="var(--s, currentColor)">同叫基金，可能装股票、债券、商品或衍生品。</text>
+        <text x="26" y="130" font-size="11" fill="var(--s, currentColor)">同买多个产品，也可能重复押注同一变量。</text>
+
+        <line x1="390" y1="52" x2="390" y2="172" stroke="var(--p, currentColor)" stroke-width="0.35" opacity="0.28"/>
+        <text x="430" y="70" font-size="15" font-weight="500">分散化看底层</text>
+        <text x="430" y="101" font-size="11" fill="var(--s, currentColor)">数量不是分散化，相关性和共同风险才是重点。</text>
+        <text x="430" y="130" font-size="11" fill="var(--s, currentColor)">包装层越复杂，越需要回到底层暴露。</text>
+
+        <line x1="790" y1="52" x2="790" y2="172" stroke="var(--p, currentColor)" stroke-width="0.35" opacity="0.28"/>
+        <text x="830" y="70" font-size="15" font-weight="500">再平衡不是预测</text>
+        <text x="830" y="101" font-size="11" fill="var(--s, currentColor)">维护风险边界，而不是判断明天涨跌。</text>
+        <text x="830" y="130" font-size="11" fill="var(--s, currentColor)">复盘先看规则偏离，再看市场解释。</text>
+      </g>
+
+      <g transform="translate(0 455)">
+        <text x="0" y="0" font-size="10" fill="var(--t, currentColor)" letter-spacing="3">STRATEGY LENSES ARE NOT TEAMS TO JOIN</text>
+        <line x1="0" y1="28" x2="1194" y2="28" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.18"/>
+        <text x="34" y="63" font-size="12" fill="var(--s, currentColor)">被动 / 指数</text>
+        <text x="192" y="63" font-size="12" fill="var(--s, currentColor)">价值</text>
+        <text x="315" y="63" font-size="12" fill="var(--s, currentColor)">成长</text>
+        <text x="438" y="63" font-size="12" fill="var(--s, currentColor)">质量</text>
+        <text x="560" y="63" font-size="12" fill="var(--s, currentColor)">动量</text>
+        <text x="682" y="63" font-size="12" fill="var(--s, currentColor)">量化</text>
+        <text x="815" y="63" font-size="11" fill="var(--t, currentColor)">这些是解释框架，不是更优答案。</text>
+      </g>
+    </g>
+
+    <g transform="translate(70 638)">
+      <line x1="0" y1="0" x2="1140" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.18"/>
+      <text x="570" y="28" text-anchor="middle" font-size="13" font-weight="500">组合构建的核心不是买更多产品，而是知道自己承担了哪些暴露</text>
+      <text x="570" y="48" text-anchor="middle" font-size="9.5" fill="var(--t, currentColor)" letter-spacing="1">No allocation ratio, product template or school ranking is implied.</text>
+    </g>
+  </g>
+</svg>

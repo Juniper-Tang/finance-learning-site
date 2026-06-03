@@ -1,0 +1,114 @@
+{
+  "chapterId": "ch06_risk_system",
+  "version": "v1",
+  "notes": "第六章小节级图表 spec。用于解释风险分类和核查动作，不给出具体产品风险等级。",
+  "diagrams": [
+    {
+      "id": "risk-question-grid",
+      "insertAfterHeading": "1. 风险不是一个数字，而是一组问题",
+      "type": "icon-grid",
+      "label": "小节图解",
+      "title": "风险要拆成五个问题",
+      "question": "为什么一个高低等级不够用？",
+      "caption": "先问事件、传导、材料、约束和叠加，再谈风险判断。",
+      "items": [
+        { "title": "什么事件", "detail": "价格 / 违约 / 规则" },
+        { "title": "如何传导", "detail": "净值 / 现金流 / 赎回" },
+        { "title": "哪里可见", "detail": "披露 / 规则 / 数据" },
+        { "title": "谁受约束", "detail": "法律 / 审计 / 声誉" },
+        { "title": "是否叠加", "detail": "杠杆 / 集中 / 流动性" }
+      ],
+      "callout": "风险标签只是入口，不是结论。",
+      "mermaidSource": "flowchart LR\n  event[什么事件] --> channel[如何传导]\n  channel --> material[哪里可见]\n  material --> constraint[谁受约束]\n  constraint --> overlap[是否叠加]"
+    },
+    {
+      "id": "market-risk-flow",
+      "insertAfterHeading": "2. 市场风险是价格风险，不等于“坏资产风险”",
+      "type": "flow",
+      "label": "小节图解",
+      "title": "价格风险不等于资产变坏",
+      "question": "市场风险通过什么路径影响读者？",
+      "caption": "价格变化可能来自预期、利率、流动性或情绪，而不一定是资产违约。",
+      "steps": [
+        { "title": "环境变化", "detail": "利率 / 预期 / 情绪" },
+        { "title": "价格波动", "detail": "估值重新定价" },
+        { "title": "期限压力", "detail": "资金能否等待" },
+        { "title": "连锁触发", "detail": "赎回 / 保证金 / 止损" },
+        { "title": "材料核查", "detail": "风险因素和压力场景" }
+      ],
+      "mermaidSource": "flowchart LR\n  environment[环境变化] --> price[价格波动]\n  price --> horizon[期限压力]\n  horizon --> trigger[连锁触发]\n  trigger --> disclose[材料核查]"
+    },
+    {
+      "id": "credit-risk-chain",
+      "insertAfterHeading": "3. 信用风险关注“谁欠谁钱，以及是否能履约”",
+      "type": "network",
+      "label": "小节图解",
+      "title": "信用风险是一条履约链",
+      "question": "信用风险为什么不只属于债券？",
+      "caption": "只要存在偿付、担保、托管或对手方安排，就要看履约链。",
+      "center": "履约能力",
+      "nodes": [
+        { "title": "发行人", "detail": "谁融资" },
+        { "title": "债务人", "detail": "谁偿付" },
+        { "title": "担保人", "detail": "谁补位" },
+        { "title": "交易对手", "detail": "谁履约" },
+        { "title": "托管安排", "detail": "谁保管" },
+        { "title": "评级线索", "detail": "质量变化" }
+      ],
+      "callout": "固定收益标签不能替代履约核查。",
+      "mermaidSource": "flowchart TB\n  ability[履约能力]\n  issuer[发行人] --> ability\n  debtor[债务人] --> ability\n  guarantor[担保人] --> ability\n  counterparty[交易对手] --> ability\n  custody[托管安排] --> ability\n  rating[评级线索] --> ability"
+    },
+    {
+      "id": "liquidity-pressure-axis",
+      "insertAfterHeading": "6. 流动性风险在压力时才最明显",
+      "type": "axis",
+      "label": "小节图解",
+      "title": "流动性要看压力时刻",
+      "question": "为什么平时能交易，不代表需要时好退出？",
+      "caption": "流动性风险常在赎回拥挤、底层资产不活跃或交易规则变化时显形。",
+      "axes": {
+        "xLeft": "退出更顺",
+        "xRight": "退出更难",
+        "yTop": "价格影响大",
+        "yBottom": "价格影响小"
+      },
+      "points": [
+        { "label": "成交量", "x": 24, "y": 66, "tone": "muted" },
+        { "label": "买卖价差", "x": 46, "y": 42, "tone": "focus" },
+        { "label": "折溢价", "x": 56, "y": 34, "tone": "focus" },
+        { "label": "锁定期", "x": 72, "y": 60, "tone": "muted" },
+        { "label": "暂停赎回", "x": 82, "y": 24, "tone": "focus" }
+      ],
+      "callout": "流动性不是平时有报价，而是压力下能否合理退出。",
+      "mermaidSource": "quadrantChart\n  x-axis 退出更顺 --> 退出更难\n  y-axis 价格影响小 --> 价格影响大\n  成交量: [0.24, 0.34]\n  买卖价差: [0.46, 0.58]\n  折溢价: [0.56, 0.66]\n  锁定期: [0.72, 0.40]\n  暂停赎回: [0.82, 0.76]"
+    },
+    {
+      "id": "sales-material-dissection",
+      "insertAfterHeading": "4. 读销售材料时，把“事实、承诺、暗示”分开",
+      "type": "compare",
+      "label": "小节图解",
+      "title": "销售材料先拆三列",
+      "question": "怎样避免被话术带着走？",
+      "caption": "把可核实事实、未来承诺和氛围暗示分开，才知道下一步该查什么。",
+      "columns": [
+        {
+          "title": "事实",
+          "subtitle": "可核实",
+          "items": ["披露文件", "费用条款", "风险段落", "交易规则"]
+        },
+        {
+          "title": "承诺",
+          "subtitle": "看未来",
+          "items": ["收益说法", "安全性说法", "流动性说法", "保障说法"]
+        },
+        {
+          "title": "暗示",
+          "subtitle": "造结论",
+          "items": ["排行榜", "精选案例", "限时氛围", "适合所有人"]
+        }
+      ],
+      "footer": "事实回到材料，承诺和暗示进入风险核查。",
+      "mermaidSource": "flowchart LR\n  material[销售材料] --> fact[事实]\n  material --> promise[承诺]\n  material --> imply[暗示]\n  fact --> check[材料核实]\n  promise --> risk[风险核查]\n  imply --> risk"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+<svg width="100%" viewBox="0 0 1280 720" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>地区规则边界检查器 v2</title>
+  <desc>地区规则边界检查器：从税务居民地、开户主体、产品注册地、交易场所、结算系统到适当性与披露。</desc>
+  <defs>
+    <marker id="rule2-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
+      <path d="M2 1 L8 5 L2 9" fill="none" stroke="var(--p, currentColor)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <g font-family="var(--font-sans, sans-serif)" fill="var(--p, currentColor)" stroke-linecap="round" stroke-linejoin="round">
+    <text x="640" y="38" text-anchor="middle" font-size="20" font-weight="500">第九章 地区规则</text>
+    <text x="640" y="58" text-anchor="middle" font-size="13" fill="var(--t, currentColor)" letter-spacing="1">REGION IS A RULE BOUNDARY, NOT THE LANGUAGE OF A WEBPAGE</text>
+    <line x1="56" y1="82" x2="1224" y2="82" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.22"/>
+
+    <g transform="translate(66 114)">
+      <text x="0" y="0" font-size="10" fill="var(--t, currentColor)" letter-spacing="3">BOUNDARY CHECKER</text>
+
+      <g transform="translate(0 42)">
+        <rect x="0" y="0" width="164" height="112" fill="var(--p, currentColor)" opacity="0.035"/>
+        <line x1="0" y1="0" x2="164" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.55"/>
+        <text x="22" y="36" font-size="14" font-weight="500">税务居民地</text>
+        <text x="22" y="65" font-size="11" fill="var(--s, currentColor)">税务入口</text>
+        <text x="22" y="90" font-size="9.5" fill="var(--t, currentColor)">no personal conclusion</text>
+        <path d="M172,56 C196,56 204,56 226,56" fill="none" stroke="var(--p, currentColor)" stroke-width="0.55" opacity="0.55" marker-end="url(#rule2-arrow)"/>
+
+        <rect x="236" y="0" width="164" height="112" fill="var(--p, currentColor)" opacity="0.025"/>
+        <line x1="236" y1="0" x2="400" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.55"/>
+        <text x="258" y="36" font-size="14" font-weight="500">开户主体</text>
+        <text x="258" y="65" font-size="11" fill="var(--s, currentColor)">账户所在规则</text>
+        <text x="258" y="90" font-size="9.5" fill="var(--t, currentColor)">broker / bank</text>
+        <path d="M408,56 C432,56 440,56 462,56" fill="none" stroke="var(--p, currentColor)" stroke-width="0.55" opacity="0.55" marker-end="url(#rule2-arrow)"/>
+
+        <rect x="472" y="0" width="164" height="112" fill="var(--p, currentColor)" opacity="0.025"/>
+        <line x1="472" y1="0" x2="636" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.55"/>
+        <text x="494" y="36" font-size="14" font-weight="500">产品注册地</text>
+        <text x="494" y="65" font-size="11" fill="var(--s, currentColor)">基金/ETF 文件</text>
+        <text x="494" y="90" font-size="9.5" fill="var(--t, currentColor)">domicile</text>
+        <path d="M644,56 C668,56 676,56 698,56" fill="none" stroke="var(--p, currentColor)" stroke-width="0.55" opacity="0.55" marker-end="url(#rule2-arrow)"/>
+
+        <rect x="708" y="0" width="164" height="112" fill="var(--p, currentColor)" opacity="0.025"/>
+        <line x1="708" y1="0" x2="872" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.55"/>
+        <text x="730" y="36" font-size="14" font-weight="500">交易场所</text>
+        <text x="730" y="65" font-size="11" fill="var(--s, currentColor)">交易所规则</text>
+        <text x="730" y="90" font-size="9.5" fill="var(--t, currentColor)">venue</text>
+        <path d="M880,56 C904,56 912,56 934,56" fill="none" stroke="var(--p, currentColor)" stroke-width="0.55" opacity="0.55" marker-end="url(#rule2-arrow)"/>
+
+        <rect x="944" y="0" width="116" height="112" fill="var(--p, currentColor)" opacity="0.025"/>
+        <line x1="944" y1="0" x2="1060" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.55"/>
+        <text x="966" y="36" font-size="14" font-weight="500">结算</text>
+        <text x="966" y="65" font-size="11" fill="var(--s, currentColor)">货币 / 交收</text>
+        <text x="966" y="90" font-size="9.5" fill="var(--t, currentColor)">settlement</text>
+        <path d="M1068,56 C1084,56 1092,56 1099,56" fill="none" stroke="var(--p, currentColor)" stroke-width="0.55" opacity="0.55" marker-end="url(#rule2-arrow)"/>
+
+        <rect x="1110" y="0" width="84" height="112" fill="var(--p, currentColor)" opacity="0.04"/>
+        <line x1="1110" y1="0" x2="1194" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.55"/>
+        <text x="1126" y="36" font-size="14" font-weight="500">适当性</text>
+        <text x="1126" y="64" font-size="10" fill="var(--s, currentColor)">披露</text>
+      </g>
+
+      <g transform="translate(0 212)">
+        <text x="0" y="0" font-size="10" fill="var(--t, currentColor)" letter-spacing="3">SAME PRODUCT IDEA, DIFFERENT RULE ENTRIES</text>
+        <rect x="0" y="30" width="1194" height="254" fill="var(--p, currentColor)" opacity="0.014"/>
+        <line x1="0" y1="30" x2="1194" y2="30" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.35"/>
+        <line x1="0" y1="86" x2="1194" y2="86" stroke="var(--p, currentColor)" stroke-width="0.35" opacity="0.22"/>
+        <line x1="0" y1="142" x2="1194" y2="142" stroke="var(--p, currentColor)" stroke-width="0.35" opacity="0.22"/>
+        <line x1="0" y1="198" x2="1194" y2="198" stroke="var(--p, currentColor)" stroke-width="0.35" opacity="0.22"/>
+        <line x1="170" y1="30" x2="170" y2="284" stroke="var(--p, currentColor)" stroke-width="0.35" opacity="0.25"/>
+        <line x1="520" y1="30" x2="520" y2="284" stroke="var(--p, currentColor)" stroke-width="0.35" opacity="0.25"/>
+        <line x1="840" y1="30" x2="840" y2="284" stroke="var(--p, currentColor)" stroke-width="0.35" opacity="0.25"/>
+
+        <text x="26" y="65" font-size="13" font-weight="500">美国</text>
+        <text x="198" y="65" font-size="11" fill="var(--s, currentColor)">SEC / FINRA / 交易所规则</text>
+        <text x="548" y="65" font-size="11" fill="var(--s, currentColor)">Prospectus / 10-K / 10-Q</text>
+        <text x="868" y="65" font-size="10" fill="var(--t, currentColor)">账户和税务需要另行核验</text>
+
+        <text x="26" y="121" font-size="13" font-weight="500">中国内地</text>
+        <text x="198" y="121" font-size="11" fill="var(--s, currentColor)">证监会 / 交易所 / 基金业协会</text>
+        <text x="548" y="121" font-size="11" fill="var(--s, currentColor)">招募说明书 / 公告 / 定报</text>
+        <text x="868" y="121" font-size="10" fill="var(--t, currentColor)">适当性与销售规则不可跳过</text>
+
+        <text x="26" y="177" font-size="13" font-weight="500">香港</text>
+        <text x="198" y="177" font-size="11" fill="var(--s, currentColor)">SFC / HKEX / 发行人文件</text>
+        <text x="548" y="177" font-size="11" fill="var(--s, currentColor)">Offering docs / announcements</text>
+        <text x="868" y="177" font-size="10" fill="var(--t, currentColor)">同名产品也要看注册地</text>
+
+        <text x="26" y="233" font-size="13" font-weight="500">欧盟/英国</text>
+        <text x="198" y="233" font-size="11" fill="var(--s, currentColor)">UCITS / PRIIPs / FCA 等入口</text>
+        <text x="548" y="233" font-size="11" fill="var(--s, currentColor)">KIID / KID / prospectus</text>
+        <text x="868" y="233" font-size="10" fill="var(--t, currentColor)">文件格式和可售范围不同</text>
+      </g>
+
+    </g>
+
+    <g transform="translate(70 638)">
+      <line x1="0" y1="0" x2="1140" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.18"/>
+      <text x="570" y="28" text-anchor="middle" font-size="13" font-weight="500">全球知识可以迁移为概念，不能直接迁移成个人账户操作</text>
+      <text x="570" y="48" text-anchor="middle" font-size="9.5" fill="var(--t, currentColor)" letter-spacing="1">Always check tax, account, product domicile, venue, settlement and suitability boundaries.</text>
+    </g>
+  </g>
+</svg>

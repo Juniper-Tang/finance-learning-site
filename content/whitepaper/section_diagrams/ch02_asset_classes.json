@@ -1,0 +1,102 @@
+{
+  "chapterId": "ch02_asset_classes",
+  "version": "v1",
+  "notes": "第二章小节级图表 spec。用于解释资产类别、产品包装和风险来源，不作为资产配置、产品推荐或买卖建议。",
+  "diagrams": [
+    {
+      "id": "asset-name-to-risk-source",
+      "insertAfterHeading": "1. 资产类别不是产品名称",
+      "type": "flow",
+      "label": "小节图解",
+      "title": "先拆底层，再看包装",
+      "question": "为什么产品名称不能直接说明它的风险？",
+      "caption": "同一个底层暴露可以被包装成不同产品；读名称前，先沿着层级向下拆。",
+      "steps": [
+        { "title": "产品名", "detail": "先不要下结论" },
+        { "title": "底层暴露", "detail": "现金、债务、权益、房地产等" },
+        { "title": "法律形式", "detail": "存款、债券、股票、份额或合约" },
+        { "title": "产品包装", "detail": "基金、ETF、REIT、ETP 等" },
+        { "title": "交易渠道", "detail": "银行、券商、交易所或平台" },
+        { "title": "正式材料", "detail": "回到文件核验风险和费用" }
+      ],
+      "mermaidSource": "flowchart LR\n  name[产品名] --> exposure[底层暴露]\n  exposure --> legal[法律形式]\n  legal --> wrapper[产品包装]\n  wrapper --> venue[交易渠道]\n  venue --> docs[正式材料]"
+    },
+    {
+      "id": "cash-equivalent-check-flow",
+      "insertAfterHeading": "2. 现金和类现金",
+      "type": "flow",
+      "label": "小节图解",
+      "title": "类现金也要查结构",
+      "question": "为什么流动性强不等于完全没有风险？",
+      "caption": "现金类工具先服务短期用途，但仍要检查法律结构、限制和收益来源。",
+      "steps": [
+        { "title": "用途", "detail": "短期目标或应急缓冲" },
+        { "title": "可用性", "detail": "随时可取还是有限制" },
+        { "title": "结构", "detail": "存款、货币基金或短债产品" },
+        { "title": "保障", "detail": "地区规则和托管安排" },
+        { "title": "收益来源", "detail": "利率、短债或营销补贴" },
+        { "title": "限制", "detail": "赎回、转出、限额和费用" }
+      ],
+      "mermaidSource": "flowchart LR\n  use[用途] --> access[可用性]\n  access --> structure[法律结构]\n  structure --> protection[保障安排]\n  protection --> yield[收益来源]\n  yield --> limits[费用限制]"
+    },
+    {
+      "id": "bond-risk-two-dials",
+      "insertAfterHeading": "3. 债券",
+      "type": "axis",
+      "label": "小节图解",
+      "title": "债券至少有两只旋钮",
+      "question": "为什么债券不等于保本工具？",
+      "caption": "利率敏感度和信用质量会同时影响债券体验；还要另看流动性、通胀和条款。",
+      "axes": {
+        "xLeft": "久期短",
+        "xRight": "久期长",
+        "yTop": "信用压力高",
+        "yBottom": "信用压力低"
+      },
+      "points": [
+        { "label": "短期高质量", "x": 25, "y": 72, "tone": "muted" },
+        { "label": "长久期风险", "x": 75, "y": 72, "tone": "focus" },
+        { "label": "信用风险", "x": 32, "y": 28, "tone": "focus" },
+        { "label": "双重压力", "x": 76, "y": 28, "tone": "focus" }
+      ],
+      "callout": "这不是收益排名图，只提醒读者先查期限、久期、信用和流动性。",
+      "mermaidSource": "quadrantChart\n  x-axis 久期短 --> 久期长\n  y-axis 信用压力低 --> 信用压力高\n  短期高质量: [0.25, 0.28]\n  长久期风险: [0.75, 0.28]\n  信用风险: [0.32, 0.72]\n  双重压力: [0.76, 0.72]"
+    },
+    {
+      "id": "fund-etf-wrapper-network",
+      "insertAfterHeading": "5. 基金、ETF 和指数产品",
+      "type": "network",
+      "label": "小节图解",
+      "title": "基金和 ETF 是容器",
+      "question": "读基金或 ETF 时，应该回到哪些入口？",
+      "caption": "不要把基金名当成资产类别；围绕产品文件检查目标、持仓、费用、机制和风险。",
+      "center": "产品容器",
+      "nodes": [
+        { "title": "投资目标", "detail": "产品声称要获得什么暴露" },
+        { "title": "底层持仓", "detail": "实际装了哪些资产" },
+        { "title": "指数/基准", "detail": "规则、权重和调仓" },
+        { "title": "费用", "detail": "显性费用和长期内扣" },
+        { "title": "流动性", "detail": "申赎、交易量和价差" },
+        { "title": "风险披露", "detail": "杠杆、集中、外汇和折溢价" }
+      ],
+      "callout": "基金、ETF 或指数产品仍要回到底层资产和正式文件。",
+      "mermaidSource": "flowchart TB\n  wrapper[产品容器] --> objective[投资目标]\n  wrapper --> holdings[底层持仓]\n  wrapper --> index[指数/基准]\n  wrapper --> fees[费用]\n  wrapper --> liquidity[流动性]\n  wrapper --> risks[风险披露]"
+    },
+    {
+      "id": "crypto-asset-layer-check",
+      "insertAfterHeading": "9. 加密资产",
+      "type": "flow",
+      "label": "小节图解",
+      "title": "四个入口先看清",
+      "question": "为什么加密资产相关产品不能只看名称？",
+      "caption": "只看四件事：底层、持有、渠道、规则；其他叙事回到来源核验。",
+      "steps": [
+        { "title": "底层", "detail": "代币、协议、稳定币或凭证" },
+        { "title": "持有", "detail": "自托管、平台托管或产品托管" },
+        { "title": "渠道", "detail": "交易所、平台、场外或链上" },
+        { "title": "规则", "detail": "监管、托管、私钥和费用" }
+      ],
+      "mermaidSource": "flowchart LR\n  base[底层] --> custody[持有]\n  custody --> venue[渠道]\n  venue --> rules[规则]"
+    }
+  ]
+}

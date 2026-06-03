@@ -1,0 +1,38 @@
+{
+  "colors": {
+    "background": "#fafafa",
+    "paper": "#ffffff",
+    "paper_warm": "#f6f6f2",
+    "primary_ink": "#141413",
+    "secondary_ink": "#3d3d3a",
+    "tertiary_ink": "#73726c",
+    "line_strong": "rgba(20, 20, 19, 0.72)",
+    "line": "rgba(20, 20, 19, 0.22)",
+    "line_soft": "rgba(20, 20, 19, 0.12)",
+    "wash_01": "rgba(20, 20, 19, 0.012)",
+    "wash_02": "rgba(20, 20, 19, 0.025)",
+    "wash_03": "rgba(20, 20, 19, 0.045)",
+    "risk": "#9f1d1d",
+    "risk_wash": "rgba(159, 29, 29, 0.055)"
+  },
+  "visual_direction": {
+    "status": "v2_monochrome_whitepaper",
+    "principles": [
+      "black_white_gray_first",
+      "line_weight_and_opacity_for_hierarchy",
+      "local_density_with_breathing_space",
+      "one_visual_focus_per_screen",
+      "references_visible_but_not_provenance_dump"
+    ]
+  },
+  "module_lanes": {
+    "base": "基础",
+    "product": "产品",
+    "risk": "风险",
+    "tool": "工具",
+    "social": "趋势",
+    "book": "书籍",
+    "practice": "实践",
+    "boundary": "边界"
+  }
+}

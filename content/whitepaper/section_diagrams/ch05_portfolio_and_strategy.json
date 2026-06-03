@@ -1,0 +1,112 @@
+{
+  "chapterId": "ch05_portfolio_and_strategy",
+  "version": "v1",
+  "notes": "第五章小节级图表 spec。用于解释组合和策略框架的局部机制，不作为投资建议。",
+  "diagrams": [
+    {
+      "id": "portfolio-exposure-network",
+      "insertAfterHeading": "1. 投资组合先是暴露系统，再是产品集合",
+      "type": "network",
+      "label": "小节图解",
+      "title": "产品外壳下面是暴露网",
+      "question": "为什么产品数量多，不等于风险已经分散？",
+      "caption": "先把名字拆成底层暴露，再判断哪些风险可能一起发生。",
+      "center": "组合暴露",
+      "nodes": [
+        { "title": "资产类别", "detail": "股票 / 债券 / 现金" },
+        { "title": "地区货币", "detail": "所在地与计价币种" },
+        { "title": "行业主题", "detail": "集中叙事" },
+        { "title": "期限利率", "detail": "久期与再投资" },
+        { "title": "信用质量", "detail": "发行人与对手方" },
+        { "title": "策略标签", "detail": "主动 / 指数 / 因子" },
+        { "title": "流动性", "detail": "成交与赎回" }
+      ],
+      "callout": "先看共同暴露，再看产品数量。",
+      "mermaidSource": "flowchart TB\n  exposure[组合暴露]\n  exposure --- asset[资产类别]\n  exposure --- region[地区货币]\n  exposure --- sector[行业主题]\n  exposure --- rate[期限利率]\n  exposure --- credit[信用质量]\n  exposure --- style[策略标签]\n  exposure --- liquid[流动性]"
+    },
+    {
+      "id": "allocation-constraint-flow",
+      "insertAfterHeading": "2. 资产配置回答“大风险来自哪里”",
+      "type": "flow",
+      "label": "小节图解",
+      "title": "资产配置先问限制",
+      "question": "资产配置为什么不是先选产品？",
+      "caption": "配置从资金用途、期限和承受能力开始，最后才落到暴露边界。",
+      "steps": [
+        { "title": "资金用途", "detail": "学习 / 支出 / 应急分开" },
+        { "title": "时间期限", "detail": "能否等待波动" },
+        { "title": "承受能力", "detail": "财务 / 心理 / 规则" },
+        { "title": "地区规则", "detail": "账户 / 税务 / 可得性" },
+        { "title": "暴露边界", "detail": "哪些风险不能主导" }
+      ],
+      "mermaidSource": "flowchart LR\n  use[资金用途] --> horizon[时间期限]\n  horizon --> tolerance[承受能力]\n  tolerance --> rules[地区规则]\n  rules --> exposure[暴露边界]"
+    },
+    {
+      "id": "diversification-risk-compare",
+      "insertAfterHeading": "3. 分散化降低特定风险，但不能消除系统性风险",
+      "type": "compare",
+      "label": "小节图解",
+      "title": "分散化能拆掉一部分失败源",
+      "question": "分散化到底在降低哪类风险？",
+      "caption": "特定风险可以被摊开；系统性风险仍会穿过很多资产。",
+      "columns": [
+        {
+          "title": "特定风险",
+          "subtitle": "可被分散",
+          "items": ["单一公司", "单一债券", "单一经理", "单一行业"]
+        },
+        {
+          "title": "共同暴露",
+          "subtitle": "需要识别",
+          "items": ["相似指数", "同一货币", "同一叙事", "同一期限"]
+        },
+        {
+          "title": "系统性风险",
+          "subtitle": "不能消除",
+          "items": ["市场下跌", "利率变化", "流动性收缩", "地区规则变化"]
+        }
+      ],
+      "footer": "分散化不是数量游戏，而是共同失败源检查。",
+      "mermaidSource": "flowchart LR\n  specific[特定风险] --> shared[共同暴露]\n  shared --> system[系统性风险]"
+    },
+    {
+      "id": "rebalancing-maintenance-cycle",
+      "insertAfterHeading": "4. 再平衡是维护风险边界，不是预测市场",
+      "type": "cycle",
+      "label": "小节图解",
+      "title": "再平衡是一条维护回路",
+      "question": "再平衡为什么不是预测涨跌？",
+      "caption": "它把组合拉回既定边界，并把成本、税务和理由留下记录。",
+      "center": "风险边界",
+      "steps": [
+        { "title": "设定边界", "detail": "暴露范围" },
+        { "title": "定期检查", "detail": "时间 / 阈值 / 事件" },
+        { "title": "识别偏离", "detail": "哪类风险变大" },
+        { "title": "评估摩擦", "detail": "成本 / 税务 / 流动性" },
+        { "title": "记录复盘", "detail": "规则是否失效" }
+      ],
+      "callout": "纪律功能大于行情判断。",
+      "mermaidSource": "flowchart LR\n  boundary[设定边界] --> check[定期检查]\n  check --> drift[识别偏离]\n  drift --> cost[评估摩擦]\n  cost --> log[记录复盘]\n  log --> boundary"
+    },
+    {
+      "id": "strategy-label-network",
+      "insertAfterHeading": "7. 主动、被动、指数和因子不是同一维度",
+      "type": "network",
+      "label": "小节图解",
+      "title": "策略标签来自不同维度",
+      "question": "为什么不能用一个标签判断策略？",
+      "caption": "主动、指数、因子和量化分别描述不同问题，常常会叠在同一产品里。",
+      "center": "策略材料",
+      "nodes": [
+        { "title": "管理方式", "detail": "主动 / 被动" },
+        { "title": "规则基准", "detail": "指数 / 方法论" },
+        { "title": "风格特征", "detail": "价值 / 成长 / 质量" },
+        { "title": "研究方法", "detail": "人工 / 量化" },
+        { "title": "风险控制", "detail": "偏离 / 跟踪误差" },
+        { "title": "执行摩擦", "detail": "费用 / 换手 / 税务" }
+      ],
+      "callout": "标签不是证据，规则和风险才是入口。",
+      "mermaidSource": "flowchart TB\n  material[策略材料]\n  material --- management[管理方式]\n  material --- index[规则基准]\n  material --- style[风格特征]\n  material --- method[研究方法]\n  material --- risk[风险控制]\n  material --- friction[执行摩擦]"
+    }
+  ]
+}

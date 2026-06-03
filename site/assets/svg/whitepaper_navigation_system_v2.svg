@@ -1,0 +1,99 @@
+<svg width="100%" viewBox="0 0 1280 720" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>白皮书导航系统 v2</title>
+  <desc>信息架构图：首页作为目录入口，章节、Reference Shelf 和附录分层跳转。</desc>
+  <defs>
+    <marker id="nav2-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
+      <path d="M2 1 L8 5 L2 9" fill="none" stroke="var(--p, currentColor)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <g font-family="var(--font-sans, sans-serif)" fill="var(--p, currentColor)" stroke-linecap="round" stroke-linejoin="round">
+    <text x="640" y="38" text-anchor="middle" font-size="20" font-weight="500">白皮书导航系统</text>
+    <text x="640" y="58" text-anchor="middle" font-size="13" fill="var(--t, currentColor)" letter-spacing="1">A TABLE OF CONTENTS THAT BECOMES A ROUTER</text>
+    <line x1="56" y1="82" x2="1224" y2="82" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.22"/>
+
+    <g transform="translate(70 125)">
+      <text x="0" y="0" font-size="10" fill="var(--t, currentColor)" letter-spacing="3">START</text>
+      <rect x="0" y="28" width="230" height="380" fill="var(--p, currentColor)" opacity="0.026"/>
+      <line x1="0" y1="28" x2="230" y2="28" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.5"/>
+      <text x="26" y="72" font-size="22" font-weight="500">Home / TOC</text>
+      <text x="26" y="96" font-size="11" fill="var(--t, currentColor)" letter-spacing="1.2">只做入口，不堆正文</text>
+
+      <circle cx="30" cy="155" r="3" fill="var(--p, currentColor)"/>
+      <text x="50" y="159" font-size="13">白皮书总目录</text>
+      <text x="50" y="178" font-size="10" fill="var(--t, currentColor)">十章阅读入口</text>
+
+      <circle cx="30" cy="225" r="3" fill="var(--p, currentColor)" opacity="0.68"/>
+      <text x="50" y="229" font-size="13">知识全景图</text>
+      <text x="50" y="248" font-size="10" fill="var(--t, currentColor)">显示章节关系</text>
+
+      <circle cx="30" cy="295" r="3" fill="var(--p, currentColor)" opacity="0.46"/>
+      <text x="50" y="299" font-size="13">来源与附录入口</text>
+      <text x="50" y="318" font-size="10" fill="var(--t, currentColor)">Reference / Appendix</text>
+
+      <path d="M230,220 C275,220 292,220 330,220" fill="none" stroke="var(--p, currentColor)" stroke-width="0.6" opacity="0.55" marker-end="url(#nav2-arrow)"/>
+    </g>
+
+    <g transform="translate(390 116)">
+      <text x="0" y="9" font-size="10" fill="var(--t, currentColor)" letter-spacing="3">CHAPTER SYSTEM</text>
+
+      <g transform="translate(0 40)">
+        <rect x="0" y="0" width="500" height="142" fill="var(--p, currentColor)" opacity="0.018"/>
+        <line x1="0" y1="0" x2="500" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.42"/>
+        <text x="18" y="30" font-size="15" font-weight="500">A. 理解市场与产品</text>
+        <text x="18" y="52" font-size="10" fill="var(--t, currentColor)" letter-spacing="1.2">WHAT EXISTS · HOW IT WORKS</text>
+        <text x="22" y="86" font-size="12">第一章 市场机制</text>
+        <text x="190" y="86" font-size="12">第二章 资产类别</text>
+        <text x="22" y="116" font-size="12">第三章 基金 / ETF</text>
+        <text x="190" y="116" font-size="12">第四章 股票与公司</text>
+      </g>
+
+      <g transform="translate(0 205)">
+        <rect x="0" y="0" width="500" height="116" fill="var(--p, currentColor)" opacity="0.026"/>
+        <line x1="0" y1="0" x2="500" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.42"/>
+        <text x="18" y="30" font-size="15" font-weight="500">B. 建立判断框架</text>
+        <text x="18" y="52" font-size="10" fill="var(--t, currentColor)" letter-spacing="1.2">HOW TO THINK · WHAT CAN FAIL</text>
+        <text x="22" y="88" font-size="12">第五章 组合与策略</text>
+        <text x="190" y="88" font-size="12">第六章 风险系统</text>
+        <text x="340" y="88" font-size="12">第七章 数据工具</text>
+      </g>
+
+      <g transform="translate(0 360)">
+        <rect x="0" y="0" width="500" height="116" fill="var(--p, currentColor)" opacity="0.018"/>
+        <line x1="0" y1="0" x2="500" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.42"/>
+        <text x="18" y="30" font-size="15" font-weight="500">C. 验证信息与地区规则</text>
+        <text x="18" y="52" font-size="10" fill="var(--t, currentColor)" letter-spacing="1.2">VERIFY · LOCALIZE · TRACE SOURCES</text>
+        <text x="22" y="88" font-size="12">第八章 社媒拆解</text>
+        <text x="190" y="88" font-size="12">第九章 地区规则</text>
+        <text x="340" y="88" font-size="12">第十章 Reference</text>
+      </g>
+
+      <path d="M520,105 C565,105 590,105 628,105" fill="none" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.38" marker-end="url(#nav2-arrow)"/>
+      <path d="M520,265 C565,265 590,265 628,265" fill="none" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.28" marker-end="url(#nav2-arrow)"/>
+      <path d="M520,420 C565,420 590,420 628,420" fill="none" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.38" marker-end="url(#nav2-arrow)"/>
+    </g>
+
+    <g transform="translate(1018 155)">
+      <text x="0" y="-30" font-size="10" fill="var(--t, currentColor)" letter-spacing="3">SUPPORT</text>
+
+      <rect x="0" y="0" width="190" height="115" fill="var(--p, currentColor)" opacity="0.026"/>
+      <line x1="0" y1="0" x2="190" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.42"/>
+      <text x="20" y="38" font-size="16" font-weight="500">Reference Shelf</text>
+      <text x="20" y="62" font-size="10" fill="var(--t, currentColor)">官方投教 / 披露 / 数据源</text>
+      <text x="20" y="86" font-size="10" fill="var(--t, currentColor)">给读者入口，给维护者证据</text>
+
+      <rect x="0" y="165" width="190" height="115" fill="var(--p, currentColor)" opacity="0.018"/>
+      <line x1="0" y1="165" x2="190" y2="165" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.42"/>
+      <text x="20" y="203" font-size="16" font-weight="500">Appendix</text>
+      <text x="20" y="227" font-size="10" fill="var(--t, currentColor)">术语 / 模板 / 图谱清单</text>
+      <text x="20" y="251" font-size="10" fill="var(--t, currentColor)">不打断正文阅读</text>
+    </g>
+
+    <g transform="translate(70 628)">
+      <line x1="0" y1="0" x2="1140" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.18"/>
+      <text x="570" y="28" text-anchor="middle" font-size="13" font-weight="500">首页的唯一任务：让读者选择进入哪一章，而不是在首屏读完整本白皮书</text>
+      <text x="570" y="48" text-anchor="middle" font-size="9.5" fill="var(--t, currentColor)" letter-spacing="1">The homepage routes attention. It does not carry the body text.</text>
+    </g>
+  </g>
+</svg>
+

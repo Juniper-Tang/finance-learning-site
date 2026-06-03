@@ -1,0 +1,209 @@
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+@keyframes drawL1{0%{stroke-dashoffset:140;opacity:1}30%{stroke-dashoffset:0;opacity:1}75%,100%{opacity:0}}
+@keyframes drawL2{0%,8%{stroke-dashoffset:140;opacity:1}38%{stroke-dashoffset:0;opacity:1}75%,100%{opacity:0}}
+@keyframes drawL3{0%,16%{stroke-dashoffset:140;opacity:1}46%{stroke-dashoffset:0;opacity:1}75%,100%{opacity:0}}
+@keyframes drawL4{0%,24%{stroke-dashoffset:140;opacity:1}54%{stroke-dashoffset:0;opacity:1}75%,100%{opacity:0}}
+@keyframes drawL5{0%,32%{stroke-dashoffset:140;opacity:1}62%{stroke-dashoffset:0;opacity:1}75%,100%{opacity:0}}
+@keyframes toOrd1{0%,100%{transform:translate(0,0)}50%{transform:translate(-5px,-7px)}}
+@keyframes toOrd2{0%,100%{transform:translate(0,0)}50%{transform:translate(4px,-5px)}}
+@keyframes toOrd3{0%,100%{transform:translate(0,0)}50%{transform:translate(-7px,4px)}}
+@keyframes toOrd4{0%,100%{transform:translate(0,0)}50%{transform:translate(6px,3px)}}
+@keyframes toOrd5{0%,100%{transform:translate(0,0)}50%{transform:translate(-3px,-8px)}}
+@keyframes toOrd6{0%,100%{transform:translate(0,0)}50%{transform:translate(8px,-3px)}}
+@keyframes toOrd7{0%,100%{transform:translate(0,0)}50%{transform:translate(-5px,7px)}}
+@keyframes toOrd8{0%,100%{transform:translate(0,0)}50%{transform:translate(5px,6px)}}
+@keyframes toOrd9{0%,100%{transform:translate(0,0)}50%{transform:translate(-8px,-2px)}}
+@keyframes toOrd10{0%,100%{transform:translate(0,0)}50%{transform:translate(3px,-9px)}}
+@keyframes toOrd11{0%,100%{transform:translate(0,0)}50%{transform:translate(-4px,5px)}}
+@keyframes toOrd12{0%,100%{transform:translate(0,0)}50%{transform:translate(7px,-4px)}}
+@keyframes toOrd13{0%,100%{transform:translate(0,0)}50%{transform:translate(-6px,3px)}}
+@keyframes toOrd14{0%,100%{transform:translate(0,0)}50%{transform:translate(4px,8px)}}
+@keyframes toOrd15{0%,100%{transform:translate(0,0)}50%{transform:translate(-2px,-6px)}}
+@keyframes toOrd16{0%,100%{transform:translate(0,0)}50%{transform:translate(9px,2px)}}
+@keyframes densMove{0%,100%{transform:translateX(-30px)}50%{transform:translateX(30px)}}
+@keyframes layOuter{0%,8%{opacity:0}25%,65%{opacity:1}80%,100%{opacity:0}}
+@keyframes layMid{0%,22%{opacity:0}40%,65%{opacity:1}80%,100%{opacity:0}}
+@keyframes layInner{0%,38%{opacity:0}55%,65%{opacity:1}80%,100%{opacity:0}}
+@keyframes starSpin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+@keyframes rayA{0%,100%{transform:scaleX(1)}50%{transform:scaleX(0.4)}}
+@keyframes rayB{0%,100%{transform:scaleX(0.5)}50%{transform:scaleX(1)}}
+@keyframes rayC{0%,100%{transform:scaleX(0.8)}50%{transform:scaleX(0.3)}}
+@keyframes rayD{0%,100%{transform:scaleX(0.3)}50%{transform:scaleX(0.9)}}
+.desc{font-size:10px;color:#BBBBBB;line-height:1.8;font-family:system-ui,-apple-system,sans-serif;text-align:left;padding:0 24px}
+.desc span{color:#CCCCCC}
+</style>
+
+<div style="width:1920px;height:1080px;overflow:hidden;background:#FAFAFA;display:flex;flex-direction:column;font-family:system-ui,-apple-system,sans-serif;">
+
+<div style="height:160px;display:flex;align-items:center;padding:0 80px;gap:32px;flex-shrink:0;">
+  <svg width="120" height="120" viewBox="0 0 120 120" fill="none" stroke="#1A1A1A" stroke-width="2">
+    <path d="M8,36 Q30,22 60,36 Q90,50 112,36"/>
+    <path d="M8,60 Q30,46 60,60 Q90,74 112,60"/>
+    <path d="M8,84 Q30,70 60,84 Q90,98 112,84"/>
+  </svg>
+  <div>
+    <div style="font-size:28px;font-weight:700;color:#1A1A1A;letter-spacing:0.04em">纹理</div>
+    <div style="font-size:13px;color:#888;margin-top:5px;letter-spacing:0.06em">物理结构</div>
+    <div style="font-size:10px;color:#ABABAB;margin-top:3px;letter-spacing:0.25em">pattern · physical structure</div>
+  </div>
+</div>
+
+<div style="flex:1;display:grid;grid-template-columns:repeat(5,1fr);align-items:center;padding:0 40px 30px;">
+
+<!-- 1 Origin -->
+<div style="display:flex;flex-direction:column;align-items:center;">
+  <svg width="100" height="100" viewBox="0 0 100 100" fill="none" stroke="#1A1A1A" stroke-width="2">
+    <line x1="8" y1="20" x2="92" y2="20" stroke-dasharray="140" stroke-dashoffset="140" style="animation:drawL1 5s ease-in-out infinite 0s"/>
+    <path d="M8,35 Q28,32 48,37 Q68,42 92,35" stroke-dasharray="140" stroke-dashoffset="140" style="animation:drawL2 5s ease-in-out infinite 0s"/>
+    <polyline points="8,50 20,43 32,57 44,43 56,57 68,43 80,57 92,50" stroke-dasharray="140" stroke-dashoffset="140" style="animation:drawL3 5s ease-in-out infinite 0s"/>
+    <line x1="8" y1="65" x2="92" y2="65" stroke-dasharray="5 7" style="animation:drawL4 5s ease-in-out infinite 0s"/>
+    <path d="M8,80 Q20,72 32,80 Q44,88 56,80 Q68,72 80,80 Q86,84 92,80" stroke-dasharray="140" stroke-dashoffset="140" style="animation:drawL5 5s ease-in-out infinite 0s"/>
+  </svg>
+  <div style="margin-top:30px;font-size:16px;color:#1A1A1A;letter-spacing:0.06em;font-weight:500">生成来源</div>
+  <div style="margin-top:6px;font-size:10px;color:#ABABAB;letter-spacing:0.2em">Origin</div>
+  <div style="margin-top:20px;" class="desc">
+    <div><span>·</span> 天然纹理（木纹 / 石纹 / 水波）</div>
+    <div><span>·</span> 身体纹理（指纹 / 皮肤 / 毛发）</div>
+    <div><span>·</span> 工具纹理（刀痕 / 刷痕 / 锤印）</div>
+    <div><span>·</span> 机器纹理（CNC路径 / 3D打印层纹）</div>
+    <div><span>·</span> 算法纹理（参数化 / 生成式 / 分形）</div>
+  </div>
+</div>
+
+<!-- 2 Order -->
+<div style="display:flex;flex-direction:column;align-items:center;">
+  <svg width="100" height="100" viewBox="0 0 100 100" fill="none" stroke="#1A1A1A" stroke-width="1.5">
+    <line x1="50" y1="8" x2="50" y2="92" stroke-dasharray="3 3" opacity="0.35" stroke-width="1"/>
+    <circle cx="14" cy="24" r="3" fill="#1A1A1A" stroke="none"/>
+    <circle cx="28" cy="24" r="3" fill="#1A1A1A" stroke="none"/>
+    <circle cx="14" cy="40" r="3" fill="#1A1A1A" stroke="none"/>
+    <circle cx="28" cy="40" r="3" fill="#1A1A1A" stroke="none"/>
+    <circle cx="14" cy="56" r="3" fill="#1A1A1A" stroke="none"/>
+    <circle cx="28" cy="56" r="3" fill="#1A1A1A" stroke="none"/>
+    <circle cx="14" cy="72" r="3" fill="#1A1A1A" stroke="none"/>
+    <circle cx="28" cy="72" r="3" fill="#1A1A1A" stroke="none"/>
+    <circle cx="21" cy="32" r="3" fill="#1A1A1A" stroke="none"/>
+    <circle cx="35" cy="32" r="3" fill="#1A1A1A" stroke="none"/>
+    <circle cx="21" cy="48" r="3" fill="#1A1A1A" stroke="none"/>
+    <circle cx="35" cy="48" r="3" fill="#1A1A1A" stroke="none"/>
+    <circle cx="21" cy="64" r="3" fill="#1A1A1A" stroke="none"/>
+    <circle cx="35" cy="64" r="3" fill="#1A1A1A" stroke="none"/>
+    <circle cx="21" cy="80" r="3" fill="#1A1A1A" stroke="none"/>
+    <circle cx="35" cy="80" r="3" fill="#1A1A1A" stroke="none"/>
+    <circle cx="60" cy="20" r="3" fill="#1A1A1A" stroke="none" style="animation:toOrd1 4s ease-in-out infinite 0.3s"/>
+    <circle cx="78" cy="16" r="3" fill="#1A1A1A" stroke="none" style="animation:toOrd2 4s ease-in-out infinite 0.3s"/>
+    <circle cx="65" cy="36" r="3" fill="#1A1A1A" stroke="none" style="animation:toOrd3 4s ease-in-out infinite 0.3s"/>
+    <circle cx="86" cy="30" r="3" fill="#1A1A1A" stroke="none" style="animation:toOrd4 4s ease-in-out infinite 0.3s"/>
+    <circle cx="57" cy="50" r="3" fill="#1A1A1A" stroke="none" style="animation:toOrd5 4s ease-in-out infinite 0.3s"/>
+    <circle cx="74" cy="45" r="3" fill="#1A1A1A" stroke="none" style="animation:toOrd6 4s ease-in-out infinite 0.3s"/>
+    <circle cx="62" cy="62" r="3" fill="#1A1A1A" stroke="none" style="animation:toOrd7 4s ease-in-out infinite 0.3s"/>
+    <circle cx="88" cy="56" r="3" fill="#1A1A1A" stroke="none" style="animation:toOrd8 4s ease-in-out infinite 0.3s"/>
+    <circle cx="58" cy="75" r="3" fill="#1A1A1A" stroke="none" style="animation:toOrd9 4s ease-in-out infinite 0.3s"/>
+    <circle cx="80" cy="70" r="3" fill="#1A1A1A" stroke="none" style="animation:toOrd10 4s ease-in-out infinite 0.3s"/>
+    <circle cx="68" cy="84" r="3" fill="#1A1A1A" stroke="none" style="animation:toOrd11 4s ease-in-out infinite 0.3s"/>
+    <circle cx="90" cy="80" r="3" fill="#1A1A1A" stroke="none" style="animation:toOrd12 4s ease-in-out infinite 0.3s"/>
+    <circle cx="55" cy="28" r="3" fill="#1A1A1A" stroke="none" style="animation:toOrd13 4s ease-in-out infinite 0.3s"/>
+    <circle cx="82" cy="42" r="3" fill="#1A1A1A" stroke="none" style="animation:toOrd14 4s ease-in-out infinite 0.3s"/>
+    <circle cx="70" cy="22" r="3" fill="#1A1A1A" stroke="none" style="animation:toOrd15 4s ease-in-out infinite 0.3s"/>
+    <circle cx="92" cy="66" r="3" fill="#1A1A1A" stroke="none" style="animation:toOrd16 4s ease-in-out infinite 0.3s"/>
+  </svg>
+  <div style="margin-top:30px;font-size:16px;color:#1A1A1A;letter-spacing:0.06em;font-weight:500">秩序度</div>
+  <div style="margin-top:6px;font-size:10px;color:#ABABAB;letter-spacing:0.2em">Order</div>
+  <div style="margin-top:20px;" class="desc">
+    <div><span>·</span> 几何重复（回纹 / 万字纹）</div>
+    <div><span>·</span> 半规则（手工编织的微差异）</div>
+    <div><span>·</span> 有机秩序（叶脉 / 河流分叉）</div>
+    <div><span>·</span> 混沌（碎裂 / 泼墨 / 风化）</div>
+  </div>
+</div>
+
+<!-- 3 Density -->
+<div style="display:flex;flex-direction:column;align-items:center;">
+  <svg width="100" height="100" viewBox="0 0 100 100" fill="none" stroke="#1A1A1A" stroke-width="2" style="overflow:hidden">
+    <defs><clipPath id="dc"><rect x="4" y="18" width="92" height="66"/></clipPath></defs>
+    <rect x="4" y="18" width="92" height="66" rx="2" stroke-width="1.5" opacity="0.25"/>
+    <g clip-path="url(#dc)" style="animation:densMove 5s ease-in-out infinite 0.6s">
+      <line x1="8" y1="18" x2="8" y2="84"/><line x1="22" y1="18" x2="22" y2="84"/>
+      <line x1="34" y1="18" x2="34" y2="84"/><line x1="44" y1="18" x2="44" y2="84"/>
+      <line x1="52" y1="18" x2="52" y2="84"/><line x1="59" y1="18" x2="59" y2="84"/>
+      <line x1="65" y1="18" x2="65" y2="84"/><line x1="70" y1="18" x2="70" y2="84"/>
+      <line x1="74" y1="18" x2="74" y2="84"/><line x1="78" y1="18" x2="78" y2="84"/>
+      <line x1="81" y1="18" x2="81" y2="84"/><line x1="84" y1="18" x2="84" y2="84"/>
+      <line x1="86" y1="18" x2="86" y2="84"/><line x1="88" y1="18" x2="88" y2="84"/>
+      <line x1="90" y1="18" x2="90" y2="84"/><line x1="92" y1="18" x2="92" y2="84"/>
+      <line x1="94" y1="18" x2="94" y2="84"/><line x1="96" y1="18" x2="96" y2="84"/>
+    </g>
+  </svg>
+  <div style="margin-top:30px;font-size:16px;color:#1A1A1A;letter-spacing:0.06em;font-weight:500">密度与疏密</div>
+  <div style="margin-top:6px;font-size:10px;color:#ABABAB;letter-spacing:0.2em">Density</div>
+  <div style="margin-top:20px;" class="desc">
+    <div><span>·</span> 密铺满覆（锦缎 / 满花）</div>
+    <div><span>·</span> 留白稀疏（枯山水砂纹）</div>
+    <div><span>·</span> 密度渐变（从密到疏的过渡）</div>
+    <div><span>·</span> 疏密节奏（交替产生韵律）</div>
+  </div>
+</div>
+
+<!-- 4 Scale -->
+<div style="display:flex;flex-direction:column;align-items:center;">
+  <svg width="100" height="100" viewBox="0 0 100 100" fill="none" stroke="#1A1A1A" stroke-width="2">
+    <defs><clipPath id="hc"><rect x="36" y="36" width="28" height="28"/></clipPath></defs>
+    <rect x="4" y="4" width="92" height="92" rx="2" style="animation:layOuter 4.5s ease-in-out infinite 0.9s"/>
+    <g style="animation:layMid 4.5s ease-in-out infinite 0.9s">
+      <rect x="20" y="20" width="60" height="60" rx="1"/>
+      <line x1="20" y1="32" x2="14" y2="32"/><line x1="80" y1="32" x2="86" y2="32"/>
+      <line x1="20" y1="50" x2="14" y2="50"/><line x1="80" y1="50" x2="86" y2="50"/>
+      <line x1="20" y1="68" x2="14" y2="68"/><line x1="80" y1="68" x2="86" y2="68"/>
+      <line x1="32" y1="20" x2="32" y2="14"/><line x1="32" y1="80" x2="32" y2="86"/>
+      <line x1="50" y1="20" x2="50" y2="14"/><line x1="50" y1="80" x2="50" y2="86"/>
+      <line x1="68" y1="20" x2="68" y2="14"/><line x1="68" y1="80" x2="68" y2="86"/>
+    </g>
+    <g clip-path="url(#hc)" style="animation:layInner 4.5s ease-in-out infinite 0.9s">
+      <line x1="24" y1="48" x2="48" y2="24"/><line x1="28" y1="52" x2="52" y2="28"/>
+      <line x1="32" y1="56" x2="56" y2="32"/><line x1="36" y1="60" x2="60" y2="36"/>
+      <line x1="40" y1="64" x2="64" y2="40"/><line x1="44" y1="68" x2="68" y2="44"/>
+      <line x1="48" y1="72" x2="72" y2="48"/><line x1="20" y1="44" x2="44" y2="20"/>
+    </g>
+    <rect x="36" y="36" width="28" height="28" rx="1" style="animation:layInner 4.5s ease-in-out infinite 0.9s"/>
+  </svg>
+  <div style="margin-top:30px;font-size:16px;color:#1A1A1A;letter-spacing:0.06em;font-weight:500">层级与嵌套</div>
+  <div style="margin-top:6px;font-size:10px;color:#ABABAB;letter-spacing:0.2em">Scale</div>
+  <div style="margin-top:20px;" class="desc">
+    <div><span>·</span> 宏观纹理（远看的整体图案）</div>
+    <div><span>·</span> 中观纹理（组织结构）</div>
+    <div><span>·</span> 微观纹理（纤维 / 晶体）</div>
+    <div><span>·</span> 层级统一或断裂</div>
+  </div>
+</div>
+
+<!-- 5 Direction -->
+<div style="display:flex;flex-direction:column;align-items:center;">
+  <svg width="100" height="100" viewBox="0 0 100 100" fill="none" stroke="#1A1A1A" stroke-width="2">
+    <circle cx="50" cy="50" r="42" stroke-dasharray="4 4" opacity="0.15" stroke-width="1"/>
+    <g style="transform-origin:50px 50px;animation:starSpin 8s linear infinite 1.2s">
+      <line x1="50" y1="50" x2="50" y2="14" style="transform-origin:50px 50px;animation:rayA 4s ease-in-out infinite"/>
+      <line x1="50" y1="50" x2="50" y2="84" style="transform-origin:50px 50px;animation:rayB 4s ease-in-out infinite"/>
+      <line x1="50" y1="50" x2="14" y2="50" style="transform-origin:50px 50px;animation:rayC 4s ease-in-out infinite"/>
+      <line x1="50" y1="50" x2="86" y2="50" style="transform-origin:50px 50px;animation:rayD 4s ease-in-out infinite"/>
+      <line x1="50" y1="50" x2="76" y2="24" style="transform-origin:50px 50px;animation:rayA 4s ease-in-out infinite 1s"/>
+      <line x1="50" y1="50" x2="24" y2="76" style="transform-origin:50px 50px;animation:rayB 4s ease-in-out infinite 1s"/>
+      <line x1="50" y1="50" x2="76" y2="76" style="transform-origin:50px 50px;animation:rayC 4s ease-in-out infinite 2s"/>
+      <line x1="50" y1="50" x2="24" y2="24" style="transform-origin:50px 50px;animation:rayD 4s ease-in-out infinite 2s"/>
+    </g>
+    <circle cx="50" cy="50" r="4" fill="#1A1A1A" stroke="none"/>
+  </svg>
+  <div style="margin-top:30px;font-size:16px;color:#1A1A1A;letter-spacing:0.06em;font-weight:500">方向性</div>
+  <div style="margin-top:6px;font-size:10px;color:#ABABAB;letter-spacing:0.2em">Direction</div>
+  <div style="margin-top:20px;" class="desc">
+    <div><span>·</span> 各向同性（点状 / 颗粒）</div>
+    <div><span>·</span> 单向线性（木纹 / 拉丝 / 雨痕）</div>
+    <div><span>·</span> 多向交织（编织 / 格纹）</div>
+    <div><span>·</span> 放射旋涡（年轮 / 水涡）</div>
+    <div><span>·</span> 方向突变（拼接断裂）</div>
+  </div>
+</div>
+
+</div>
+</div>

@@ -1,0 +1,17 @@
+.DS_Store
+**/.DS_Store
+
+# Local server logs
+output/logs/
+*.log
+*.command
+
+# Local caches and dependencies
+node_modules/
+.astro/
+.vite/
+.cache/
+
+# Environment and secrets
+.env
+.env.*

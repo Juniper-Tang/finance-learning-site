@@ -1,0 +1,41 @@
+{
+  "items": [
+    {
+      "id": "trend_index_etf",
+      "title": "ETF 和指数化",
+      "signal": "新手社区高频主线",
+      "plain": "很多社区讨论会先把新手引向低成本、分散化和长期持有。",
+      "use_as": "学习路径线索",
+      "do_not_use_as": "具体产品推荐",
+      "verify_with": ["SRC-FINRA-002", "SRC-ICI-001", "SRC-BOGLE-001"]
+    },
+    {
+      "id": "trend_ai_theme",
+      "title": "AI 主题",
+      "signal": "热门叙事强",
+      "plain": "产业重要性、估值风险和产品波动是三件不同的事。",
+      "use_as": "主题风险练习",
+      "do_not_use_as": "买入理由",
+      "verify_with": ["SRC-MSTAR-001"]
+    },
+    {
+      "id": "trend_retail",
+      "title": "散户参与",
+      "signal": "社媒时代参与度上升",
+      "plain": "普通投资者的声音更大，也更容易被情绪带动。",
+      "use_as": "行为金融观察",
+      "do_not_use_as": "跟风依据",
+      "verify_with": ["SRC-MSTAR-001"]
+    },
+    {
+      "id": "trend_crypto_tokenization",
+      "title": "Crypto / Tokenization",
+      "signal": "X 上叙事活跃",
+      "plain": "适合练习识别产品结构、监管边界和风险提示。",
+      "use_as": "风险提示样本",
+      "do_not_use_as": "新手第一投资入口",
+      "verify_with": ["SRC-X-API-001"]
+    }
+  ],
+  "dissection_types": ["规则事实", "数据观察", "个人观点", "情绪叙事", "营销导流"]
+}

@@ -1,0 +1,91 @@
+<svg width="100%" viewBox="0 0 1280 720" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>风险分类与核查流程 v2</title>
+  <desc>风险分类加核查流程图：四层风险 taxonomy 与右侧证据闸门流程。</desc>
+  <defs>
+    <marker id="risk2-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
+      <path d="M2 1 L8 5 L2 9" fill="none" stroke="var(--p, currentColor)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <g font-family="var(--font-sans, sans-serif)" fill="var(--p, currentColor)" stroke-linecap="round" stroke-linejoin="round">
+    <text x="640" y="38" text-anchor="middle" font-size="20" font-weight="500">第六章 风险系统</text>
+    <text x="640" y="58" text-anchor="middle" font-size="13" fill="var(--t, currentColor)" letter-spacing="1">RISK IS NOT ONE NUMBER; IT IS A SET OF TESTABLE FAILURE MODES</text>
+    <line x1="56" y1="82" x2="1224" y2="82" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.22"/>
+
+    <g transform="translate(72 112)">
+      <text x="0" y="0" font-size="10" fill="var(--t, currentColor)" letter-spacing="3">LEFT: TAXONOMY</text>
+      <text x="838" y="0" font-size="10" fill="var(--t, currentColor)" letter-spacing="3">RIGHT: EVIDENCE GATE</text>
+
+      <g transform="translate(0 42)">
+        <rect x="0" y="0" width="760" height="88" fill="var(--p, currentColor)" opacity="0.04"/>
+        <line x1="0" y1="0" x2="760" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.55"/>
+        <text x="26" y="35" font-size="17" font-weight="500">市场 / 资产风险</text>
+        <text x="26" y="62" font-size="11" fill="var(--s, currentColor)">价格波动、利率、信用、流动性、相关性、集中暴露</text>
+        <text x="610" y="35" font-size="10" fill="var(--t, currentColor)">risk source</text>
+
+        <rect x="0" y="108" width="760" height="88" fill="var(--p, currentColor)" opacity="0.028"/>
+        <line x1="0" y1="108" x2="760" y2="108" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.55"/>
+        <text x="26" y="143" font-size="17" font-weight="500">产品 / 结构风险</text>
+        <text x="26" y="170" font-size="11" fill="var(--s, currentColor)">费用、杠杆、折溢价、跟踪误差、赎回限制、对手方</text>
+        <text x="610" y="143" font-size="10" fill="var(--t, currentColor)">wrapper risk</text>
+
+        <rect x="0" y="216" width="760" height="88" fill="var(--p, currentColor)" opacity="0.02"/>
+        <line x1="0" y1="216" x2="760" y2="216" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.55"/>
+        <text x="26" y="251" font-size="17" font-weight="500">决策 / 信息风险</text>
+        <text x="26" y="278" font-size="11" fill="var(--s, currentColor)">样本偏差、营销叙事、错误数据、过度自信、回测误读</text>
+        <text x="610" y="251" font-size="10" fill="var(--t, currentColor)">judgment risk</text>
+
+        <rect x="0" y="324" width="760" height="88" fill="var(--p, currentColor)" opacity="0.028"/>
+        <line x1="0" y1="324" x2="760" y2="324" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.55"/>
+        <text x="26" y="359" font-size="17" font-weight="500">规则 / 环境风险</text>
+        <text x="26" y="386" font-size="11" fill="var(--s, currentColor)">税务、账户限制、适当性、披露制度、交易所规则变化</text>
+        <text x="610" y="359" font-size="10" fill="var(--t, currentColor)">rule boundary</text>
+      </g>
+
+      <g transform="translate(838 36)">
+        <rect x="0" y="0" width="318" height="438" fill="var(--p, currentColor)" opacity="0.014"/>
+        <line x1="0" y1="0" x2="318" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.45"/>
+
+        <g transform="translate(34 30)">
+          <rect x="0" y="0" width="250" height="52" fill="var(--p, currentColor)" opacity="0.04"/>
+          <text x="22" y="32" font-size="14" font-weight="500">材料</text>
+          <text x="105" y="32" font-size="11" fill="var(--s, currentColor)">文件 / 新闻 / 社媒 / 数据</text>
+        </g>
+        <path d="M159,86 C159,106 159,112 159,128" fill="none" stroke="var(--p, currentColor)" stroke-width="0.55" opacity="0.55" marker-end="url(#risk2-arrow)"/>
+
+        <g transform="translate(34 132)">
+          <rect x="0" y="0" width="250" height="52" fill="var(--p, currentColor)" opacity="0.03"/>
+          <text x="22" y="32" font-size="14" font-weight="500">分类</text>
+          <text x="105" y="32" font-size="11" fill="var(--s, currentColor)">落到四层风险之一</text>
+        </g>
+        <path d="M159,188 C159,208 159,214 159,230" fill="none" stroke="var(--p, currentColor)" stroke-width="0.55" opacity="0.55" marker-end="url(#risk2-arrow)"/>
+
+        <g transform="translate(34 234)">
+          <rect x="0" y="0" width="250" height="52" fill="var(--p, currentColor)" opacity="0.03"/>
+          <text x="22" y="32" font-size="14" font-weight="500">证据</text>
+          <text x="105" y="32" font-size="11" fill="var(--s, currentColor)">披露 / 规则 / 数据源</text>
+        </g>
+        <path d="M159,290 C159,310 159,316 159,332" fill="none" stroke="var(--p, currentColor)" stroke-width="0.55" opacity="0.55" marker-end="url(#risk2-arrow)"/>
+
+        <g transform="translate(34 336)">
+          <rect x="0" y="0" width="250" height="52" fill="var(--p, currentColor)" opacity="0.03"/>
+          <text x="22" y="32" font-size="14" font-weight="500">约束</text>
+          <text x="105" y="32" font-size="11" fill="var(--s, currentColor)">谁对错误负责？</text>
+        </g>
+        <path d="M159,392 C159,412 159,418 159,434" fill="none" stroke="var(--p, currentColor)" stroke-width="0.55" opacity="0.55" marker-end="url(#risk2-arrow)"/>
+
+        <g transform="translate(34 438)">
+          <line x1="0" y1="0" x2="250" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.45"/>
+          <text x="0" y="34" font-size="15" font-weight="500">needs_review</text>
+          <text x="132" y="34" font-size="10" fill="var(--t, currentColor)">证据不足时不补结论</text>
+        </g>
+      </g>
+    </g>
+
+    <g transform="translate(70 638)">
+      <line x1="0" y1="0" x2="1140" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.18"/>
+      <text x="570" y="28" text-anchor="middle" font-size="13" font-weight="500">把“风险很大”改写成：哪一层风险、证据在哪里、约束有多强</text>
+      <text x="570" y="48" text-anchor="middle" font-size="9.5" fill="var(--t, currentColor)" letter-spacing="1">Sales misconduct is only one part of the risk system, not the whole chapter.</text>
+    </g>
+  </g>
+</svg>

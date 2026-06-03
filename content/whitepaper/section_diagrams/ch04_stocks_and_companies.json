@@ -1,0 +1,113 @@
+{
+  "chapterId": "ch04_stocks_and_companies",
+  "version": "v1",
+  "notes": "第四章小节级图表 spec。用于解释股票权益、公司经营、财务报表、披露文件和估值边界，不包含任何个股推荐、目标价或买卖时点。",
+  "diagrams": [
+    {
+      "id": "stock-equity-not-fixed-income",
+      "insertAfterHeading": "1. 股票是权益，不是固定收益凭证",
+      "type": "compare",
+      "label": "小节图解",
+      "title": "权益和固定收益不是一回事",
+      "question": "股票为什么不能按存款或债券来理解？",
+      "caption": "普通股是剩余权益，可能分享成长，也承担经营、治理、稀释和市场风险。",
+      "columns": [
+        {
+          "title": "普通股",
+          "subtitle": "权益",
+          "items": ["剩余权益", "分红不保证", "承担公司风险"]
+        },
+        {
+          "title": "债务/存款",
+          "subtitle": "约定给付",
+          "items": ["合同现金流", "优先级不同", "也要看信用和规则"]
+        }
+      ],
+      "footer": "股票的第一问题是股东拥有什么权利和风险。",
+      "mermaidSource": "flowchart LR\n  equity[普通股\\n剩余权益] --- fixed[债务/存款\\n约定给付]"
+    },
+    {
+      "id": "business-model-money-flow",
+      "insertAfterHeading": "2. 商业模式回答“钱从哪里来”",
+      "type": "flow",
+      "label": "小节图解",
+      "title": "一家公司怎样把收入变成现金",
+      "question": "读商业模式时，应该先追哪条线？",
+      "caption": "从客户、收费和成本一路追到利润、现金和脆弱点，避免只记一句公司很厉害。",
+      "steps": [
+        { "title": "客户", "detail": "谁付钱" },
+        { "title": "产品", "detail": "卖什么" },
+        { "title": "收费", "detail": "一次性、订阅、佣金或租金" },
+        { "title": "成本", "detail": "原料、人力、研发、营销等" },
+        { "title": "现金", "detail": "利润是否真正回款" },
+        { "title": "脆弱点", "detail": "集中、替代、监管或债务" }
+      ],
+      "mermaidSource": "flowchart LR\n  customer[客户] --> product[产品]\n  product --> pricing[收费]\n  pricing --> cost[成本]\n  cost --> cash[现金]\n  cash --> weak[脆弱点]"
+    },
+    {
+      "id": "three-statements-network",
+      "insertAfterHeading": "4. 三张财务报表回答不同问题",
+      "type": "network",
+      "label": "小节图解",
+      "title": "三张表互相校验",
+      "question": "为什么不能只看净利润？",
+      "caption": "利润、资产负债和现金流提供三种视角；读公司时要让它们互相对得上。",
+      "center": "公司经营",
+      "nodes": [
+        { "title": "利润表", "detail": "收入、成本、费用和利润" },
+        { "title": "资产负债表", "detail": "资产、负债和股东权益" },
+        { "title": "现金流量表", "detail": "经营、投资、融资现金" },
+        { "title": "应收/存货", "detail": "利润质量线索" },
+        { "title": "债务/商誉", "detail": "资产质量线索" },
+        { "title": "资本开支", "detail": "增长消耗线索" }
+      ],
+      "callout": "利润增长如果没有现金和资产质量支持，需要继续查原因。",
+      "mermaidSource": "flowchart TB\n  company[公司经营] --> income[利润表]\n  company --> balance[资产负债表]\n  company --> cashflow[现金流量表]\n  income --> quality[利润质量]\n  balance --> assets[资产质量]\n  cashflow --> capex[资本开支]"
+    },
+    {
+      "id": "disclosure-document-timeline",
+      "insertAfterHeading": "5. 年报 / 10-K / 10-Q / 8-K / A 股公告各自解决不同问题",
+      "type": "timeline",
+      "label": "小节图解",
+      "title": "披露文件有不同时间颗粒度",
+      "question": "为什么只看年报还不够？",
+      "caption": "年报给全貌，季报给更新，重大事件和临时公告提醒年报后的变化。",
+      "steps": [
+        { "title": "年报 / 10-K", "detail": "年度业务、风险、财务和治理" },
+        { "title": "季报 / 10-Q", "detail": "季度变化和趋势更新" },
+        { "title": "8-K / 重大事件", "detail": "并购、减值、债务、审计师变化等" },
+        { "title": "A 股临时公告", "detail": "重大事项、问询回复和风险提示" },
+        { "title": "后续复查", "detail": "确认旧结论是否过期" }
+      ],
+      "mermaidSource": "timeline\n  title 披露文件阅读顺序\n  年报/10-K : 全貌\n  季报/10-Q : 更新\n  8-K/重大事件 : 事件\n  A股临时公告 : 规则内披露\n  后续复查 : 更新判断"
+    },
+    {
+      "id": "price-valuation-assumption-compare",
+      "insertAfterHeading": "8. 估值与价格不是同义词",
+      "type": "compare",
+      "label": "小节图解",
+      "title": "价格是报价，估值是假设框架",
+      "question": "为什么价格低不能自动叫便宜？",
+      "caption": "价格只是市场结果；估值要把现金流、风险、增长和资本结构等假设写清楚。",
+      "columns": [
+        {
+          "title": "价格",
+          "subtitle": "市场报价",
+          "items": ["某一刻形成", "受情绪和流动性影响", "下跌不等于低风险"]
+        },
+        {
+          "title": "估值",
+          "subtitle": "解释框架",
+          "items": ["依赖现金流和风险假设", "要看行业和周期", "输出不是买卖指令"]
+        },
+        {
+          "title": "学习输出",
+          "subtitle": "可复查",
+          "items": ["写出关键假设", "标记未确认事项", "不写目标价结论"]
+        }
+      ],
+      "footer": "本章只建立边界，不给任何公司算目标价。",
+      "mermaidSource": "flowchart LR\n  price[价格\\n市场报价] --> assumptions[估值假设]\n  assumptions --> output[学习输出\\n可复查]\n  output -.-> noTrade[不生成买卖指令]"
+    }
+  ]
+}

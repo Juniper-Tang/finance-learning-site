@@ -1,0 +1,108 @@
+<svg width="100%" viewBox="0 0 1280 720" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>白皮书导航系统</title>
+  <desc>目录首页、章节页、Reference Shelf 和附录之间的跳转关系。黑白灰透明度体系，参考轴测层级视觉格式。</desc>
+  <defs>
+    <marker id="arrow-nav" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
+      <path d="M2 1 L8 5 L2 9" fill="none" stroke="var(--p, currentColor)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <g font-family="var(--font-sans, sans-serif)" fill="var(--p, currentColor)" stroke-linecap="round" stroke-linejoin="round">
+    <text x="640" y="38" text-anchor="middle" font-size="20" font-weight="500">白皮书导航系统</text>
+    <text x="640" y="58" text-anchor="middle" font-size="13" fill="var(--t, currentColor)" letter-spacing="1">WHITEPAPER TOC · CHAPTER ROUTES · REFERENCE SHELF</text>
+
+    <line x1="54" y1="82" x2="1226" y2="82" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.22"/>
+    <text x="56" y="68" font-size="9.5" fill="var(--t, currentColor)" letter-spacing="3">HOME IS AN INDEX, NOT A TEXT WALL</text>
+    <text x="1224" y="68" text-anchor="end" font-size="9.5" fill="var(--t, currentColor)" letter-spacing="1">N° TOC · 2026</text>
+
+    <g transform="translate(90 150)">
+      <polygon points="0,250 220,250 265,175 45,175" fill="var(--p, currentColor)" opacity="0.035" stroke="var(--p, currentColor)" stroke-width="0.5"/>
+      <polygon points="45,175 265,175 310,100 90,100" fill="var(--p, currentColor)" opacity="0.028" stroke="var(--p, currentColor)" stroke-width="0.5"/>
+      <polygon points="90,100 310,100 355,25 135,25" fill="var(--p, currentColor)" opacity="0.022" stroke="var(--p, currentColor)" stroke-width="0.5"/>
+      <line x1="-16" y1="268" x2="365" y2="20" stroke="var(--p, currentColor)" stroke-width="0.3" stroke-dasharray="2 6" opacity="0.16"/>
+      <line x1="42" y1="290" x2="423" y2="42" stroke="var(--p, currentColor)" stroke-width="0.3" stroke-dasharray="2 6" opacity="0.12"/>
+
+      <text x="112" y="125" text-anchor="middle" font-size="22" font-weight="500">Home / TOC</text>
+      <text x="112" y="145" text-anchor="middle" font-size="10" fill="var(--t, currentColor)" letter-spacing="2">目录 · 全景 · 跳转</text>
+      <circle cx="112" cy="176" r="4" fill="var(--p, currentColor)"/>
+      <line x1="112" y1="176" x2="112" y2="228" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.36" marker-end="url(#arrow-nav)"/>
+      <text x="112" y="248" text-anchor="middle" font-size="11" fill="var(--s, currentColor)">首屏只承担入口任务</text>
+    </g>
+
+    <g transform="translate(430 118)">
+      <line x1="0" y1="38" x2="0" y2="486" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.18"/>
+      <text x="-4" y="24" text-anchor="end" font-size="10" fill="var(--t, currentColor)" letter-spacing="3">CHAPTER ROUTES</text>
+
+      <g font-size="12">
+        <circle cx="0" cy="60" r="3" fill="var(--p, currentColor)"/>
+        <text x="20" y="64" font-size="17" font-weight="500">导读</text>
+        <text x="120" y="64" fill="var(--s, currentColor)">怎么读这个网站</text>
+
+        <circle cx="0" cy="104" r="2.5" fill="var(--s, currentColor)"/>
+        <text x="20" y="108" font-size="13">第一章 市场机制</text>
+        <text x="160" y="108" fill="var(--t, currentColor)">角色 · 订单 · 清算</text>
+
+        <circle cx="0" cy="148" r="2.5" fill="var(--s, currentColor)"/>
+        <text x="20" y="152" font-size="13">第二章 资产类别</text>
+        <text x="160" y="152" fill="var(--t, currentColor)">资产 vs 产品包装</text>
+
+        <circle cx="0" cy="192" r="3" fill="var(--p, currentColor)" opacity="0.75"/>
+        <text x="20" y="196" font-size="15" font-weight="500">第三章 基金 / ETF / 指数产品</text>
+        <text x="250" y="196" fill="var(--t, currentColor)">文件 · 价格 · 摩擦</text>
+
+        <circle cx="0" cy="236" r="2.5" fill="var(--s, currentColor)"/>
+        <text x="20" y="240" font-size="13">第四章 股票与公司</text>
+        <text x="160" y="240" fill="var(--t, currentColor)">公司 · 财报 · 披露</text>
+
+        <circle cx="0" cy="280" r="2.5" fill="var(--s, currentColor)"/>
+        <text x="20" y="284" font-size="13">第五章 投资组合与策略框架</text>
+        <text x="245" y="284" fill="var(--t, currentColor)">组合语言，不是仓位建议</text>
+
+        <circle cx="0" cy="324" r="2.5" fill="var(--s, currentColor)"/>
+        <text x="20" y="328" font-size="13">第六章 风险系统</text>
+        <text x="160" y="328" fill="var(--t, currentColor)">风险来源和传导</text>
+
+        <circle cx="0" cy="368" r="2.5" fill="var(--s, currentColor)"/>
+        <text x="20" y="372" font-size="13">第七章 数据与工具</text>
+        <text x="160" y="372" fill="var(--t, currentColor)">口径 · 回测 · 限制</text>
+
+        <circle cx="0" cy="412" r="3" fill="var(--p, currentColor)" opacity="0.75"/>
+        <text x="20" y="416" font-size="15" font-weight="500">第八章 社媒观点拆解</text>
+        <text x="205" y="416" fill="var(--t, currentColor)">热度不等于证据</text>
+
+        <circle cx="0" cy="456" r="2.5" fill="var(--s, currentColor)"/>
+        <text x="20" y="460" font-size="13">第九章 地区规则</text>
+        <text x="160" y="460" fill="var(--t, currentColor)">美国 · 中国内地 · 香港 · 欧英</text>
+
+        <circle cx="0" cy="500" r="2.5" fill="var(--s, currentColor)"/>
+        <text x="20" y="504" font-size="13">第十章 Reference Shelf</text>
+        <text x="205" y="504" fill="var(--t, currentColor)">证据货架</text>
+      </g>
+    </g>
+
+    <g transform="translate(940 145)">
+      <line x1="0" y1="0" x2="0" y2="390" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.18"/>
+      <text x="0" y="-18" text-anchor="middle" font-size="10" fill="var(--t, currentColor)" letter-spacing="3">SIDE SYSTEMS</text>
+
+      <g transform="translate(0 35)">
+        <polygon points="-90,60 90,60 120,10 -60,10" fill="var(--p, currentColor)" opacity="0.026" stroke="var(--p, currentColor)" stroke-width="0.5"/>
+        <text x="15" y="35" text-anchor="middle" font-size="17" font-weight="500">Reference Shelf</text>
+        <text x="15" y="53" text-anchor="middle" font-size="10" fill="var(--t, currentColor)" letter-spacing="1.5">官方投教 · 披露 · 数据源</text>
+      </g>
+
+      <g transform="translate(0 170)">
+        <polygon points="-80,70 80,70 110,20 -50,20" fill="var(--p, currentColor)" opacity="0.02" stroke="var(--p, currentColor)" stroke-width="0.5"/>
+        <text x="15" y="45" text-anchor="middle" font-size="17" font-weight="500">Appendix</text>
+        <text x="15" y="63" text-anchor="middle" font-size="10" fill="var(--t, currentColor)" letter-spacing="1.5">术语 · 模板 · SVG 清单</text>
+      </g>
+
+      <path d="M-420,172 C-292,160 -120,132 -4,104" fill="none" stroke="var(--p, currentColor)" stroke-width="0.4" stroke-dasharray="3 5" opacity="0.28" marker-end="url(#arrow-nav)"/>
+      <path d="M-420,348 C-270,352 -112,318 -2,284" fill="none" stroke="var(--p, currentColor)" stroke-width="0.4" stroke-dasharray="3 5" opacity="0.22" marker-end="url(#arrow-nav)"/>
+    </g>
+
+    <line x1="60" y1="632" x2="1220" y2="632" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.18"/>
+    <text x="640" y="655" text-anchor="middle" font-size="13" font-weight="500">首页只做导航：读者点击目录进入章节，章节再连接来源、练习和附录</text>
+    <text x="640" y="674" text-anchor="middle" font-size="10" fill="var(--t, currentColor)" letter-spacing="1">DO NOT STACK THE WHITEPAPER BODY ON THE LANDING SCREEN</text>
+  </g>
+</svg>
+

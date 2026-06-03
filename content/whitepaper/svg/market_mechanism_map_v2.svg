@@ -1,0 +1,95 @@
+<svg width="100%" viewBox="0 0 1280 720" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>市场交易阶段流程图 v2</title>
+  <desc>一笔证券交易从发行认知、下单执行、清算结算到披露监管的阶段流程。</desc>
+  <defs>
+    <marker id="market2-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
+      <path d="M2 1 L8 5 L2 9" fill="none" stroke="var(--p, currentColor)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <g font-family="var(--font-sans, sans-serif)" fill="var(--p, currentColor)" stroke-linecap="round" stroke-linejoin="round">
+    <text x="640" y="38" text-anchor="middle" font-size="20" font-weight="500">第一章 市场机制</text>
+    <text x="640" y="58" text-anchor="middle" font-size="13" fill="var(--t, currentColor)" letter-spacing="1">A TRADE IS A SEQUENCE OF EVENTS, NOT ONE BUTTON</text>
+    <line x1="56" y1="82" x2="1224" y2="82" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.22"/>
+
+    <g transform="translate(70 122)">
+      <text x="0" y="0" font-size="10" fill="var(--t, currentColor)" letter-spacing="3">CORE DISTINCTION</text>
+      <line x1="0" y1="24" x2="1140" y2="24" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.16"/>
+      <text x="0" y="58" font-size="17" font-weight="500">下单</text>
+      <text x="50" y="58" font-size="13" fill="var(--s, currentColor)">只是发出意图</text>
+      <text x="310" y="58" font-size="17" font-weight="500">成交</text>
+      <text x="360" y="58" font-size="13" fill="var(--s, currentColor)">才是执行结果</text>
+      <text x="620" y="58" font-size="17" font-weight="500">结算</text>
+      <text x="670" y="58" font-size="13" fill="var(--s, currentColor)">才是最终交割</text>
+      <text x="930" y="58" font-size="17" font-weight="500">披露</text>
+      <text x="980" y="58" font-size="13" fill="var(--s, currentColor)">决定信息边界</text>
+    </g>
+
+    <g transform="translate(70 230)">
+      <g>
+        <rect x="0" y="0" width="265" height="275" fill="var(--p, currentColor)" opacity="0.018"/>
+        <line x1="0" y1="0" x2="265" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.44"/>
+        <text x="20" y="35" font-size="16" font-weight="500">1. 发行与文件</text>
+        <text x="20" y="56" font-size="10" fill="var(--t, currentColor)" letter-spacing="1.2">ISSUANCE AND DOCUMENTS</text>
+        <text x="20" y="102" font-size="12">角色：发行人、承销、基金管理人</text>
+        <text x="20" y="132" font-size="12">文件：招股书、募集说明书、合同</text>
+        <text x="20" y="162" font-size="12">读者看到：产品名称和销售材料</text>
+        <line x1="20" y1="196" x2="210" y2="196" stroke="var(--p, currentColor)" stroke-width="0.35" opacity="0.25"/>
+        <text x="20" y="226" font-size="10" fill="var(--t, currentColor)">核验：正式披露文件</text>
+      </g>
+
+      <g transform="translate(292 0)">
+        <rect x="0" y="0" width="265" height="275" fill="var(--p, currentColor)" opacity="0.026"/>
+        <line x1="0" y1="0" x2="265" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.44"/>
+        <text x="20" y="35" font-size="16" font-weight="500">2. 下单与执行</text>
+        <text x="20" y="56" font-size="10" fill="var(--t, currentColor)" letter-spacing="1.2">ORDER AND EXECUTION</text>
+        <text x="20" y="102" font-size="12">角色：投资者、券商、交易所</text>
+        <text x="20" y="132" font-size="12">机制：订单路由、订单簿、做市</text>
+        <text x="20" y="162" font-size="12">读者看到：报价、盘口、成交回报</text>
+        <line x1="20" y1="196" x2="210" y2="196" stroke="var(--p, currentColor)" stroke-width="0.35" opacity="0.25"/>
+        <text x="20" y="226" font-size="10" fill="var(--t, currentColor)">核验：交易规则、券商执行政策</text>
+      </g>
+
+      <g transform="translate(584 0)">
+        <rect x="0" y="0" width="265" height="275" fill="var(--p, currentColor)" opacity="0.018"/>
+        <line x1="0" y1="0" x2="265" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.44"/>
+        <text x="20" y="35" font-size="16" font-weight="500">3. 清算与结算</text>
+        <text x="20" y="56" font-size="10" fill="var(--t, currentColor)" letter-spacing="1.2">CLEARING AND SETTLEMENT</text>
+        <text x="20" y="102" font-size="12">角色：清算机构、结算系统、托管</text>
+        <text x="20" y="132" font-size="12">机制：确认义务、证券资金交割</text>
+        <text x="20" y="162" font-size="12">读者看到：持仓、资金、对账单</text>
+        <line x1="20" y1="196" x2="210" y2="196" stroke="var(--p, currentColor)" stroke-width="0.35" opacity="0.25"/>
+        <text x="20" y="226" font-size="10" fill="var(--t, currentColor)">核验：结算周期、本地规则</text>
+      </g>
+
+      <g transform="translate(876 0)">
+        <rect x="0" y="0" width="265" height="275" fill="var(--p, currentColor)" opacity="0.026"/>
+        <line x1="0" y1="0" x2="265" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.44"/>
+        <text x="20" y="35" font-size="16" font-weight="500">4. 披露与监管</text>
+        <text x="20" y="56" font-size="10" fill="var(--t, currentColor)" letter-spacing="1.2">DISCLOSURE AND OVERSIGHT</text>
+        <text x="20" y="102" font-size="12">角色：监管、交易所、发行人</text>
+        <text x="20" y="132" font-size="12">机制：公告、风险揭示、利益冲突</text>
+        <text x="20" y="162" font-size="12">读者看到：规则、公告、费用表</text>
+        <line x1="20" y1="196" x2="210" y2="196" stroke="var(--p, currentColor)" stroke-width="0.35" opacity="0.25"/>
+        <text x="20" y="226" font-size="10" fill="var(--t, currentColor)">核验：官方规则和披露入口</text>
+      </g>
+
+      <path d="M265,138 C276,138 282,138 292,138" fill="none" stroke="var(--p, currentColor)" stroke-width="0.6" opacity="0.55" marker-end="url(#market2-arrow)"/>
+      <path d="M557,138 C568,138 574,138 584,138" fill="none" stroke="var(--p, currentColor)" stroke-width="0.6" opacity="0.55" marker-end="url(#market2-arrow)"/>
+      <path d="M849,138 C860,138 866,138 876,138" fill="none" stroke="var(--p, currentColor)" stroke-width="0.6" opacity="0.55" marker-end="url(#market2-arrow)"/>
+    </g>
+
+    <g transform="translate(70 548)">
+      <line x1="0" y1="0" x2="1140" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.18"/>
+      <text x="0" y="32" font-size="13" font-weight="500">成本不是一项</text>
+      <text x="128" y="32" font-size="12" fill="var(--s, currentColor)">佣金</text>
+      <text x="220" y="32" font-size="12" fill="var(--s, currentColor)">平台费</text>
+      <text x="328" y="32" font-size="12" fill="var(--s, currentColor)">税费</text>
+      <text x="420" y="32" font-size="12" fill="var(--s, currentColor)">买卖价差</text>
+      <text x="548" y="32" font-size="12" fill="var(--s, currentColor)">滑点</text>
+      <text x="640" y="32" font-size="12" fill="var(--s, currentColor)">换汇</text>
+      <text x="732" y="32" font-size="12" fill="var(--s, currentColor)">融资利息</text>
+      <text x="0" y="62" font-size="10" fill="var(--t, currentColor)" letter-spacing="1">This diagram teaches market plumbing. It does not tell the reader which order or product to use.</text>
+    </g>
+  </g>
+</svg>

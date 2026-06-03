@@ -1,0 +1,101 @@
+{
+  "chapterId": "ch10_reference_shelf",
+  "version": "v1",
+  "notes": "第十章小节级图表 spec。用于组织来源阅读路径，不作为链接推荐榜或产品推荐。",
+  "diagrams": [
+    {
+      "id": "source-question-network",
+      "insertAfterHeading": "1. 来源不是越多越好，而是层级要对",
+      "type": "network",
+      "label": "小节图解",
+      "title": "先问问题，再找架子",
+      "question": "不同问题应该回到哪类来源？",
+      "caption": "来源强弱要跟问题匹配。",
+      "center": "问题",
+      "nodes": [
+        { "title": "概念", "detail": "投教/书籍" },
+        { "title": "规则", "detail": "监管/交易所" },
+        { "title": "产品", "detail": "法定文件" },
+        { "title": "公司", "detail": "披露/公告" },
+        { "title": "数据", "detail": "官方/统计" },
+        { "title": "社媒", "detail": "训练拆解" },
+        { "title": "工具", "detail": "文档/示例" }
+      ],
+      "callout": "链接越多不等于证据越强，先匹配问题类型。"
+    },
+    {
+      "id": "three-labels-grid",
+      "insertAfterHeading": "2. 三个标签分开打分",
+      "type": "icon-grid",
+      "label": "小节图解",
+      "title": "不要只写“权威”",
+      "question": "一个来源要拆成哪三个分数？",
+      "caption": "主体、主张、约束要分开看。",
+      "items": [
+        { "title": "来源主体", "detail": "谁在说" },
+        { "title": "具体主张", "detail": "证明什么" },
+        { "title": "约束强度", "detail": "错了代价" }
+      ],
+      "callout": "可靠主体也可能只支持一个很窄的结论。"
+    },
+    {
+      "id": "source-fit-axis",
+      "insertAfterHeading": "3. 同一个来源可以在一个问题上强，在另一个问题上弱",
+      "type": "axis",
+      "label": "小节图解",
+      "title": "强来源也要问：强在哪",
+      "question": "为什么同一来源不能通吃所有问题？",
+      "caption": "约束强，不等于问题匹配。",
+      "axes": {
+        "xLeft": "问题不匹配",
+        "xRight": "问题匹配",
+        "yTop": "约束强",
+        "yBottom": "约束弱"
+      },
+      "points": [
+        { "label": "监管查规则", "x": 82, "y": 22, "tone": "focus" },
+        { "label": "产品文件查费用", "x": 76, "y": 32, "tone": "focus" },
+        { "label": "交易所查机制", "x": 70, "y": 28, "tone": "focus" },
+        { "label": "书籍建框架", "x": 58, "y": 56, "tone": "muted" },
+        { "label": "社区看误区", "x": 56, "y": 72, "tone": "muted" },
+        { "label": "社媒当事实", "x": 20, "y": 84, "tone": "muted" }
+      ],
+      "callout": "图中位置是阅读关系，不是来源排名。"
+    },
+    {
+      "id": "reference-shelf-reading-cycle",
+      "insertAfterHeading": "4. Reference Shelf 要服务阅读路径",
+      "type": "cycle",
+      "label": "小节图解",
+      "title": "资料架要跟着问题更新",
+      "question": "Reference Shelf 怎样避免变成链接堆？",
+      "caption": "每次阅读都留下用途和边界。",
+      "center": "阅读路径",
+      "steps": [
+        { "title": "提出问题", "detail": "先定用途" },
+        { "title": "选来源类", "detail": "找对应层" },
+        { "title": "读可证明", "detail": "只取支持部分" },
+        { "title": "写不能做", "detail": "标边界" },
+        { "title": "更新资料架", "detail": "记录日期" }
+      ],
+      "callout": "少而准的来源，比长链接墙更适合学习。"
+    },
+    {
+      "id": "reference-question-flow",
+      "insertAfterHeading": "判断流程",
+      "type": "flow",
+      "label": "小节图解",
+      "title": "问题驱动的来源选择",
+      "question": "拿到一个问题后怎样选来源？",
+      "caption": "先判断问题类型，再看来源能证明到哪一步。",
+      "steps": [
+        { "title": "问题分类", "detail": "概念/规则/产品" },
+        { "title": "来源匹配", "detail": "选对应层级" },
+        { "title": "证明边界", "detail": "只写能支持" },
+        { "title": "实时检查", "detail": "规则和地区" },
+        { "title": "冲动拦截", "detail": "不转成操作" },
+        { "title": "记录更新", "detail": "日期和用途" }
+      ]
+    }
+  ]
+}

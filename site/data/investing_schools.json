@@ -1,0 +1,11 @@
+{
+  "schools": [
+    {"id": "personal_finance", "title": "个人财务派", "question": "我有没有持续投资的现金流？", "risk": "忽略市场知识，但这是必要地基。"},
+    {"id": "behavior", "title": "行为金融派", "question": "我会在恐惧和贪婪中做什么？", "risk": "只懂心理，不等于懂产品。"},
+    {"id": "index", "title": "指数投资派", "question": "我能否接受低成本、分散、长期持有？", "risk": "指数也会亏，不是无风险。"},
+    {"id": "allocation", "title": "资产配置派", "question": "不同资产在我的计划里负责什么？", "risk": "配置不是收益保证。"},
+    {"id": "value", "title": "价值投资派", "question": "价格和价值差在哪里？", "risk": "新手容易过早自信。"},
+    {"id": "theme", "title": "成长/主题派", "question": "产业趋势是否已经反映在价格里？", "risk": "好主题也可能高估值。"},
+    {"id": "quant", "title": "量化/系统派", "question": "策略是否样本外仍有效？", "risk": "回测幻觉、过拟合、交易成本。"}
+  ]
+}

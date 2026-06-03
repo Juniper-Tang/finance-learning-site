@@ -1,0 +1,129 @@
+{
+  "chapterId": "ch01_market_mechanism",
+  "version": "v1",
+  "notes": "第一章小节级图表样张。用于验证 diagram spec -> 网站统一渲染的流程，不作为交易建议。",
+  "diagrams": [
+    {
+      "id": "primary-secondary-market",
+      "insertAfterHeading": "1. 一级市场和二级市场",
+      "type": "compare",
+      "label": "小节图解",
+      "title": "同一个资产，先发行，再转手",
+      "question": "一级市场和二级市场到底在解决两个什么问题？",
+      "caption": "先看资金和证券第一次如何进入市场，再看已发行证券如何在投资者之间转手。",
+      "columns": [
+        {
+          "title": "一级市场",
+          "subtitle": "融资 / 发行",
+          "items": ["发行人或基金机制", "新证券或份额进入投资者手中", "核心文件先于价格判断"]
+        },
+        {
+          "title": "二级市场",
+          "subtitle": "转让 / 定价",
+          "items": ["投资者之间买卖已发行证券", "价格由订单、流动性和信息共同形成", "能交易不等于适合交易"]
+        }
+      ],
+      "footer": "区别不是高低级，而是功能不同。",
+      "mermaidSource": "flowchart LR\n  issuer[发行人/基金机制] --> primary[一级市场]\n  primary --> investorA[投资者]\n  investorA --> secondary[二级市场]\n  secondary --> investorB[其他投资者]"
+    },
+    {
+      "id": "order-routing-flow",
+      "insertAfterHeading": "2. 交易所、券商和订单路由",
+      "type": "flow",
+      "label": "小节图解",
+      "title": "买入按钮背后不是一步",
+      "question": "从输入订单到看到成交，中间经过哪些节点？",
+      "caption": "把下单、成交、清算和结算拆开，避免把账户页面上的一个按钮误读成完整交易机制。",
+      "steps": [
+        { "title": "投资者", "detail": "输入订单" },
+        { "title": "券商", "detail": "检查账户、权限、资金和订单参数" },
+        { "title": "路由", "detail": "按规则和执行政策送出" },
+        { "title": "市场", "detail": "交易所、做市商或其他执行渠道" },
+        { "title": "回报", "detail": "成交信息返回账户" },
+        { "title": "交易后", "detail": "进入清算和结算" }
+      ],
+      "mermaidSource": "flowchart LR\n  investor[投资者下单] --> broker[券商检查]\n  broker --> route[订单路由]\n  route --> venue[交易场所/做市商]\n  venue --> fill[成交回报]\n  fill --> post[清算与结算]"
+    },
+    {
+      "id": "bid-ask-spread-axis",
+      "insertAfterHeading": "3. 做市商、订单簿和买卖价差",
+      "type": "axis",
+      "label": "小节图解",
+      "title": "价差是买方和卖方之间的缝",
+      "question": "为什么零佣金不等于零交易成本？",
+      "caption": "bid 和 ask 之间的距离越大，立即来回买卖的隐性损耗越明显。",
+      "axes": {
+        "xLeft": "价格低",
+        "xRight": "价格高",
+        "yTop": "立即成交更确定",
+        "yBottom": "成交更依赖等待"
+      },
+      "points": [
+        { "label": "Bid 买方最高报价", "x": 30, "y": 58, "tone": "muted" },
+        { "label": "Spread 价差", "x": 50, "y": 46, "tone": "focus" },
+        { "label": "Ask 卖方最低报价", "x": 70, "y": 58, "tone": "muted" }
+      ],
+      "callout": "看交易成本时，不只看佣金，也要看价差、深度和滑点。",
+      "mermaidSource": "quadrantChart\n  x-axis 价格低 --> 价格高\n  y-axis 等待成交 --> 立即成交\n  quadrant-1 卖方报价\n  quadrant-2 成本缝隙\n  Bid: [0.30, 0.42]\n  Ask: [0.70, 0.42]\n  Spread: [0.50, 0.54]"
+    },
+    {
+      "id": "order-type-tradeoff",
+      "insertAfterHeading": "4. 市价单、限价单和成交不确定性",
+      "type": "axis",
+      "label": "小节图解",
+      "title": "订单类型是在换取不同确定性",
+      "question": "市价单和限价单不是谁更高级，而是谁优先什么。",
+      "caption": "市价单偏向成交确定性，限价单偏向价格边界；两者都不是收益判断工具。",
+      "axes": {
+        "xLeft": "价格边界弱",
+        "xRight": "价格边界强",
+        "yTop": "成交确定性高",
+        "yBottom": "成交确定性低"
+      },
+      "points": [
+        { "label": "市价单", "x": 26, "y": 22, "tone": "focus" },
+        { "label": "限价单", "x": 76, "y": 56, "tone": "focus" },
+        { "label": "条件/止价类", "x": 58, "y": 42, "tone": "muted" }
+      ],
+      "callout": "本章只解释机制，不替读者选择具体订单类型。",
+      "mermaidSource": "quadrantChart\n  x-axis 价格边界弱 --> 价格边界强\n  y-axis 成交确定性低 --> 成交确定性高\n  市价单: [0.26, 0.78]\n  限价单: [0.76, 0.44]\n  条件订单: [0.58, 0.58]"
+    },
+    {
+      "id": "post-trade-timeline",
+      "insertAfterHeading": "6. 清算、结算和托管",
+      "type": "timeline",
+      "label": "小节图解",
+      "title": "成交后，交易还没有结束",
+      "question": "为什么成交记录和资产最终交割不是同一件事？",
+      "caption": "把成交、清算、结算、托管和对账拆成时间顺序，才能理解资金与证券什么时候真正可用。",
+      "steps": [
+        { "title": "成交确认", "detail": "市场确认买卖双方成交" },
+        { "title": "清算", "detail": "计算双方应收应付证券与资金" },
+        { "title": "结算", "detail": "证券和资金完成交割" },
+        { "title": "托管/账户", "detail": "持仓、资金和权益记录更新" },
+        { "title": "对账", "detail": "费用、日期和权益口径可复查" }
+      ],
+      "mermaidSource": "timeline\n  title 成交后的交易路径\n  成交确认 : 市场确认交易\n  清算 : 计算义务\n  结算 : 资金与证券交割\n  托管账户 : 更新记录\n  对账 : 复查费用和权益"
+    },
+    {
+      "id": "disclosure-verification-network",
+      "insertAfterHeading": "8. 信息披露、监管和利益冲突",
+      "type": "network",
+      "label": "小节图解",
+      "title": "披露不是附录，是核验入口",
+      "question": "看到一个市场信息时，应该回到哪些正式材料核验？",
+      "caption": "把不同文件放到同一个核验网里，读者可以按问题类型回到正确来源，而不是只看转述。",
+      "center": "读者判断",
+      "nodes": [
+        { "title": "发行人披露", "detail": "业务、财务、公告、风险因素" },
+        { "title": "基金/ETF 文件", "detail": "目标、费用、持仓、风险、申赎机制" },
+        { "title": "券商费用表", "detail": "显性成本、账户费、换汇或融资费用" },
+        { "title": "订单执行政策", "detail": "路由、执行质量和利益冲突" },
+        { "title": "交易所规则", "detail": "交易制度、停牌、异常波动" },
+        { "title": "监管/投教警示", "detail": "风险边界和投资者保护提醒" }
+      ],
+      "callout": "披露的作用是让风险、费用和利益冲突可见，不是让收益确定。",
+      "mermaidSource": "flowchart TB\n  disclosure[发行人披露] --> reader[读者判断]\n  fund[基金/ETF文件] --> reader\n  fee[券商费用表] --> reader\n  execution[订单执行政策] --> reader\n  exchange[交易所规则] --> reader\n  regulator[监管/投教警示] --> reader"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+<svg width="100%" viewBox="0 0 1280 720" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>资产类别分层矩阵 v2</title>
+  <desc>分层矩阵图：从底层经济暴露向上拆解法律形式、产品包装、交易渠道和披露材料。</desc>
+  <defs>
+    <marker id="asset2-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
+      <path d="M2 1 L8 5 L2 9" fill="none" stroke="var(--p, currentColor)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <g font-family="var(--font-sans, sans-serif)" fill="var(--p, currentColor)" stroke-linecap="round" stroke-linejoin="round">
+    <text x="640" y="38" text-anchor="middle" font-size="20" font-weight="500">第二章 资产类别</text>
+    <text x="640" y="58" text-anchor="middle" font-size="13" fill="var(--t, currentColor)" letter-spacing="1">ASSET CLASS IS THE UNDERLYING EXPOSURE, NOT THE PRODUCT NAME</text>
+    <line x1="56" y1="82" x2="1224" y2="82" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.22"/>
+
+    <g transform="translate(72 112)">
+      <text x="0" y="0" font-size="10" fill="var(--t, currentColor)" letter-spacing="3">READ FROM BOTTOM TO TOP</text>
+
+      <g transform="translate(0 46)">
+        <line x1="74" y1="384" x2="74" y2="33" stroke="var(--p, currentColor)" stroke-width="0.75" opacity="0.72" marker-end="url(#asset2-arrow)"/>
+        <text x="26" y="405" font-size="11" fill="var(--s, currentColor)">先问底层</text>
+        <text x="26" y="20" font-size="11" fill="var(--s, currentColor)">再读文件</text>
+
+        <g transform="translate(170 0)">
+          <text x="14" y="20" font-size="10" fill="var(--t, currentColor)" letter-spacing="2">COLUMNS ARE EXPOSURES</text>
+          <text x="110" y="50" text-anchor="middle" font-size="13" font-weight="500">现金</text>
+          <text x="240" y="50" text-anchor="middle" font-size="13" font-weight="500">债务</text>
+          <text x="370" y="50" text-anchor="middle" font-size="13" font-weight="500">权益</text>
+          <text x="500" y="50" text-anchor="middle" font-size="13" font-weight="500">房地产</text>
+          <text x="630" y="50" text-anchor="middle" font-size="13" font-weight="500">商品</text>
+          <text x="760" y="50" text-anchor="middle" font-size="13" font-weight="500">合约</text>
+          <text x="890" y="50" text-anchor="middle" font-size="13" font-weight="500">数字资产</text>
+
+          <g opacity="0.32" stroke="var(--p, currentColor)" stroke-width="0.35">
+            <line x1="45" y1="63" x2="955" y2="63"/>
+            <line x1="45" y1="137" x2="955" y2="137"/>
+            <line x1="45" y1="211" x2="955" y2="211"/>
+            <line x1="45" y1="285" x2="955" y2="285"/>
+            <line x1="45" y1="359" x2="955" y2="359"/>
+            <line x1="45" y1="433" x2="955" y2="433"/>
+            <line x1="175" y1="63" x2="175" y2="433"/>
+            <line x1="305" y1="63" x2="305" y2="433"/>
+            <line x1="435" y1="63" x2="435" y2="433"/>
+            <line x1="565" y1="63" x2="565" y2="433"/>
+            <line x1="695" y1="63" x2="695" y2="433"/>
+            <line x1="825" y1="63" x2="825" y2="433"/>
+          </g>
+
+          <g transform="translate(0 63)">
+            <rect x="45" y="0" width="910" height="74" fill="var(--p, currentColor)" opacity="0.018"/>
+            <text x="-18" y="28" font-size="15" font-weight="500">披露材料</text>
+            <text x="-18" y="50" font-size="9.5" fill="var(--t, currentColor)">documents</text>
+            <text x="110" y="44" text-anchor="middle" font-size="11" fill="var(--s, currentColor)">条款</text>
+            <text x="240" y="44" text-anchor="middle" font-size="11" fill="var(--s, currentColor)">信用文件</text>
+            <text x="370" y="44" text-anchor="middle" font-size="11" fill="var(--s, currentColor)">年报公告</text>
+            <text x="500" y="44" text-anchor="middle" font-size="11" fill="var(--s, currentColor)">租约报表</text>
+            <text x="630" y="44" text-anchor="middle" font-size="11" fill="var(--s, currentColor)">库存口径</text>
+            <text x="760" y="44" text-anchor="middle" font-size="11" fill="var(--s, currentColor)">合约细则</text>
+            <text x="890" y="44" text-anchor="middle" font-size="11" fill="var(--s, currentColor)">白皮书/规则</text>
+          </g>
+
+          <g transform="translate(0 137)">
+            <rect x="45" y="0" width="910" height="74" fill="var(--p, currentColor)" opacity="0.027"/>
+            <text x="-18" y="28" font-size="15" font-weight="500">交易渠道</text>
+            <text x="-18" y="50" font-size="9.5" fill="var(--t, currentColor)">access</text>
+            <text x="110" y="44" text-anchor="middle" font-size="11" fill="var(--s, currentColor)">银行/货币</text>
+            <text x="240" y="44" text-anchor="middle" font-size="11" fill="var(--s, currentColor)">场内/场外</text>
+            <text x="370" y="44" text-anchor="middle" font-size="11" fill="var(--s, currentColor)">交易所</text>
+            <text x="500" y="44" text-anchor="middle" font-size="11" fill="var(--s, currentColor)">REIT / 股权</text>
+            <text x="630" y="44" text-anchor="middle" font-size="11" fill="var(--s, currentColor)">期货/ETP</text>
+            <text x="760" y="44" text-anchor="middle" font-size="11" fill="var(--s, currentColor)">保证金账户</text>
+            <text x="890" y="44" text-anchor="middle" font-size="11" fill="var(--s, currentColor)">平台/托管</text>
+          </g>
+
+          <g transform="translate(0 211)">
+            <rect x="45" y="0" width="910" height="74" fill="var(--p, currentColor)" opacity="0.018"/>
+            <text x="-18" y="28" font-size="15" font-weight="500">产品包装</text>
+            <text x="-18" y="50" font-size="9.5" fill="var(--t, currentColor)">wrapper</text>
+            <text x="110" y="44" text-anchor="middle" font-size="11" fill="var(--s, currentColor)">存款/货基</text>
+            <text x="240" y="44" text-anchor="middle" font-size="11" fill="var(--s, currentColor)">债基/ETF</text>
+            <text x="370" y="44" text-anchor="middle" font-size="11" fill="var(--s, currentColor)">股票/指数基</text>
+            <text x="500" y="44" text-anchor="middle" font-size="11" fill="var(--s, currentColor)">REIT</text>
+            <text x="630" y="44" text-anchor="middle" font-size="11" fill="var(--s, currentColor)">ETP / 基金</text>
+            <text x="760" y="44" text-anchor="middle" font-size="11" fill="var(--s, currentColor)">期权/掉期</text>
+            <text x="890" y="44" text-anchor="middle" font-size="11" fill="var(--s, currentColor)">信托/凭证</text>
+          </g>
+
+          <g transform="translate(0 285)">
+            <rect x="45" y="0" width="910" height="74" fill="var(--p, currentColor)" opacity="0.027"/>
+            <text x="-18" y="28" font-size="15" font-weight="500">法律形式</text>
+            <text x="-18" y="50" font-size="9.5" fill="var(--t, currentColor)">legal form</text>
+            <text x="110" y="44" text-anchor="middle" font-size="11" fill="var(--s, currentColor)">现金债权</text>
+            <text x="240" y="44" text-anchor="middle" font-size="11" fill="var(--s, currentColor)">债权</text>
+            <text x="370" y="44" text-anchor="middle" font-size="11" fill="var(--s, currentColor)">股权</text>
+            <text x="500" y="44" text-anchor="middle" font-size="11" fill="var(--s, currentColor)">收益权</text>
+            <text x="630" y="44" text-anchor="middle" font-size="11" fill="var(--s, currentColor)">实物/合约</text>
+            <text x="760" y="44" text-anchor="middle" font-size="11" fill="var(--s, currentColor)">衍生权利</text>
+            <text x="890" y="44" text-anchor="middle" font-size="11" fill="var(--s, currentColor)">协议权利</text>
+          </g>
+
+          <g transform="translate(0 359)">
+            <rect x="45" y="0" width="910" height="74" fill="var(--p, currentColor)" opacity="0.04"/>
+            <text x="-18" y="28" font-size="15" font-weight="500">底层暴露</text>
+            <text x="-18" y="50" font-size="9.5" fill="var(--t, currentColor)">exposure</text>
+            <text x="110" y="44" text-anchor="middle" font-size="11" fill="var(--s, currentColor)">利率/流动性</text>
+            <text x="240" y="44" text-anchor="middle" font-size="11" fill="var(--s, currentColor)">利率/信用</text>
+            <text x="370" y="44" text-anchor="middle" font-size="11" fill="var(--s, currentColor)">企业剩余收益</text>
+            <text x="500" y="44" text-anchor="middle" font-size="11" fill="var(--s, currentColor)">租金/资产价</text>
+            <text x="630" y="44" text-anchor="middle" font-size="11" fill="var(--s, currentColor)">现货供需</text>
+            <text x="760" y="44" text-anchor="middle" font-size="11" fill="var(--s, currentColor)">价格合约</text>
+            <text x="890" y="44" text-anchor="middle" font-size="11" fill="var(--s, currentColor)">网络/协议</text>
+          </g>
+        </g>
+      </g>
+    </g>
+
+    <g transform="translate(70 638)">
+      <line x1="0" y1="0" x2="1140" y2="0" stroke="var(--p, currentColor)" stroke-width="0.5" opacity="0.18"/>
+      <text x="570" y="28" text-anchor="middle" font-size="13" font-weight="500">资产类别不是产品名字：先确认底层暴露，再看包装、渠道和披露文件</text>
+      <text x="570" y="48" text-anchor="middle" font-size="9.5" fill="var(--t, currentColor)" letter-spacing="1">Same exposure can appear through different wrappers and access channels.</text>
+    </g>
+  </g>
+</svg>
